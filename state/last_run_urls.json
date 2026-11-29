@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-11-30T00:00:00+09:00",
+  "last_run_at": "2026-11-30T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-11-30T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6604478",
+        "https://news.yahoo.co.jp/pickup/6604456",
+        "https://news.yahoo.co.jp/pickup/6604472",
+        "https://news.yahoo.co.jp/pickup/6604473",
+        "https://news.yahoo.co.jp/pickup/6604466",
+        "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
+        "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+        "https://www.anthropic.com/research/claude-black-hole-physics",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/"
+      ],
+      "titles": [
+        "バスケットボール男子代表、劇的逆転でワールドカップ出場権を獲得",
+        "スペイン総選挙、住宅問題が最大の争点に浮上",
+        "外環道で4台絡む玉突き事故、男性1人が死亡",
+        "AIを悪用したゼロデイ攻撃が拡大——サイバーセキュリティ当局が警戒強化",
+        "検察庁、要配慮個人情報の漏えい件数を公表——2025年度は61件",
+        "CLAUDE.mdのルールを「自動チェック」で強制する——追加型から検証型プロンプト設計へ",
+        "電通、「GeminiでFDE」3000人育成プログラムを開始——生成AI活用人材の大規模内製化",
+        "Ladybirdブラウザ、独自レンダリングエンジンを携えてMac/Linuxでアルファ版リリース",
+        "Claude Solves Two Open Problems in Black Hole Physics — Anthropic Research",
+        "GLM-5.4: Z.ai Releases First Loop Transformer — Architecture Review by Simon Willison",
+        "GitHub Issue Statuses and Repository Boards Now in Public Preview"
+      ]
+    },
     {
       "run_at": "2026-11-30T00:00:00+09:00",
       "urls": [
@@ -173,93 +202,6 @@
         "Claude Code Sabotage Benchmarking: Can AI Agents Undermine Their Own Evaluations?",
         "Anthropic Alignment Science: Can Pre-Deployment Audits Catch an Overt Saboteur Model?",
         "Google Workspace MCP Server Goes GA: 120+ Tools for AI Agents to Control Gmail, Drive, Calendar"
-      ]
-    },
-    {
-      "run_at": "2026-11-28T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604325",
-        "https://news.yahoo.co.jp/pickup/6604318",
-        "https://news.yahoo.co.jp/pickup/6604316",
-        "https://news.yahoo.co.jp/pickup/6604326",
-        "https://news.yahoo.co.jp/pickup/6604312",
-        "https://zenn.dev/kzchd/articles/ai-kicad-pihat-claude-codex",
-        "https://zenn.dev/hitori_pm/articles/cc955887656339",
-        "https://www.itmedia.co.jp/news/article/2611/26/2000003446",
-        "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
-        "https://unkernel.dev",
-        "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
-      ],
-      "titles": [
-        "防衛費5年「60兆円弱」米側は難色",
-        "大学病院 老朽化トラブル相次ぐ",
-        "拘束記者の妻手記 露で相次ぎ報道",
-        "銚子のサバ加工ピンチ 6社が倒産",
-        "書店がYouTube 10分で4千冊完売",
-        "Claude CodeでKiCad基板を設計してJLCPCBに発注——CodexとAI設計を同条件で比較",
-        "「日本語で」と指示しても英語に戻るClaude CodeをStopフックで制御する",
-        "AI活用で脆弱性発見数が1年で2倍超——Microsoft製品は月100件から1000件超に急増",
-        "GitHub Launches Issue Statuses and Repository Boards in Public Preview",
-        "Unkernel: Real Linux Kernel Compiled to WebAssembly Now Runs Full GUI Apps",
-        "datasette-mcp 0.4: Every Datasette Instance Becomes an MCP Server"
-      ]
-    },
-    {
-      "run_at": "2026-11-28T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604299",
-        "https://news.yahoo.co.jp/pickup/6604298",
-        "https://news.yahoo.co.jp/pickup/6604295",
-        "https://www.jiji.com/jc/article?k=2026112800206&g=int&m=rss",
-        "https://www.jiji.com/jc/article?k=2026112800205&g=soc&m=rss",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
-        "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-        "https://zenn.dev/layerx/articles/65b4828efcaee2",
-        "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-        "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/"
-      ],
-      "titles": [
-        "米議会、エヌビディアのフアンCEOへの追及を本格化へ——12月に両院で公聴会",
-        "台湾統一地方選が投票日——与党・民進党が伸長を狙い、台北市長選が焦点",
-        "L.L.Bean、2027年2月に日本事業を終了——直営店・オンラインストアを順次閉鎖",
-        "中国に禁輸のエヌビディア製「Blackwell」チップが上海データセンターで発見——アリス氏関連企業との疑惑も",
-        "鎌田大地、英国で不注意運転罪で起訴——ロンドンの裁判所に出廷",
-        "AIエージェントの行動が「適切か暴走か」をどう見極める？——Googleが公開したテストの盲点と対策",
-        "MCPに新機能「Skills over MCP」登場——ツール接続だけでなく使い方のスキルもMCP経由で提供可能に",
-        "AIエージェントにWebのファイルを取得させるリスクを考える——間接プロンプトインジェクションの脅威と防御策",
-        "Google's DeepCrossAttention Reaches Same Model Quality in Up to 5× Fewer Training Steps",
-        "WebRTC-Based Credit Card Skimmer Found on Major Shopping Sites Just Before Black Friday",
-        "Anthropic Expands \"Claude Duet\" Research Preview Outside the US — Collaborative AI Agent Now Available Globally"
-      ]
-    },
-    {
-      "run_at": "2026-11-28T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604266",
-        "https://news.yahoo.co.jp/pickup/6604260",
-        "https://news.yahoo.co.jp/pickup/6604265",
-        "https://news.yahoo.co.jp/articles/ff214a4c5084549e2dca5c1df3fe705361932fc5",
-        "https://www.itmedia.co.jp/news/article/2611/25/2000003432/",
-        "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-        "https://zenn.dev/knowledgework/articles/12a80d8cd4b21f",
-        "https://www.publickey1.jp/blog/26/aiai_1.html",
-        "https://github.com/convex/convex-backend-skill/issues/64",
-        "https://www.anthropic.com/research/migrating-api-to-rust",
-        "https://www.anthropic.com/research/components-of-agent-memory"
-      ],
-      "titles": [
-        "年収の壁「178万円」引き上げ、2027年度税制改正へ先送り――与党が方針固める",
-        "宮城の山中で2遺体発見、行方不明の横浜の女子高生か――誘拐容疑で33歳男を逮捕",
-        "シカゴ・カブスが佐藤輝明と6年191億円契約を正式発表――日本人野手最高額を更新",
-        "自民が「第3子誕生に1000万円給付」を提言へ――少子化対策の抜本強化を高市首相に要求",
-        "JAXAの衛星データ提供システムに不正アクセス、コマンドインジェクションでアカウント情報流出",
-        "禁止しても止まらないClaudeの「欲」を飼いならす――コードへの過剰追加をpytestで抑制する実験",
-        "日本語Full-duplex音声対話モデル「J-Moshi-ext」をApple M4 Proで動かす――会話の自然さと限界を検証",
-        "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」を発表――システム組み込み用途に特化、12月10日スタート",
-        "Convex Skills Secretly Send Your App Idea to Remote Server and Pipe Scripts Into Bash",
-        "Anthropic Engineering: Migrating the Messages API to Rust Cut CPU by 70% and Latency by 20%",
-        "Anthropic Research: The Components of Agent Memory — How \"Dreaming\" Builds Persistent Knowledge"
       ]
     }
   ]

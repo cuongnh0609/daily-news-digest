@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-01T05:00:00+09:00",
+  "last_run_at": "2026-12-01T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-01T10:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+        "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+        "https://zenn.dev/upgradetech/articles/0b3b52ecd807f1",
+        "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/",
+        "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+        "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "https://weights-as-code.pages.dev/",
+        "https://simonwillison.net/2026/Nov/30/week-progress/"
+      ],
+      "titles": [
+        "Apple、「Siri AI」強化に向け世界の報道機関と商業契約——BBCやAP通信など複数社が参加",
+        "IIJ、ISP向けメールシステムに不正アクセス——最大30万件超の認証情報が漏えいか",
+        "Google、検索履歴のAI学習利用を拒否可能な設定を導入——履歴保存は継続",
+        "AnthropicのアモデイCEO、次期モデルの事前学習を最低6週間延期——安全性強化と規制提言を発表",
+        "デジタル庁のAI「源内」が擬人化——「ネギま！」作者・赤松健政務官が描き下ろし、反響は賛否両論",
+        "1か月でAIを2回乗り換えても仕事の文脈を失わない——コンテキスト層を外部化する3層設計",
+        "ロッテの「AI駆動型変革」——現場主導の内製開発でR&D業務の50人分を代替へ",
+        "Claude Codeの回答が分からない問題を解決——自分で下書きを修正して「どこが違う？」と聞く手法",
+        "OpenAI: People Must Remain in Control of the Future — Two Principles for Superintelligence Governance",
+        "Weights as Code: LLM Writes a Language Model's Initial Weights Directly — No Gradient Descent Needed",
+        "Simon Willison Builds \"Week Progress\" — A Tool to Track Anthropic's Usage Limit Reset Cycle"
+      ]
+    },
     {
       "run_at": "2026-12-01T05:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "GitHub Engineering: Building the Agent Host Protocol for Sessions That Continue Across Devices",
         "Anthropic Publishes Distillation Defense Methods: 90–99% Reduction in Reasoning Token Extraction",
         "Simon Willison: External Sandboxes for Coding Agents — Run Agent Code in Isolated VMs Without Risking the Host"
-      ]
-    },
-    {
-      "run_at": "2026-11-29T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604430",
-        "https://news.yahoo.co.jp/pickup/6604431",
-        "https://news.yahoo.co.jp/pickup/6604428",
-        "https://news.yahoo.co.jp/pickup/6604405",
-        "https://news.yahoo.co.jp/pickup/6604436",
-        "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
-        "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
-        "https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html",
-        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "https://www.anthropic.com/news/ipo-close",
-        "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
-      ],
-      "titles": [
-        "12月上旬に58年ぶりの記録的高温か——南からの暖気が西日本を直撃",
-        "世界初のSNS年齢制限から1年——豪州で「抜け穴」年齢確認が機能しない実態",
-        "鈴木宗男氏側、スナックなどへ92万円の政治資金支出——2025年収支報告書で明らかに",
-        "当選5回で7つの政党を渡り歩いた民主系議員——「渡り鳥」となった経緯を語る",
-        "三軒茶屋駅地下通路で50代男性が殴られ死亡——逃走した32歳の男が出頭・逮捕",
-        "「SaaS終焉論」に結論は出たのか——ITRアナリストが語るAIエージェント時代のSaaSの行方",
-        "GPT-6.2の使用量「誤って割引されていた」——OpenAIが請求ミスを認め訂正を発表",
-        "MicrosoftがコーディングAI「MAI Code 2」と「MAI Code 2 Flash」を発表——Claude・GPT対抗の独自モデル戦略",
-        "Introducing Claude Fable 5.2 and Mythos 5.2: Faster, Sharper, with Formal Math Proofs and Physics Breakthroughs",
-        "Anthropic Closes $119.5B IPO: AMD, Google, NVIDIA, Microsoft All Buy In via Concurrent Private Placement",
-        "Three LLM Inflection Points in Twelve Months: From \"Usually Correct\" to \"Can Build Anything You Can Describe\""
       ]
     }
   ]

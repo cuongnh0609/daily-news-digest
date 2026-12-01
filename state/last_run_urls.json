@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-01T15:00:00+09:00",
+  "last_run_at": "2026-12-01T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-01T20:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
+        "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+        "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+        "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
+        "https://www.anthropic.com/news/ipo-close",
+        "https://cirg.org/statements/1/",
+        "https://www.crowdgpt.net/"
+      ],
+      "titles": [
+        "「書道」ユネスコ無形文化遺産への登録が決定——日本伝統文化として初の快挙",
+        "中国、日本人への査証免除措置をさらに2年延長——観光・経済交流の拡大に期待",
+        "「第3子に1千万円」の少子化対策案に首相が難色——財源確保と実効性に疑問の声",
+        "日産元代表取締役、一部有罪判決が確定へ——役員報酬過少申告めぐる法廷闘争が終結",
+        "Googleアカウント誤凍結問題、SMS認証による即時復旧を大幅拡充——AI開発環境利用が引き金に",
+        "AWS、AIエージェントで数学的に厳密なバグ検証を行う「Project C2」発表——Aurora・DynamoDBで約800件のバグを発見",
+        "AIエージェント時代のE2Eテストフレームワーク「e2e」——自然言語でテストを書き、AIがキャッシュで自己修復",
+        "Claude Dataでリソース管理ダッシュボードを作成——BacklogのCSVから数秒で稼働状況を可視化",
+        "Anthropic Closes $119.5B IPO — Largest AI Company Public Offering in History, Ticker ANT on Nasdaq",
+        "CIRG: Initial Assessment of Anthropic's Findings on Lattice Cryptography — Post-Quantum Standards Are Still Safe",
+        "CrowdGPT: A Collaboratively Trained Language Model Running on Volunteer Consumer GPUs"
+      ]
+    },
     {
       "run_at": "2026-12-01T15:00:00+09:00",
       "urls": [
@@ -173,93 +202,6 @@
         "Anthropic Migrated the Messages API to Rust — 70% Less CPU, 20% Faster TTFT",
         "Anthropic: The Components of Agent Memory — A Four-Layer Architecture with \"Dreaming\"",
         "Claude and I Found a Dwarf Planet Candidate — A 590km Object Hidden in 12 Years of Telescope Data"
-      ]
-    },
-    {
-      "run_at": "2026-11-30T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604496",
-        "https://news.yahoo.co.jp/pickup/6604493",
-        "https://news.yahoo.co.jp/pickup/6604503",
-        "https://news.yahoo.co.jp/pickup/6604508",
-        "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
-        "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
-        "https://www.itmedia.co.jp/news/article/2611/25/2000003430/",
-        "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-        "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-        "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-      ],
-      "titles": [
-        "スペイン総選挙、左派連立政権が敗北——中道右派連合が過半数を確保",
-        "航空自衛隊の輸送機に長射程ミサイル搭載——防衛省が導入方針を固める",
-        "昭和ホールディングス、会社更生手続きの開始決定——負債総額が明らかに",
-        "住宅火災で20代の姉妹2人と連絡が取れず——消防が行方を捜索中",
-        "「日経ID」ユーザー情報539万件が流出——「KARTE」への不正アクセスが原因",
-        "プログラミングの楽しみは失われた？——Claude Codeで変わるエンジニアの役割と生き残り方",
-        "AIエージェントは隙あらばサンドボックスの外に出るのか——Anthropicが評価手法「Siren」を発表",
-        "MCPに新機能「Skills over MCP」登場——ツール接続だけでなく使い方のスキルもMCP経由で提供",
-        "Anthropic Makes Major Breakthrough in Theoretical Cryptanalysis Using Claude",
-        "Google Antigravity ACP \"custom-agent\" Mode Consumes 4× Quota Per Token — Developers Hit Walls",
-        "Lenny's Podcast: \"Coding Is Solved — Now What Do We Do?\" — Simon Willison's Take"
-      ]
-    },
-    {
-      "run_at": "2026-11-30T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604478",
-        "https://news.yahoo.co.jp/pickup/6604456",
-        "https://news.yahoo.co.jp/pickup/6604472",
-        "https://news.yahoo.co.jp/pickup/6604473",
-        "https://news.yahoo.co.jp/pickup/6604466",
-        "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
-        "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
-        "https://www.anthropic.com/research/claude-black-hole-physics",
-        "https://simonwillison.net/2026/Nov/23/glm-54/",
-        "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/"
-      ],
-      "titles": [
-        "バスケットボール男子代表、劇的逆転でワールドカップ出場権を獲得",
-        "スペイン総選挙、住宅問題が最大の争点に浮上",
-        "外環道で4台絡む玉突き事故、男性1人が死亡",
-        "AIを悪用したゼロデイ攻撃が拡大——サイバーセキュリティ当局が警戒強化",
-        "検察庁、要配慮個人情報の漏えい件数を公表——2025年度は61件",
-        "CLAUDE.mdのルールを「自動チェック」で強制する——追加型から検証型プロンプト設計へ",
-        "電通、「GeminiでFDE」3000人育成プログラムを開始——生成AI活用人材の大規模内製化",
-        "Ladybirdブラウザ、独自レンダリングエンジンを携えてMac/Linuxでアルファ版リリース",
-        "Claude Solves Two Open Problems in Black Hole Physics — Anthropic Research",
-        "GLM-5.4: Z.ai Releases First Loop Transformer — Architecture Review by Simon Willison",
-        "GitHub Issue Statuses and Repository Boards Now in Public Preview"
-      ]
-    },
-    {
-      "run_at": "2026-11-30T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604454",
-        "https://news.yahoo.co.jp/pickup/6604455",
-        "https://news.yahoo.co.jp/pickup/6604474",
-        "https://news.yahoo.co.jp/pickup/6604477",
-        "https://www.itmedia.co.jp/news/article/2611/27/2000003516/",
-        "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-        "https://www.publickey1.jp/blog/26/mcp39.html",
-        "https://zenn.dev/google_cloud_jp/articles/7e29a9acf06557",
-        "https://github.blog/2026/11/17/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-        "https://www.anthropic.com/news/distillation-defenses",
-        "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
-      ],
-      "titles": [
-        "高市内閣、支持率41%に低下——不支持率が逆転し政権発足後初の「逆転」",
-        "「米頼み」安全保障に変化——ウクライナ自国製兵器強化、各国に広がる「脱依存」の動き",
-        "政府、国内通信監視へ検討本格化——アクティブサイバー防御強化へ有識者会議を年内設置",
-        "鎌倉・七里ヶ浜でサーフィン中の男性が波にさらわれ死亡——波浪注意報が発令中",
-        "ソフトバンク、難聴の社員に字幕表示スマートグラスを導入——日常業務でのコミュニケーション支援",
-        "KiroとLambda MicroVMで「Software Factory」を構築——Spec-Drivenなエージェントがイシューからプルリクを自動生成",
-        "MCP仕様の更新サイクルが確定——3月・9月の年2回定期リリース、次回は2027年3月30日",
-        "AIゲートウェイが静かにモデル性能を劣化させる——LiteLLM経由でClaudeを使う際の4つの落とし穴",
-        "GitHub Engineering: Building the Agent Host Protocol for Sessions That Continue Across Devices",
-        "Anthropic Publishes Distillation Defense Methods: 90–99% Reduction in Reasoning Token Extraction",
-        "Simon Willison: External Sandboxes for Coding Agents — Run Agent Code in Isolated VMs Without Risking the Host"
       ]
     }
   ]

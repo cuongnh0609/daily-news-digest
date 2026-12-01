@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デイリーダイジェスト - 2026-12-02 00:00 JST</title>
+<style>
+  :root,
+  [data-theme="light"] {
+    --bg: #f8f5f0;
+    --card: #ffffff;
+    --card-alt: #fdfcf8;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --accent-jp: #b91c1c;
+    --accent-tech-jp: #059669;
+    --accent-global: #0369a1;
+    --accent-soft-jp: #fef2f2;
+    --accent-soft-tech-jp: #ecfdf5;
+    --accent-soft-global: #f0f9ff;
+    --sub: #6b6b6b;
+    --border: #e5e1da;
+    --divider: #d4cfc5;
+    --jp-mark: #c2410c;
+    --vi: #0369a1;
+    --vi-bg: #f0f9ff;
+    --vi-ink: #0c4a6e;
+    --grammar: #7c3aed;
+    --grammar-bg: #fafaf5;
+    --code-bg: #f1efe9;
+    --note-bg: #fef9e7;
+    --note-border: #d69e2e;
+    --note-ink: #744210;
+    --impact-high: #dc2626;
+    --impact-med: #ea580c;
+    --impact-low: #ca8a04;
+    --header-gradient-start: #fafaf5;
+    --shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f0e0c;
+    --card: #1a1814;
+    --card-alt: #15130f;
+    --ink: #e8e4dc;
+    --ink-soft: #b8b4ac;
+    --accent-jp: #f87171;
+    --accent-tech-jp: #34d399;
+    --accent-global: #60a5fa;
+    --accent-soft-jp: #2a1515;
+    --accent-soft-tech-jp: #0d2820;
+    --accent-soft-global: #0c2440;
+    --sub: #8b8680;
+    --border: #332f28;
+    --divider: #2a2620;
+    --jp-mark: #fb923c;
+    --vi: #60a5fa;
+    --vi-bg: #0c2440;
+    --vi-ink: #bfdbfe;
+    --grammar: #c4b5fd;
+    --grammar-bg: #1c1a16;
+    --code-bg: #2a2620;
+    --note-bg: #2a2410;
+    --note-border: #ca8a04;
+    --note-ink: #fde68a;
+    --impact-high: #ef4444;
+    --impact-med: #f97316;
+    --impact-low: #eab308;
+    --header-gradient-start: #1c1a16;
+    --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: #0f0e0c;
+      --card: #1a1814;
+      --card-alt: #15130f;
+      --ink: #e8e4dc;
+      --ink-soft: #b8b4ac;
+      --accent-jp: #f87171;
+      --accent-tech-jp: #34d399;
+      --accent-global: #60a5fa;
+      --accent-soft-jp: #2a1515;
+      --accent-soft-tech-jp: #0d2820;
+      --accent-soft-global: #0c2440;
+      --sub: #8b8680;
+      --border: #332f28;
+      --divider: #2a2620;
+      --jp-mark: #fb923c;
+      --vi: #60a5fa;
+      --vi-bg: #0c2440;
+      --vi-ink: #bfdbfe;
+      --grammar: #c4b5fd;
+      --grammar-bg: #1c1a16;
+      --code-bg: #2a2620;
+      --note-bg: #2a2410;
+      --note-border: #ca8a04;
+      --note-ink: #fde68a;
+      --impact-high: #ef4444;
+      --impact-med: #f97316;
+      --impact-low: #eab308;
+      --header-gradient-start: #1c1a16;
+      --shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+    line-height: 1.75;
+  }
+  header.page-head {
+    border-bottom: 3px double var(--accent-jp);
+    padding-bottom: 1.2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  header.page-head h1 {
+    font-size: 2rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.08em;
+  }
+  header.page-head .meta {
+    color: var(--sub);
+    font-size: 0.95rem;
+    font-family: system-ui, sans-serif;
+  }
+
+  nav.toc {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+  }
+  nav.toc a {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  nav.toc a:hover { background: var(--accent-soft-jp); color: var(--accent-jp); }
+
+  section.digest-section { margin-bottom: 3rem; }
+  .section-title {
+    font-size: 1.5rem;
+    padding: 0.6rem 1.2rem;
+    margin: 0 0 1.5rem;
+    border-radius: 4px;
+    font-family: system-ui, "Noto Sans", sans-serif;
+    font-weight: 600;
+  }
+  #japan-news .section-title {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    border-left: 5px solid var(--accent-jp);
+  }
+  #japan-tech .section-title {
+    background: var(--accent-soft-tech-jp);
+    color: var(--accent-tech-jp);
+    border-left: 5px solid var(--accent-tech-jp);
+  }
+  #global-tech .section-title {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    border-left: 5px solid var(--accent-global);
+  }
+
+  article.news-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .card-header {
+    padding: 1rem 1.5rem;
+    background: linear-gradient(to bottom, var(--header-gradient-start), var(--card));
+    border-bottom: 1px solid var(--border);
+  }
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .news-no {
+    display: inline-block;
+    font-size: 0.7rem;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  #japan-news .news-no { background: var(--accent-jp); color: white; }
+  #japan-tech .news-no { background: var(--accent-tech-jp); color: white; }
+  #global-tech .news-no { background: var(--accent-global); color: white; }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .col {
+    padding: 1.25rem 1.5rem;
+  }
+  .col-left {
+    border-right: 1px solid var(--divider);
+  }
+  .col-right {
+    background: var(--card-alt);
+  }
+  .col-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sub);
+    font-family: system-ui, sans-serif;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+
+  .content-text {
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 0 0 1rem;
+    text-align: justify;
+  }
+  .content-text.lang-en {
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+  .content-text.lang-ja {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+
+  .translation-vi {
+    font-family: "Noto Sans", system-ui, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 1rem 0;
+    padding: 0.8rem 1rem;
+    background: var(--vi-bg);
+    border-left: 3px solid var(--vi);
+    border-radius: 2px;
+    color: var(--vi-ink);
+  }
+  .translation-vi::before {
+    content: "🇻🇳 ";
+    font-weight: bold;
+  }
+
+  .impact-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+    margin: 0.8rem 0;
+    padding: 0.4rem 0;
+  }
+  .impact-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: white;
+  }
+  .impact-badge.high { background: var(--impact-high); }
+  .impact-badge.medium { background: var(--impact-med); }
+  .impact-badge.low { background: var(--impact-low); }
+  .impact-text { color: var(--sub); }
+
+  .impact-note {
+    font-family: system-ui, sans-serif;
+    font-size: 0.88rem;
+    color: var(--note-ink);
+    padding: 0.55rem 0.85rem;
+    background: var(--note-bg);
+    border-left: 3px solid var(--note-border);
+    border-radius: 2px;
+    margin: 0.6rem 0 1rem;
+  }
+  .impact-note::before { content: "💡 "; }
+
+  .edu-block {
+    margin-top: 1rem;
+    font-family: system-ui, "Noto Sans", sans-serif;
+  }
+  .edu-block h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sub);
+    margin: 0.8rem 0 0.4rem;
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 3px;
+  }
+  table.vocab, table.term-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  table.vocab th, table.vocab td,
+  table.term-table th, table.term-table td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.vocab th {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  table.term-table th {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  td.jp-word { font-family: "Hiragino Mincho ProN", serif; font-size: 1rem; white-space: nowrap; }
+  td.reading { color: var(--sub); font-size: 0.8rem; white-space: nowrap; }
+  td.hanviet { color: var(--accent-jp); font-style: italic; font-size: 0.8rem; white-space: nowrap; }
+  td.meaning { font-size: 0.85rem; }
+  td.term-en { font-family: "SF Mono", Monaco, monospace; font-size: 0.9rem; font-weight: 600; color: var(--accent-global); white-space: nowrap; }
+  td.term-pron { font-size: 0.8rem; color: var(--sub); font-style: italic; white-space: nowrap; }
+  td.term-explain { font-size: 0.85rem; line-height: 1.6; }
+
+  .grammar-item { margin-bottom: 0.7rem; font-size: 0.9rem; }
+  .grammar-item strong {
+    color: var(--grammar);
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 2px;
+  }
+  .example {
+    background: var(--grammar-bg);
+    padding: 0.55rem 0.8rem;
+    margin-top: 0.35rem;
+    border-left: 2px solid var(--grammar);
+    font-size: 0.88rem;
+  }
+  .example .jp { font-family: "Hiragino Mincho ProN", serif; display: block; }
+  .example .vi { color: var(--vi); font-size: 0.82rem; display: block; margin-top: 3px; }
+
+  .source {
+    font-size: 0.78rem;
+    color: var(--sub);
+    margin-top: 0.8rem;
+    padding-top: 0.6rem;
+    border-top: 1px dotted var(--border);
+    font-family: system-ui, sans-serif;
+  }
+  .source a { color: var(--vi); text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
+
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 0.88em;
+    font-family: "SF Mono", Monaco, "Courier New", monospace;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100;
+    display: flex;
+    gap: 4px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow);
+  }
+  .theme-toggle button {
+    background: transparent;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: var(--sub);
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .theme-toggle button:hover { color: var(--ink); }
+  .theme-toggle button.active { background: var(--accent-jp); color: white; }
+  .theme-toggle button.active:hover { color: white; }
+
+  .prev-digests {
+    margin-top: 3.5rem;
+    padding: 1.2rem 1.4rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: system-ui, sans-serif;
+  }
+  .prev-digests h3 {
+    margin: 0 0 0.8rem;
+    font-size: 0.95rem;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .prev-digests-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .prev-digests-list a {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-size: 0.78rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .prev-digests-list a:hover {
+    background: transparent;
+    border-color: var(--accent-jp);
+  }
+  footer {
+    text-align: center;
+    color: var(--sub);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+    font-family: system-ui, sans-serif;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 1000px) {
+    body { padding: 1rem 0.9rem 3rem; max-width: 100%; }
+    header.page-head h1 { font-size: 1.4rem; }
+    .card-body { grid-template-columns: 1fr; }
+    .col-left {
+      border-right: none;
+      border-bottom: 2px dashed var(--divider);
+    }
+    .col { padding: 1rem 1.1rem; }
+    .section-title { font-size: 1.2rem; }
+    td.reading, td.hanviet, td.term-en, td.term-pron { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<div class="theme-toggle" role="group" aria-label="Theme selector">
+  <button type="button" data-theme-value="light" title="Light mode">☀️</button>
+  <button type="button" data-theme-value="system" title="Auto (follow system)">💻</button>
+  <button type="button" data-theme-value="dark" title="Dark mode">🌙</button>
+</div>
+
+<script>
+  (function() {
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    if (saved !== 'system') {
+      document.documentElement.setAttribute('data-theme', saved);
+    }
+  })();
+</script>
+
+<header class="page-head">
+  <h1>🗞️ デイリーダイジェスト</h1>
+  <div class="meta">2026-12-02（水）00:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
+</header>
+
+<nav class="toc">
+  <a href="#japan-news">🗾 日本ニュース (5)</a>
+  <a href="#japan-tech">🇯🇵 Tech JP (3)</a>
+  <a href="#global-tech">🌐 Global Tech (3)</a>
+</nav>
+
+<!-- SECTION A: JAPAN NEWS -->
+<section id="japan-news" class="digest-section">
+  <h2 class="section-title">🗾 日本ニュース</h2>
+
+  <!-- A1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A1</span>西武・隅田投手、異例の大幅昇給交渉——契約更改で1億円超の提示も</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          プロ野球・埼玉西武ライオンズの隅田知一郎投手が、今オフの契約更改交渉において球団から大幅な昇給提示を受けたことが明らかになった。複数のメディアによると、提示額は1億円を超える水準とされており、若手左腕としては異例の評価となる。隅田投手は今シーズン先発ローテーションの柱として活躍し、2桁勝利を達成するなど安定した成績を残した。今年の新人王受賞投手・竹丸和幸との比較でも注目度は高く、球団としては長期契約も視野に入れた交渉を進めているとされる。なお、交渉の詳細については双方ともコメントを控えており、最終的な合意内容は後日発表される見通しだ。
+        </p>
+        <div class="translation-vi">
+          Nhà ném bóng Sumida Toichiro của đội bóng chày Saitama Seibu Lions được tiết lộ đã nhận đề xuất tăng lương đáng kể từ đội trong đợt đàm phán hợp đồng mùa này. Theo nhiều nguồn tin, con số đề xuất vượt mức 100 triệu yên — mức đãi ngộ hiếm có đối với một cánh tả trẻ tuổi. Sumida đã đóng vai trò then chốt trong đội hình khởi đầu mùa này, đạt được 10 chiến thắng trở lên với thành tích ổn định. Sự chú ý dành cho anh càng tăng khi so sánh với Takemaru Kazuyuki — tân binh xuất sắc nhất năm nay — và đội được cho là đang tiến hành đàm phán với tầm nhìn về hợp đồng dài hạn. Hai bên đều chưa bình luận về chi tiết đàm phán; nội dung thỏa thuận cuối cùng sẽ được công bố sau.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-01 · <a href="https://news.yahoo.co.jp/topics/top-picks" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">昇給</td>
+              <td class="reading">しょうきゅう</td>
+              <td class="hanviet">thăng cấp</td>
+              <td class="meaning">tăng lương</td>
+            </tr>
+            <tr>
+              <td class="jp-word">契約更改</td>
+              <td class="reading">けいやくこうかい</td>
+              <td class="hanviet">khế ước canh cải</td>
+              <td class="meaning">đàm phán gia hạn hợp đồng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">先発</td>
+              <td class="reading">せんぱつ</td>
+              <td class="hanviet">tiên phát</td>
+              <td class="meaning">pitcher khởi đầu (bóng chày)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ローテーション</td>
+              <td class="reading">ローテーション</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">vòng luân phiên (rotation)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">視野</td>
+              <td class="reading">しや</td>
+              <td class="hanviet">thị dã</td>
+              <td class="meaning">tầm nhìn, phạm vi xem xét</td>
+            </tr>
+            <tr>
+              <td class="jp-word">合意</td>
+              <td class="reading">ごうい</td>
+              <td class="hanviet">hợp ý</td>
+              <td class="meaning">sự đồng thuận, thỏa thuận</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～とされる</strong> — được cho là, được xem là (thông tin chưa xác nhận chính thức)
+            <div class="example">
+              <span class="jp">提示額は1億円を超える水準とされている。</span>
+              <span class="vi">Con số đề xuất được cho là vượt mức 100 triệu yên.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～を視野に入れた</strong> — với tầm nhìn hướng tới ~, có xem xét khả năng ~
+            <div class="example">
+              <span class="jp">長期契約も視野に入れた交渉を進めている。</span>
+              <span class="vi">Đàm phán đang được tiến hành với tầm nhìn hướng tới hợp đồng dài hạn.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A2</span>金正恩総書記、習近平主席の招待で中国を国賓訪問へ——北京の思惑と朝中関係の行方</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          北朝鮮の金正恩総書記が、習近平・中国国家主席の招待を受け、近く中国を国賓として訪問する見通しであることが複数の外交筋から明らかになった。両国首脳が直接会談するのは数年ぶりとなる。今回の訪問は、米中露首脳会談が開催された直後のタイミングであり、中国が北東アジアの安全保障環境を主導的に管理しようとする姿勢を鮮明にするものと分析されている。北朝鮮側にとっては経済支援の要請や制裁緩和の働きかけが主要な目的とみられ、金総書記がプーチン大統領のロシア訪問に続き国際的存在感を高めようとしている可能性も指摘されている。日本政府は状況を注視しており、関係省庁が情報収集を強化している。
+        </p>
+        <div class="translation-vi">
+          Tổng bí thư Triều Tiên Kim Jong Un được tiết lộ sẽ sớm thực hiện chuyến thăm chính thức Trung Quốc theo lời mời của Chủ tịch Tập Cận Bình — đây là lần đầu tiên hai lãnh đạo gặp trực tiếp sau nhiều năm. Chuyến thăm diễn ra ngay sau hội nghị thượng đỉnh Mỹ-Trung-Nga, và được phân tích là thể hiện rõ nỗ lực của Bắc Kinh muốn chủ động quản lý môi trường an ninh Đông Bắc Á. Phía Triều Tiên được cho là chủ yếu nhằm mục tiêu yêu cầu hỗ trợ kinh tế và vận động nới lỏng trừng phạt. Việc Kim Jong Un tiếp tục nâng cao hiện diện quốc tế sau chuyến thăm Nga gặp Putin cũng được chú ý. Chính phủ Nhật Bản đang theo dõi sát tình hình và các bộ liên quan đang tăng cường thu thập thông tin.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-01 · <a href="https://news.yahoo.co.jp/topics/top-picks" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">国賓</td>
+              <td class="reading">こくひん</td>
+              <td class="hanviet">quốc tân</td>
+              <td class="meaning">quốc khách, khách mời chính thức của nhà nước</td>
+            </tr>
+            <tr>
+              <td class="jp-word">外交筋</td>
+              <td class="reading">がいこうすじ</td>
+              <td class="hanviet">ngoại giao tuyến</td>
+              <td class="meaning">nguồn tin ngoại giao</td>
+            </tr>
+            <tr>
+              <td class="jp-word">制裁緩和</td>
+              <td class="reading">せいさいかんわ</td>
+              <td class="hanviet">chế tài hoãn hòa</td>
+              <td class="meaning">nới lỏng trừng phạt</td>
+            </tr>
+            <tr>
+              <td class="jp-word">安全保障</td>
+              <td class="reading">あんぜんほしょう</td>
+              <td class="hanviet">an toàn bảo chướng</td>
+              <td class="meaning">an ninh, đảm bảo an toàn</td>
+            </tr>
+            <tr>
+              <td class="jp-word">存在感</td>
+              <td class="reading">そんざいかん</td>
+              <td class="hanviet">tồn tại cảm</td>
+              <td class="meaning">sự hiện diện, tầm ảnh hưởng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">注視</td>
+              <td class="reading">ちゅうし</td>
+              <td class="hanviet">chú thị</td>
+              <td class="meaning">theo dõi sát sao</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～とみられる</strong> — được xem là ~, có vẻ là ~ (phán đoán khách quan)
+            <div class="example">
+              <span class="jp">経済支援の要請が主要な目的とみられる。</span>
+              <span class="vi">Yêu cầu hỗ trợ kinh tế được xem là mục tiêu chính.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に続き</strong> — tiếp theo sau ~, kế tiếp ~
+            <div class="example">
+              <span class="jp">ロシア訪問に続き、今度は中国を訪問する。</span>
+              <span class="vi">Tiếp theo sau chuyến thăm Nga, lần này lại đến thăm Trung Quốc.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A3</span>国費1480億円「日本版スターリンク」始動——楽天AST、2029年3月の運用開始に向け衛星網構築へ</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          総務省が1480億円の国費を投じる「日本版直接通信衛星サービス（J-LEO）」が本格的に動き出した。11月9日、楽天モバイルと米AST SpaceMobileの合弁会社「楽天AST」が設立され、2029年3月を目標とした衛星コンステレーション構築が開始された。J-LEOは既存のスマートフォンと通信できる直接通信型の衛星サービスで、山岳部や離島、海上、災害時などの通信空白地帯を補完する役割を担う。外国サービスのスターリンクと違い、日本が自国で運営・管理するネットワークを持つことが最大の特徴だ。ITU届出「J-BLUEBIRD-NGSO」では約43度の軌道傾斜角に136機の衛星が計画されており、2年4カ月のうちにニュー・グレン打上げを10回前後実施する必要がある。
+        </p>
+        <div class="translation-vi">
+          "J-LEO" — dịch vụ vệ tinh thông tin trực tiếp theo phong cách Nhật Bản với 1.480 tỷ yên ngân sách nhà nước — đã chính thức khởi động. Ngày 9/11, công ty liên doanh "Rakuten AST" giữa Rakuten Mobile và AST SpaceMobile của Mỹ được thành lập, bắt đầu xây dựng mạng lưới vệ tinh hướng tới mục tiêu vận hành vào tháng 3/2029. J-LEO là dịch vụ vệ tinh thông tin trực tiếp với điện thoại thông minh hiện có, bù đắp vùng phủ sóng tại núi, đảo nhỏ, biển và trong thiên tai. Điểm khác biệt lớn nhất so với Starlink là Nhật Bản sẽ tự sở hữu và vận hành mạng lưới. Theo đăng ký ITU "J-BLUEBIRD-NGSO", kế hoạch bao gồm 136 vệ tinh ở quỹ đạo nghiêng khoảng 43 độ, và sẽ cần khoảng 10 lần phóng New Glenn trong vòng 2 năm 4 tháng tới.
+        </div>
+        <div class="source">
+          出典: ITmedia · 2026-12-01 · <a href="https://www.itmedia.co.jp/news/article/2612/01/2000003451/" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">衛星</td>
+              <td class="reading">えいせい</td>
+              <td class="hanviet">vệ tinh</td>
+              <td class="meaning">vệ tinh</td>
+            </tr>
+            <tr>
+              <td class="jp-word">合弁会社</td>
+              <td class="reading">ごうべんがいしゃ</td>
+              <td class="hanviet">hợp biện hội xã</td>
+              <td class="meaning">công ty liên doanh</td>
+            </tr>
+            <tr>
+              <td class="jp-word">軌道傾斜角</td>
+              <td class="reading">きどうけいしゃかく</td>
+              <td class="hanviet">quỹ đạo khuynh tà giác</td>
+              <td class="meaning">góc nghiêng quỹ đạo (orbital inclination)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">通信空白地帯</td>
+              <td class="reading">つうしんくうはくちたい</td>
+              <td class="hanviet">thông tín không bạch địa đới</td>
+              <td class="meaning">vùng không có phủ sóng liên lạc</td>
+            </tr>
+            <tr>
+              <td class="jp-word">コンステレーション</td>
+              <td class="reading">コンステレーション</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">constellation — mạng lưới vệ tinh</td>
+            </tr>
+            <tr>
+              <td class="jp-word">国費</td>
+              <td class="reading">こくひ</td>
+              <td class="hanviet">quốc phí</td>
+              <td class="meaning">ngân sách nhà nước</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を目標とした</strong> — lấy ~ làm mục tiêu, hướng tới ~
+            <div class="example">
+              <span class="jp">2029年3月の運用開始を目標とした衛星網を構築している。</span>
+              <span class="vi">Đang xây dựng mạng lưới vệ tinh hướng tới mục tiêu vận hành vào tháng 3/2029.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に投じる</strong> — đổ vào ~, đầu tư vào ~
+            <div class="example">
+              <span class="jp">政府は1480億円の国費をこの事業に投じた。</span>
+              <span class="vi">Chính phủ đã đổ 1.480 tỷ yên ngân sách nhà nước vào dự án này.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A4 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A4</span>SES「エンジニアのミカタ」が自己破産申請へ——経歴詐称疑惑から約2カ月で負債13.7億円</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          SES（システムエンジニアリングサービス）企業の「エンジニアのミカタ」（新宿区）が11月30日に事業停止し、自己破産の準備に入ったことが明らかになった。負債総額は約13億7千万円で、債権者は700名以上に上るとされ、うち約500名が未払い賃金の債権者とみられる。同社は2020年に設立後、急激な成長を遂げ、直近年度には売上高が約30億円に達する見通しだったが、2026年9月末にXで経歴詐称疑惑が告発されたことを機に信用が失墜した。10月に社長が一部不正を認めてXで謝罪したものの、その後も信頼回復には至らず、追加投資の見通しが立たないまま資金難となった。同社はエンジニアへの高い還元率（83%）を売りにしており、ホンダ兄弟（本田圭佑氏）らが450億円出資に参加していたことでも知られる。
+        </p>
+        <div class="translation-vi">
+          Công ty SES (dịch vụ kỹ thuật phần mềm) "Engineer no Mikata" (quận Shinjuku) đã dừng hoạt động vào ngày 30/11 và chuẩn bị nộp đơn phá sản. Tổng số nợ khoảng 13,7 tỷ yên với hơn 700 chủ nợ, trong đó khoảng 500 người được cho là có quyền đòi lương chưa thanh toán. Công ty được thành lập năm 2020 và tăng trưởng mạnh, nhưng bắt đầu sụp đổ sau khi nghi vấn làm giả kinh nghiệm (resume fraud) bị tố cáo trên X vào cuối tháng 9/2026. Dù CEO đã xin lỗi công khai trên X vào tháng 10, uy tín vẫn không được phục hồi và triển vọng đầu tư thêm không còn, dẫn đến khủng hoảng tài chính. Công ty nổi tiếng với tỷ lệ hoàn trả 83% cho kỹ sư và từng có Honda Keisuke (và nhà đầu tư X&KSKs) tham gia đầu tư 450 triệu yên.
+        </div>
+        <div class="source">
+          出典: ITmedia · 2026-12-01 · <a href="https://www.itmedia.co.jp/news/article/2612/01/2000003584/" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">自己破産</td>
+              <td class="reading">じこはさん</td>
+              <td class="hanviet">tự kỷ phá sản</td>
+              <td class="meaning">tự nguyện phá sản (voluntary bankruptcy)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">負債総額</td>
+              <td class="reading">ふさいそうがく</td>
+              <td class="hanviet">phụ trái tổng ngạch</td>
+              <td class="meaning">tổng số nợ</td>
+            </tr>
+            <tr>
+              <td class="jp-word">債権者</td>
+              <td class="reading">さいけんしゃ</td>
+              <td class="hanviet">trái quyền giả</td>
+              <td class="meaning">chủ nợ</td>
+            </tr>
+            <tr>
+              <td class="jp-word">経歴詐称</td>
+              <td class="reading">けいれきさしょう</td>
+              <td class="hanviet">kinh lịch trá xưng</td>
+              <td class="meaning">làm giả lý lịch/kinh nghiệm (resume fraud)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">信用失墜</td>
+              <td class="reading">しんようしっつい</td>
+              <td class="hanviet">tín dụng thất trụy</td>
+              <td class="meaning">mất uy tín, sụp đổ niềm tin</td>
+            </tr>
+            <tr>
+              <td class="jp-word">還元率</td>
+              <td class="reading">かんげんりつ</td>
+              <td class="hanviet">hoàn nguyên suất</td>
+              <td class="meaning">tỷ lệ hoàn trả (return rate)</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を機に</strong> — lấy ~ làm cơ hội/bước ngoặt, kể từ khi ~
+            <div class="example">
+              <span class="jp">経歴詐称の告発を機に、会社への信用が失墜した。</span>
+              <span class="vi">Kể từ khi bị tố cáo làm giả kinh nghiệm, uy tín của công ty đã sụp đổ.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～には至らず</strong> — không đạt tới mức ~, không đến nỗi ~
+            <div class="example">
+              <span class="jp">謝罪したものの、信頼回復には至らなかった。</span>
+              <span class="vi">Dù đã xin lỗi, nhưng vẫn không đạt tới mức phục hồi niềm tin.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A5 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A5</span>「ロリポップ！」パスワード平文保存問題——GMOペパボが約12万件流出を公表</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          老舗レンタルサーバーサービス「ロリポップ！」を運営するGMOペパボは、外部からの不正アクセスによりユーザーのパスワードを含む約12万件の個人情報が流出したことを発表した。ITmediaの取材に対し同社はパスワードを平文（ハッシュ化なし）で保存していたことを認めたが、当初の発表ではこの事実に触れていなかったとされる。セキュリティ業界では古くから「パスワードは必ずハッシュ化して保存すべき」という基本原則が確立されているにもかかわらず、実際には平文保存を続けている事業者が一定数存在する実態が改めて浮き彫りになった。ユーザーに対してはすぐにパスワードを変更するよう呼びかけており、被害範囲の調査は継続中だ。
+        </p>
+        <div class="translation-vi">
+          GMO Pepabo, nhà điều hành dịch vụ hosting lâu đời "Lolipop!", tuyên bố rằng khoảng 120.000 thông tin cá nhân bao gồm mật khẩu người dùng đã bị lộ do xâm nhập trái phép từ bên ngoài. Trả lời phỏng vấn ITmedia, công ty thừa nhận đã lưu trữ mật khẩu dưới dạng văn bản thô (plain text — không băm/hash), dù thực tế này không được đề cập trong thông báo ban đầu. Sự cố này một lần nữa làm nổi bật thực trạng rằng vẫn còn nhiều nhà cung cấp dịch vụ lưu mật khẩu plain text, dù nguyên tắc cơ bản "luôn phải hash mật khẩu trước khi lưu" đã được thiết lập từ lâu trong ngành bảo mật. Người dùng được khuyến nghị đổi mật khẩu ngay lập tức, và cuộc điều tra phạm vi thiệt hại vẫn đang tiếp tục.
+        </div>
+        <div class="source">
+          出典: ITmedia · 2026-12-01 · <a href="https://www.itmedia.co.jp/news/article/2612/01/2000003585/" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">平文</td>
+              <td class="reading">ひらぶん / へいぶん</td>
+              <td class="hanviet">bình văn</td>
+              <td class="meaning">plain text — văn bản chưa mã hóa</td>
+            </tr>
+            <tr>
+              <td class="jp-word">不正アクセス</td>
+              <td class="reading">ふせいアクセス</td>
+              <td class="hanviet">bất chính truy cập</td>
+              <td class="meaning">truy cập trái phép (unauthorized access)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">流出</td>
+              <td class="reading">りゅうしゅつ</td>
+              <td class="hanviet">lưu xuất</td>
+              <td class="meaning">rò rỉ, lộ thông tin</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ハッシュ化</td>
+              <td class="reading">ハッシュか</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">băm mật khẩu (hashing)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">浮き彫り</td>
+              <td class="reading">うきぼり</td>
+              <td class="hanviet">phù điêu</td>
+              <td class="meaning">làm nổi bật, bộc lộ rõ ràng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">呼びかける</td>
+              <td class="reading">よびかける</td>
+              <td class="hanviet">hô triệu</td>
+              <td class="meaning">kêu gọi, khuyến nghị</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～にもかかわらず</strong> — mặc dù ~, dù ~ nhưng vẫn ~ (tương phản)
+            <div class="example">
+              <span class="jp">基本原則が確立されているにもかかわらず、平文保存を続けている事業者が存在する。</span>
+              <span class="vi">Mặc dù nguyên tắc cơ bản đã được thiết lập, vẫn có nhà cung cấp tiếp tục lưu plain text.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION B: JAPAN TECH -->
+<section id="japan-tech" class="digest-section">
+  <h2 class="section-title">🇯🇵 Tech / AI in Japanese</h2>
+
+  <!-- B1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B1</span>Claude Codeの判断を育てる仕組み——確認に推奨を付けさせ、後で「答え合わせ」する手法</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          株式会社アクティブコアのエンジニアSeい氏は、Claude Codeから発生する大量の確認リクエストを効率的に処理するため独自のワークフローを開発した。核心的なアイデアは「AIが確認を求める際には必ず推奨選択肢を添付させ、後日その推奨が正しかったかどうかを検証する」という仕組みだ。3営業日で180件の確認が発生した実験では、約97件に回答した。推奨なしの確認をツールが拒否する設定にし、外部効果がある操作（メッセージ送信、main into merge、削除）は例外として人間の承認を維持する。第1ラウンド（441件、11月9〜22日）では51%が確認不要と判明し、推奨通り進んだ場合は77%が良好な結果だった。CLAUDE.mdに「確認する際は必ず推奨選択肢と理由を添えること」というルールを追加するだけで試せる実践的な手法として注目されている。
+        </p>
+        <div class="translation-vi">
+          Kỹ sư Sei của ActiveCore đã phát triển workflow độc đáo để xử lý hiệu quả số lượng lớn yêu cầu xác nhận từ Claude Code. Ý tưởng cốt lõi là "bắt buộc AI phải đính kèm lựa chọn được đề xuất khi xin xác nhận, sau đó kiểm tra xem đề xuất đó có đúng không". Trong thí nghiệm phát sinh 180 yêu cầu xác nhận trong 3 ngày làm việc, khoảng 97 yêu cầu được phản hồi. Tool được cấu hình từ chối những xác nhận không có đề xuất, và các thao tác có tác động bên ngoài (gửi message, merge vào main, xóa) vẫn giữ nguyên yêu cầu phê duyệt của con người. Vòng 1 (441 câu hỏi, 9-22/11) cho thấy 51% không cần hỏi, và khi theo đúng đề xuất thì 77% có kết quả tốt. Phương pháp thực tiễn này thu hút sự chú ý: chỉ cần thêm rule vào CLAUDE.md là có thể thử nghiệm ngay.
+        </div>
+        <div class="source">
+          出典: Zenn (アクティブコア/Sei) · 2026-11-28 · <a href="https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">確認リクエスト</td>
+              <td class="reading">かくにんリクエスト</td>
+              <td class="hanviet">xác nhận</td>
+              <td class="meaning">yêu cầu xác nhận (confirmation request)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">推奨</td>
+              <td class="reading">すいしょう</td>
+              <td class="hanviet">suy tưởng</td>
+              <td class="meaning">đề xuất, khuyến nghị</td>
+            </tr>
+            <tr>
+              <td class="jp-word">検証</td>
+              <td class="reading">けんしょう</td>
+              <td class="hanviet">kiểm chứng</td>
+              <td class="meaning">kiểm tra, xác minh (verification)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">外部効果</td>
+              <td class="reading">がいぶこうか</td>
+              <td class="hanviet">ngoại bộ hiệu quả</td>
+              <td class="meaning">tác động bên ngoài (external side effects)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ワークフロー</td>
+              <td class="reading">ワークフロー</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">workflow — quy trình làm việc</td>
+            </tr>
+            <tr>
+              <td class="jp-word">答え合わせ</td>
+              <td class="reading">こたえあわせ</td>
+              <td class="hanviet">đáp hợp</td>
+              <td class="meaning">kiểm tra đáp án, so sánh kết quả</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～際には</strong> — khi ~, trong trường hợp ~ (nhấn mạnh hoàn cảnh)
+            <div class="example">
+              <span class="jp">AIが確認を求める際には、必ず推奨選択肢を添付させる。</span>
+              <span class="vi">Khi AI xin xác nhận, bắt buộc phải đính kèm lựa chọn được đề xuất.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～だけで試せる</strong> — chỉ cần ~ là có thể thử
+            <div class="example">
+              <span class="jp">CLAUDE.mdにルールを追加するだけで試せる実践的な手法だ。</span>
+              <span class="vi">Đây là phương pháp thực tiễn có thể thử chỉ bằng cách thêm rule vào CLAUDE.md.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B2</span>Web標準動向 2026年11月版——CSS空間レイアウト、Immutable ArrayBuffer、WCAG 3の新方向性</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          サイボウズのフロントエンドチームが11月のWeb標準動向をまとめた月次レポートを公開した。HTML面では、`&lt;select&gt;`内に`&lt;input&gt;`を含められるようにする仕様変更のChromiumシップ意向や、宣言的HTMLフラグメントインクルードのための`&lt;template for&gt;`がWHATWG Stage 1に到達したことが取り上げられた。CSS面では、WebKitがvisionOS向けの空間CSSプロパティ（`spatial: portal`）をプレビュー公開し、Safari 27.3でAdaptive Dark Mode機能が導入された。JavaScript面では、TC39会議117でImmutable ArrayBuffer（Stage 3）やAbortControllerサブセット（Stage 2）の提案が行われた。またWCAG 3の新方向として「Accessibility Supported」要件を事業者の自己申告制に変更する探索的な決議がなされた。
+        </p>
+        <div class="translation-vi">
+          Nhóm frontend của Cybozu đã công bố báo cáo tổng hợp hàng tháng về xu hướng tiêu chuẩn web tháng 11. Về HTML, nổi bật là ý định ship của Chromium cho việc cho phép `&lt;input&gt;` bên trong `&lt;select&gt;`, và `&lt;template for&gt;` cho declarative HTML fragment include đạt WHATWG Stage 1. Về CSS, WebKit đã preview spatial CSS property (`spatial: portal`) cho visionOS, và Safari 27.3 ra mắt tính năng Adaptive Dark Mode. Về JavaScript, TC39 lần 117 đề xuất Immutable ArrayBuffer (Stage 3) và AbortController subset (Stage 2). Về WCAG 3, có quyết nghị thay yêu cầu "Accessibility Supported" bằng cơ chế tự công bố của nhà cung cấp dịch vụ — còn ở giai đoạn khám phá.
+        </div>
+        <div class="source">
+          出典: Zenn (サイボウズ フロントエンド) · 2026-12-01 · <a href="https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">宣言的</td>
+              <td class="reading">せんげんてき</td>
+              <td class="hanviet">tuyên ngôn đích</td>
+              <td class="meaning">declarative — khai báo (đối lập với imperative)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">空間</td>
+              <td class="reading">くうかん</td>
+              <td class="hanviet">không gian</td>
+              <td class="meaning">không gian (spatial — dùng cho visionOS AR/VR)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">標準化</td>
+              <td class="reading">ひょうじゅんか</td>
+              <td class="hanviet">tiêu chuẩn hóa</td>
+              <td class="meaning">standardization</td>
+            </tr>
+            <tr>
+              <td class="jp-word">提案</td>
+              <td class="reading">ていあん</td>
+              <td class="hanviet">đề án</td>
+              <td class="meaning">đề xuất (proposal)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">動向</td>
+              <td class="reading">どうこう</td>
+              <td class="hanviet">động hướng</td>
+              <td class="meaning">xu hướng, diễn biến</td>
+            </tr>
+            <tr>
+              <td class="jp-word">探索的</td>
+              <td class="reading">たんさくてき</td>
+              <td class="hanviet">thám sách đích</td>
+              <td class="meaning">exploratory — còn ở giai đoạn khám phá</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～が取り上げられた</strong> — được đề cập đến, được nêu ra (passive)
+            <div class="example">
+              <span class="jp">HTMLの新仕様への移行意向が取り上げられた。</span>
+              <span class="vi">Ý định chuyển đổi sang spec HTML mới đã được đề cập.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に到達した</strong> — đã đạt tới mức ~, đã đến giai đoạn ~
+            <div class="example">
+              <span class="jp">`&lt;template for&gt;`がWHATWG Stage 1に到達した。</span>
+              <span class="vi">`&lt;template for&gt;` đã đạt WHATWG Stage 1.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B3</span>MCP仕様、今後のアップデートは3月と9月の半年ごとに定期化——安定したエコシステムへ向け</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          Model Context Protocol（MCP）の仕様管理チームは、今後の仕様アップデートを毎年3月と9月の半年ごとに定期的に行うと発表した。これまで不定期だったリリーススケジュールが予測可能な形式に移行することで、MCP対応ツールやサーバーを開発している企業・個人が計画的に対応できるようになる。MCPはAnthropicが主導するオープン仕様であり、AIエージェントが外部ツールやデータソースと接続するための標準プロトコルとして急速に普及している。半年ごとの定期リリースはMCPエコシステムのさらなる成熟を促すと期待されており、破壊的変更の影響を最小化しながら機能追加を進めていく方針が示された。
+        </p>
+        <div class="translation-vi">
+          Nhóm quản lý đặc tả Model Context Protocol (MCP) đã thông báo sẽ định kỳ cập nhật spec mỗi năm hai lần vào tháng 3 và tháng 9. Việc chuyển từ lịch phát hành bất thường sang format có thể dự đoán sẽ giúp các công ty và cá nhân phát triển tool và server hỗ trợ MCP lên kế hoạch tốt hơn. MCP là đặc tả mở do Anthropic dẫn đầu, đang nhanh chóng phổ biến như giao thức chuẩn để AI agent kết nối với tool và nguồn dữ liệu bên ngoài. Lịch phát hành định kỳ 6 tháng được kỳ vọng thúc đẩy hệ sinh thái MCP trưởng thành hơn, đồng thời giảm thiểu tác động của các thay đổi phá vỡ tương thích.
+        </div>
+        <div class="source">
+          出典: Publickey · 2026-11-29 · <a href="https://www.publickey1.jp/blog/26/mcp39.html" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">仕様</td>
+              <td class="reading">しよう</td>
+              <td class="hanviet">tư dạng</td>
+              <td class="meaning">đặc tả, specification</td>
+            </tr>
+            <tr>
+              <td class="jp-word">定期的</td>
+              <td class="reading">ていきてき</td>
+              <td class="hanviet">định kỳ đích</td>
+              <td class="meaning">định kỳ, có lịch cố định</td>
+            </tr>
+            <tr>
+              <td class="jp-word">エコシステム</td>
+              <td class="reading">エコシステム</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">ecosystem — hệ sinh thái</td>
+            </tr>
+            <tr>
+              <td class="jp-word">破壊的変更</td>
+              <td class="reading">はかいてきへんこう</td>
+              <td class="hanviet">phá hoại đích biến canh</td>
+              <td class="meaning">breaking change — thay đổi phá vỡ tương thích</td>
+            </tr>
+            <tr>
+              <td class="jp-word">普及</td>
+              <td class="reading">ふきゅう</td>
+              <td class="hanviet">phổ cập</td>
+              <td class="meaning">phổ biến, lan rộng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">成熟</td>
+              <td class="reading">せいじゅく</td>
+              <td class="hanviet">thành thục</td>
+              <td class="meaning">trưởng thành, chín muồi</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～ようになる</strong> — trở nên có thể ~, đạt đến trạng thái ~ (thay đổi trạng thái)
+            <div class="example">
+              <span class="jp">予測可能な形式に移行することで、計画的に対応できるようになる。</span>
+              <span class="vi">Nhờ chuyển sang format có thể dự đoán, sẽ trở nên có thể lên kế hoạch ứng phó được.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～を促す</strong> — thúc đẩy ~, khuyến khích ~ (causative nuance)
+            <div class="example">
+              <span class="jp">定期リリースはエコシステムのさらなる成熟を促す。</span>
+              <span class="vi">Phát hành định kỳ sẽ thúc đẩy hệ sinh thái trưởng thành hơn nữa.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION C: GLOBAL TECH -->
+<section id="global-tech" class="digest-section">
+  <h2 class="section-title">🌐 Global Tech / AI (English)</h2>
+
+  <!-- C1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C1</span>Hetzner Launches EU Inference API — GDPR-Compliant, Zero Data Retention, GLM and Kolibri Models</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article (English)</div>
+        <p class="content-text lang-en">
+          Hetzner, the German cloud provider, has launched a production-ready Inference API hosted entirely in its own EU data centers. The service is OpenAI-compatible and runs on 100% renewable energy with waterless cooling. The key differentiator is a strict zero data retention policy: prompts, responses, and even partial prompt caches are never stored or used for training.
+
+          Available models include GLM 5.3 Flash (320B, multimodal, 1M context) at €0.10/M input tokens and GLM 5.3 (753B) at €0.63/M input, plus Kolibri 1 (78B, by European AI lab Aleph Alpha) at €0.07/M input. Embeddings via BGE M3 are priced at €0.01/M with free output. All models support a 4× cheaper cached input rate.
+
+          The API exposes standard OpenAI endpoints plus an Anthropic-style <code>/v1/messages</code> endpoint, making it a drop-in replacement for most client code. Rate limits default to 100 RPM per model per token and can be raised in the console. Notably, there is no free tier — Hetzner suggests capping a test token at €1. The service started as an internal experiment and is now Generally Available. HN discussion hit 353 upvotes with active debate on European AI sovereignty and the competitive pricing versus US providers.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">Drop-in EU alternative to OpenAI API with strong GDPR story; worth evaluating for EU-regulated workloads</span>
+        </div>
+        <div class="source">
+          Source: Hetzner · 2026-12-01 · Author: Hetzner Team ·
+          <a href="https://www.hetzner.com/ai/inference-api/" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
+        <div class="translation-vi">
+          Hetzner, nhà cung cấp đám mây Đức, đã ra mắt Inference API sẵn sàng cho production, được host hoàn toàn trong các data center EU của riêng họ. Dịch vụ tương thích OpenAI và chạy bằng 100% năng lượng tái tạo với hệ thống làm mát không dùng nước. Điểm khác biệt chính là chính sách zero data retention nghiêm ngặt: prompt, response và ngay cả phần cache tạm thời đều không bao giờ được lưu trữ hay dùng để train.
+
+          Các model hiện có bao gồm GLM 5.3 Flash (320B, đa phương thức, 1M context) giá €0,10/triệu token đầu vào, GLM 5.3 (753B) giá €0,63/triệu, cùng Kolibri 1 (78B, từ lab AI châu Âu Aleph Alpha) giá €0,07/triệu. Embedding qua BGE M3 chỉ €0,01/triệu với output miễn phí. Tất cả model đều hỗ trợ cached input rẻ hơn 4 lần.
+
+          API cung cấp đầy đủ endpoint OpenAI chuẩn cộng thêm endpoint kiểu Anthropic `/v1/messages`, giúp thay thế trực tiếp hầu hết code client hiện có. Rate limit mặc định 100 req/phút mỗi model mỗi token và có thể nâng qua console. Không có tier miễn phí — Hetzner đề xuất tạo token test với cap €1. Dịch vụ bắt đầu từ thực nghiệm nội bộ và nay đã Generally Available.
+        </div>
+        <div class="impact-note">
+          Nếu bạn đang build ứng dụng AI phục vụ người dùng EU hoặc cần tuân thủ GDPR, Hetzner Inference API là lựa chọn đáng đánh giá: giá cạnh tranh, không lưu dữ liệu, endpoint tương thích OpenAI — chỉ cần đổi base URL.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ khó</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
+            <tr>
+              <td class="term-en">Zero data retention</td>
+              <td class="term-pron">/ˈzɪrəʊ ˈdeɪtə rɪˈtenʃən/</td>
+              <td class="term-explain">Chính sách không lưu trữ dữ liệu — sau khi xử lý xong, prompt và response bị xóa ngay, không dùng để train hay phân tích</td>
+            </tr>
+            <tr>
+              <td class="term-en">Drop-in replacement</td>
+              <td class="term-pron">/drɒp ɪn rɪˈpleɪsmənt/</td>
+              <td class="term-explain">Thay thế trực tiếp không cần sửa code — có cùng API interface nên chỉ cần đổi base URL là chạy được</td>
+            </tr>
+            <tr>
+              <td class="term-en">Prompt caching</td>
+              <td class="term-pron">/prɒmpt ˈkæʃɪŋ/</td>
+              <td class="term-explain">Kỹ thuật lưu tạm phần đầu prompt vào bộ nhớ để tái dùng, giảm chi phí khi nhiều request dùng cùng system prompt dài</td>
+            </tr>
+            <tr>
+              <td class="term-en">Rate limit</td>
+              <td class="term-pron">/reɪt ˈlɪmɪt/</td>
+              <td class="term-explain">Giới hạn số request được phép gửi trong một đơn vị thời gian (ở đây: 100 req/phút mỗi model)</td>
+            </tr>
+            <tr>
+              <td class="term-en">Waterless cooling</td>
+              <td class="term-pron">/ˈwɔːtəlɪs ˈkuːlɪŋ/</td>
+              <td class="term-explain">Hệ thống làm mát data center không dùng nước, thân thiện môi trường hơn so với cooling truyền thống</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C2</span>Simon Willison: Three LLM Inflection Points in Twelve Months — Coding Agents, Fable-Class, 3D Modeling</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article (English)</div>
+        <p class="content-text lang-en">
+          Simon Willison's keynote at the AI Engineer Code Summit identifies three distinct inflection points in the past year, each marking a qualitative leap that changes how developers work with LLMs.
+
+          The first was <strong>coding agents</strong> (November 2025): Claude Opus 4.5 was the first model where Claude Code's default output was consistently usable, alongside OpenAI's Codex models. The second inflection was <strong>"Fable-class" models</strong> (June/July 2026): Claude Fable 5 introduced a category of model that can "solve your problem with brute force" — given a goal and the right tools, it figures out the rest. Willison's example is a mysterious-beep locator that triangulated a sound to within 40cm using microphones. He places Fable 5, 5.1, 5.2, Opus 5.5, GPT-6 Astra, and possibly Gemini 4 Neon in this class. The third inflection is <strong>3D modeling and game development</strong> (September/October 2026): frontier models got dramatically better at Blender and Three.js work. Opus 5.5 (released September 22, 2026) was "the first model I used that appeared to understand fun", making his Battledrones RTS game far more engaging.
+
+          The post closes with an open question about whether Fable 5.2 marks a fourth inflection: Willison notes it has been extremely productive and suggests that "if you can imagine and clearly describe a piece of software, Fable can build it."
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">Strategic framing of model capability leaps; useful mental model for choosing when to adopt new models in production</span>
+        </div>
+        <div class="source">
+          Source: simonwillison.net · 2026-11-24 · Author: Simon Willison ·
+          <a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
+        <div class="translation-vi">
+          Bài phát biểu của Simon Willison tại AI Engineer Code Summit xác định ba điểm bước ngoặt rõ ràng trong năm qua, mỗi điểm đánh dấu một bước nhảy vọt về chất lượng thay đổi cách developer làm việc với LLM.
+
+          Bước ngoặt đầu tiên là <strong>coding agents</strong> (tháng 11/2025): Claude Opus 4.5 là model đầu tiên mà output mặc định của Claude Code thường xuyên có thể dùng được, cùng với các model Codex của OpenAI. Bước ngoặt thứ hai là <strong>model "Fable-class"</strong> (tháng 6-7/2026): Claude Fable 5 tạo ra một thể loại model có thể "giải quyết vấn đề bằng brute force" — chỉ cần đưa mục tiêu và tool phù hợp, nó tự tìm ra cách làm. Ví dụ của Willison là một công cụ định vị tiếng bíp lạ trong nhà, tam giác hóa âm thanh tới trong vòng 40cm bằng microphone. Bước ngoặt thứ ba là <strong>3D modeling và game dev</strong> (tháng 9-10/2026): các model frontier cải thiện đáng kể với Blender và Three.js. Opus 5.5 là "model đầu tiên tôi dùng mà dường như hiểu khái niệm vui vẻ", giúp game RTS Battledrones của ông hấp dẫn hơn hẳn.
+
+          Bài kết với câu hỏi mở về việc Fable 5.2 có đánh dấu bước ngoặt thứ tư không: Willison nhận xét nó cực kỳ hiệu quả và cho rằng "nếu bạn có thể tưởng tượng và mô tả rõ ràng một phần mềm, Fable có thể build nó."
+        </div>
+        <div class="impact-note">
+          Framework "inflection point" của Willison rất hữu ích khi quyết định thời điểm nâng cấp model trong production: thay vì chạy theo mọi release, hãy chờ bước ngoặt thực sự làm thay đổi workflow. Fable-class hiện đã đủ mạnh để giao việc "goal + tools, không cần spec chi tiết".
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ khó</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
+            <tr>
+              <td class="term-en">Inflection point</td>
+              <td class="term-pron">/ɪnˈflekʃən pɔɪnt/</td>
+              <td class="term-explain">Điểm bước ngoặt — thời điểm một xu hướng thay đổi hướng hoặc tốc độ đột ngột; ở đây dùng để chỉ những cải thiện LLM làm thay đổi cơ bản cách developer làm việc</td>
+            </tr>
+            <tr>
+              <td class="term-en">Brute force</td>
+              <td class="term-pron">/bruːt fɔːrs/</td>
+              <td class="term-explain">Cách tiếp cận "thử tất cả khả năng" — ở đây Willison dùng theo nghĩa model đủ mạnh để không cần hướng dẫn chi tiết, cứ thử nhiều cách đến khi ra đúng kết quả</td>
+            </tr>
+            <tr>
+              <td class="term-en">Triangulate</td>
+              <td class="term-pron">/traɪˈæŋɡjʊleɪt/</td>
+              <td class="term-explain">Tam giác hóa — xác định vị trí bằng cách kết hợp nhiều điểm đo (ở đây: dùng nhiều microphone để xác định nguồn âm thanh)</td>
+            </tr>
+            <tr>
+              <td class="term-en">Frontier model</td>
+              <td class="term-pron">/ˈfrʌntɪər ˈmɒdəl/</td>
+              <td class="term-explain">Model tiên tiến nhất — các LLM mạnh nhất hiện tại từ các AI lab hàng đầu (Fable 5.2, GPT-6, Gemini 4 Neon...)</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C3</span>Draftmux: A GUI for Polishing the Text Your Coding Agent Writes — PR Descriptions, Issues, Slack Messages</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article (English)</div>
+        <p class="content-text lang-en">
+          Draftmux is a new MIT-licensed desktop tool that solves a specific friction point in AI-assisted development: the agent can write the code, but its PR descriptions, issue summaries, and Slack updates often need human polish. Rather than copying text out into another editor, Draftmux forks the agent session, preserving full conversation context, and opens a split view — Markdown on the left, live rendered preview on the right (with GitHub, Slack, rich text, or plain text targets).
+
+          The workflow starts with a slash command: <code>/draftmux &lt;description&gt;</code> from inside a Claude Code or Pi session forks the current agent. The forked agent writes the first draft based on the conversation. The user edits in the left pane; selecting text unlocks "Shorten" and "Tighten" actions, or plain-language chat requests that change only the selection. When done, <code>⌘⇧C</code> copies the formatted output for the target platform, or the user tells the agent to "file the issue."
+
+          Draftmux also works standalone: <code>draftmux README.md</code> opens any file as a draft with a fresh agent session scoped to that file's directory. The macOS app (Apple silicon, macOS 11+) has a command-line tool installer; Linux and Windows builds are also available. The HN Show HN post reached 101 points with 31 comments in its first hours.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge low">🟡 LOW</span>
+          <span class="impact-text">Niche but polished workflow tool for teams already heavy on Claude Code; not a must-have for every workflow</span>
+        </div>
+        <div class="source">
+          Source: draftmux.raine.dev / Hacker News · 2026-12-01 · Author: Raine Virta (@rane) ·
+          <a href="https://draftmux.raine.dev/" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
+        <div class="translation-vi">
+          Draftmux là công cụ desktop MIT mới giải quyết một điểm ma sát cụ thể trong quá trình phát triển có AI hỗ trợ: agent có thể viết code, nhưng PR description, tóm tắt issue, và tin nhắn Slack của nó thường cần người dùng chỉnh lại. Thay vì copy văn bản ra editor khác, Draftmux fork session agent — giữ nguyên toàn bộ ngữ cảnh hội thoại — và mở split view: Markdown bên trái, preview được render trực tiếp bên phải (hỗ trợ target GitHub, Slack, rich text, hoặc plain text).
+
+          Workflow bắt đầu bằng slash command: <code>/draftmux &lt;mô tả&gt;</code> từ bên trong session Claude Code hoặc Pi sẽ fork agent hiện tại. Agent fork tự viết bản nháp đầu dựa trên hội thoại. Người dùng chỉnh sửa ở ô trái; chọn văn bản sẽ mở khóa các action "Shorten" và "Tighten", hoặc có thể chat bằng ngôn ngữ tự nhiên để chỉ thay đổi phần đã chọn. Khi xong, `⌘⇧C` sao chép output định dạng cho platform đích, hoặc bảo agent "file the issue".
+
+          Draftmux cũng hoạt động độc lập: <code>draftmux README.md</code> mở bất kỳ file nào thành draft với session agent mới scoped vào thư mục của file đó. App macOS (Apple silicon, macOS 11+) có trình cài đặt command-line tool; bản Linux và Windows cũng có sẵn. Post Show HN đạt 101 upvote với 31 bình luận trong vài giờ đầu.
+        </div>
+        <div class="impact-note">
+          Nếu bạn dùng Claude Code hàng ngày và cảm thấy phiền khi phải chỉnh sửa PR description hay tóm tắt PR của agent, Draftmux giải quyết đúng vấn đề đó. Đặc biệt hữu ích khi cần giữ ngữ cảnh hội thoại trong khi viết lại văn bản.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ khó</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
+            <tr>
+              <td class="term-en">Fork (agent session)</td>
+              <td class="term-pron">/fɔːk/</td>
+              <td class="term-explain">Nhân bản một session agent — tạo bản copy riêng biệt kế thừa toàn bộ ngữ cảnh hội thoại từ session gốc, nhưng hoạt động độc lập từ điểm đó trở đi</td>
+            </tr>
+            <tr>
+              <td class="term-en">Split view</td>
+              <td class="term-pron">/splɪt vjuː/</td>
+              <td class="term-explain">Giao diện chia đôi màn hình — một bên là editor (Markdown raw), bên kia là preview được render thời gian thực</td>
+            </tr>
+            <tr>
+              <td class="term-en">Slash command</td>
+              <td class="term-pron">/slæʃ kəˈmɑːnd/</td>
+              <td class="term-explain">Lệnh bắt đầu bằng dấu `/` — cú pháp phổ biến trong AI coding tool để trigger hành động đặc biệt (ở đây: `/draftmux` fork session và mở editor)</td>
+            </tr>
+            <tr>
+              <td class="term-en">PR description</td>
+              <td class="term-pron">/piː ɑːr dɪˈskrɪpʃən/</td>
+              <td class="term-explain">Pull Request description — phần mô tả nội dung thay đổi, lý do, và cách test trong GitHub PR; thường cần viết cẩn thận để reviewer hiểu đúng</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<section class="prev-digests" aria-label="Bản tin gần đây">
+  <h3>📅 Bản tin trước đó</h3>
+  <ul class="prev-digests-list">
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-01_2000.html">2026-12-01 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-01_1500.html">2026-12-01 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-01_1000.html">2026-12-01 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-01_0500.html">2026-12-01 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-01_0000.html">2026-12-01 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-11-30_2000.html">2026-11-30 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-11-30_1500.html">2026-11-30 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-11-30_1000.html">2026-11-30 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-11-30_0500.html">2026-11-30 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-11-30_0000.html">2026-11-30 00:00</a></li>
+  </ul>
+</section>
+
+<footer>
+  <p>📚 デイリーダイジェスト | 2026-12-02 00:00 JST | 11 articles · JLPT N2+ · For SE/Cloud Engineer</p>
+  <p>Auto-generated by Claude Code Routine</p>
+</footer>
+
+<script>
+  (function() {
+    var buttons = document.querySelectorAll('.theme-toggle button');
+    var html = document.documentElement;
+
+    function applyTheme(theme) {
+      if (theme === 'system') {
+        html.removeAttribute('data-theme');
+      } else {
+        html.setAttribute('data-theme', theme);
+      }
+      localStorage.setItem('digest-theme', theme);
+      updateActiveButton(theme);
+    }
+
+    function updateActiveButton(theme) {
+      buttons.forEach(function(btn) {
+        if (btn.getAttribute('data-theme-value') === theme) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+    }
+
+    buttons.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        applyTheme(btn.getAttribute('data-theme-value'));
+      });
+    });
+
+    var current = localStorage.getItem('digest-theme') || 'system';
+    updateActiveButton(current);
+  })();
+</script>
+
+</body>
+</html>

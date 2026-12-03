@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-04T00:00:00+09:00",
+  "last_run_at": "2026-12-04T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-04T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6604960",
+        "https://news.yahoo.co.jp/pickup/6604972",
+        "https://news.yahoo.co.jp/pickup/6604973",
+        "https://www.jiji.com/jc/article?k=2026120309925&g=flash",
+        "https://www.jiji.com/jc/article?k=2026120300400&g=int",
+        "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+        "https://zenn.dev/kauche/articles/f8ca28fa05885f",
+        "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+        "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "https://github.com/MiniMax-AI/MiniMax-M4",
+        "https://openeurollm.eu/blog/prelude-announcement"
+      ],
+      "titles": [
+        "NY州で販売停止へ、AIぬいぐるみを贈る前に考えたい「会話の終わり方」",
+        "変わる郵便局「第4の本来業務」",
+        "「最強」培養筋肉 百円玉持ち上げ",
+        "日米財務相は、為替を含む市場動向に高い警戒感を持って連携することで一致した",
+        "トランプ氏、国防長官交代検討か　後任候補にＣＩＡ長官ら",
+        "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+        "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
+        "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+        "How Far Behind Are Open-Weight Models? A Data-Driven Analysis of the Proprietary Gap",
+        "MiniMax Introduces M4: 2.74T Parameter Open-Weight MoE with 1M Context and Agentic Benchmarks",
+        "Prelude 9B: OpenEuroLLM Consortium Releases First Fully Open European Language Model"
+      ]
+    },
     {
       "run_at": "2026-12-04T00:00:00+09:00",
       "urls": [
@@ -231,35 +260,6 @@
         "Anthropic Study: AI Agents Cause Experts to Defer 86% of the Time — Even When the Agent's Preference Is Random",
         "RSA-260 Factored Using AI-Assisted GPU Computing — 1024-bit RSA Timeline Now Under Scrutiny",
         "Armin Ronacher's \"Bob's Company\" — A Parable About What AI-Driven Downsizing Actually Does to Software Organizations"
-      ]
-    },
-    {
-      "run_at": "2026-12-02T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
-        "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-        "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-        "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-        "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
-        "https://www.publickey1.jp/blog/26/mcp39.html",
-        "https://www.hetzner.com/ai/inference-api/",
-        "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "https://draftmux.raine.dev/"
-      ],
-      "titles": [
-        "西武・隅田投手、異例の大幅昇給交渉——契約更改で1億円超の提示も",
-        "金正恩総書記、習近平主席の招待で中国を国賓訪問へ——北京の思惑と朝中関係の行方",
-        "国費1480億円「日本版スターリンク」始動——楽天AST、2029年3月の運用開始に向け衛星網構築へ",
-        "SES「エンジニアのミカタ」が自己破産申請へ——経歴詐称疑惑から約2カ月で負債13.7億円",
-        "「ロリポップ！」パスワード平文保存問題——GMOペパボが約12万件流出を公表",
-        "Claude Codeの判断を育てる仕組み——確認に推奨を付けさせ、後で「答え合わせ」する手法",
-        "Web標準動向 2026年11月版——CSS空間レイアウト、Immutable ArrayBuffer、WCAG 3の新方向性",
-        "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期化——安定したエコシステムへ向け",
-        "Hetzner Launches EU Inference API — GDPR-Compliant, Zero Data Retention, GLM and Kolibri Models",
-        "Simon Willison: Three LLM Inflection Points in Twelve Months — Coding Agents, Fable-Class, 3D Modeling",
-        "Draftmux: A GUI for Polishing the Text Your Coding Agent Writes — PR Descriptions, Issues, Slack Messages"
       ]
     }
   ]

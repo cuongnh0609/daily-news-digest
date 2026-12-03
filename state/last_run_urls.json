@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-03T15:00:00+09:00",
+  "last_run_at": "2026-12-03T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-03T20:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
+        "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+        "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+        "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+        "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+        "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      ],
+      "titles": [
+        "米大手8社が耐量子暗号への移行を「強く支持」——Anthropic・OpenAI・Amazon・Apple・Cloudflare・Google・Microsoft・Oracleが共同声明",
+        "AI動画生成「Kling 4.0」ハンズオン——カット割りもカメラワークも自由自在、映像制作のハードルが劇的に低下",
+        "韓国でAIメガネを使った大学入試不正が横行——高校生が「レンタル業者」として月26万円を稼ぐケースも",
+        "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に——モバイルアプリも全面刷新",
+        "「109シネマズ」に不正アクセス——個人情報9万件が漏えいか、オンラインチケット販売を停止",
+        "Skills over MCPで作業手順をスキル化し、共通AGENTS.mdを約1/3に削減——エージェント設計の新しいベストプラクティス",
+        "NotebookLMをClaude Codeで使う——公式MCPでメモを入れ、原本はGitに残す設計パターン",
+        "エージェントとUIの間にAG-UIを推す理由——TanStack AIを受け手に使ったプロトコル設計の実践",
+        "GitHub Actions Blocks pull_request_target by Default in Public Repos — Enforcement Begins December 2",
+        "Agent Harnesses Need Their eBPF: University of Texas Research Proposes Policy-Controlled Harness Extensions",
+        "Anthropic, OpenAI, Google, Apple, Microsoft, Amazon, Cloudflare, Oracle Issue Joint Statement on Post-Quantum Cryptography Transition"
+      ]
+    },
     {
       "run_at": "2026-12-03T15:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Hetzner Launches EU Inference API — GDPR-Compliant, Zero Data Retention, GLM and Kolibri Models",
         "Simon Willison: Three LLM Inflection Points in Twelve Months — Coding Agents, Fable-Class, 3D Modeling",
         "Draftmux: A GUI for Polishing the Text Your Coding Agent Writes — PR Descriptions, Issues, Slack Messages"
-      ]
-    },
-    {
-      "run_at": "2026-12-01T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
-        "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-        "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-        "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
-        "https://www.anthropic.com/news/ipo-close",
-        "https://cirg.org/statements/1/",
-        "https://www.crowdgpt.net/"
-      ],
-      "titles": [
-        "「書道」ユネスコ無形文化遺産への登録が決定——日本伝統文化として初の快挙",
-        "中国、日本人への査証免除措置をさらに2年延長——観光・経済交流の拡大に期待",
-        "「第3子に1千万円」の少子化対策案に首相が難色——財源確保と実効性に疑問の声",
-        "日産元代表取締役、一部有罪判決が確定へ——役員報酬過少申告めぐる法廷闘争が終結",
-        "Googleアカウント誤凍結問題、SMS認証による即時復旧を大幅拡充——AI開発環境利用が引き金に",
-        "AWS、AIエージェントで数学的に厳密なバグ検証を行う「Project C2」発表——Aurora・DynamoDBで約800件のバグを発見",
-        "AIエージェント時代のE2Eテストフレームワーク「e2e」——自然言語でテストを書き、AIがキャッシュで自己修復",
-        "Claude Dataでリソース管理ダッシュボードを作成——BacklogのCSVから数秒で稼働状況を可視化",
-        "Anthropic Closes $119.5B IPO — Largest AI Company Public Offering in History, Ticker ANT on Nasdaq",
-        "CIRG: Initial Assessment of Anthropic's Findings on Lattice Cryptography — Post-Quantum Standards Are Still Safe",
-        "CrowdGPT: A Collaboratively Trained Language Model Running on Volunteer Consumer GPUs"
       ]
     }
   ]

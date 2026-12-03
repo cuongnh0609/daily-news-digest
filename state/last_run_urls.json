@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-03T10:00:00+09:00",
+  "last_run_at": "2026-12-03T15:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-03T15:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003656/",
+        "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+        "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
+        "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+        "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+      ],
+      "titles": [
+        "OpenAI、SpaceX系「Grok Build」へのモデル提供を継続——方針転換し次世代AIも供給へ",
+        "Google、音声対話モデル「Gemini 4 Live」発表——応答0.39秒、70言語同時通訳にも対応",
+        "クアルコム、日本にロボット開発拠点を設立——「日本は最良のパートナー」と強調",
+        "AOKIのネット通販に不正アクセス——認証情報を悪用し個人情報が流出のおそれ",
+        "NVIDIAフアンCEO、GTC登壇で宇宙データセンター構想を披露——SpaceXとの共同設計「Kyber Galaxy」も発表",
+        "AIリサーチを「表面」で終わらせないために——grove-insight と grove-search スキルの実装記録",
+        "2027年、AIをどう捉えるか——Google Cloud JPが問う「次のフェーズ」への問いかけ",
+        "AWSとOpenAIが「FDE」で協力——Forward Deployed Engineeringで企業への深い技術支援を展開へ",
+        "The End of Freelance Web Development? One Developer's Year-Long Reckoning with AI",
+        "Lenny's Podcast: \"Coding Is Solved — Now What Do We Do?\" Simon Willison's Take on AI's Inflection Year",
+        "Nvidia and SpaceX to Co-Design \"Kyber Galaxy\": The First AI Datacenter Built for Orbital Deployment"
+      ]
+    },
     {
       "run_at": "2026-12-03T10:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Anthropic Closes $119.5B IPO — Largest AI Company Public Offering in History, Ticker ANT on Nasdaq",
         "CIRG: Initial Assessment of Anthropic's Findings on Lattice Cryptography — Post-Quantum Standards Are Still Safe",
         "CrowdGPT: A Collaboratively Trained Language Model Running on Volunteer Consumer GPUs"
-      ]
-    },
-    {
-      "run_at": "2026-12-01T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604676",
-        "https://news.yahoo.co.jp/pickup/6604674",
-        "https://news.yahoo.co.jp/pickup/6604669",
-        "https://news.yahoo.co.jp/pickup/6604677",
-        "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
-        "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
-        "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
-        "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
-        "https://blog.cloudflare.com/open-clairic/",
-        "https://github.com/QuixiAI/nvdriver"
-      ],
-      "titles": [
-        "衆院定数31減法案、衆院を通過——比例定数を176から145に削減、野党大半が反対",
-        "木原官房長官、議員会館でのパーティー開催疑惑——内規違反の可能性を否定",
-        "JR馬喰町駅で女性が突き落とされ死亡——「ホームドアのない駅を選んだ」と容疑者が供述",
-        "2026年「流行語大賞」は「りくりゅう」——ミラノ五輪金メダルのフィギュアスケートペアに決定",
-        "日本版DBS、システム開発をやり直し——AI活用の脆弱性調査で欠陥発覚、本格稼働は1年以上後ろ倒し",
-        "CursorがSpaceXSIのブランドで「Grok Build」に改名——エージェントの並列管理、Apps、SSH越しのリモート操作を追加",
-        "SSH越しのClaude Codeに手元マイクで音声入力——「micmux」ツールでターミナル操作を音声化",
-        "14個のLLMで誤字脱字チェックを比較——文脈誤りを発見できたのはGemini 4 Neonのみ",
-        "From One Claude Code Session to a Team of Agents — Building a Multi-Agent Dev Studio with SeaCat",
-        "Cloudflare Clairic and Clairic-flash Open-Weight Release — Structured Extraction Models Now on Hugging Face",
-        "Nvdriver: Clean-Room Open-Source Rust Linux Kernel Driver for Nvidia GPUs Hits 851 HN Points"
       ]
     }
   ]

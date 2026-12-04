@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-04T20:00:00+09:00",
+  "last_run_at": "2026-12-05T00:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-05T00:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605074",
+        "https://news.yahoo.co.jp/pickup/6605073",
+        "https://news.yahoo.co.jp/pickup/6605068",
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+        "https://zenn.dev/shoyomayabot/articles/se-work-in-the-agent-era",
+        "https://zenn.dev/ykbone/articles/202612-security-ai-hidden-text-github",
+        "https://zenn.dev/cvl/articles/claude-code-handy-tips",
+        "https://drawsolve.com/blog/building-with-ai",
+        "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+      ],
+      "titles": [
+        "米11月雇用6000人減 予想下回る",
+        "防衛費総額 首相来週にも表明へ",
+        "備蓄米の保管 3年に短縮する方針",
+        "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+        "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+        "AIエージェント時代、SEの仕事はどう変わるか：データで見る「書く」から「確かめる」への移動",
+        "【エージェントセキュリティ】GitHubのテキストに隠れたAIへの指示に注意",
+        "Claude Code の便利機能・小技集 ― /color・/fork から「!」「@」、モードの使い分けまで",
+        "5 Months Building With AI: Both the Doomers & Hype Crowd Are Wrong",
+        "Rex is now available to everyone",
+        "Intellectual Debt After Generative AI"
+      ]
+    },
     {
       "run_at": "2026-12-04T20:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "The End of Freelance Web Development? One Developer's Year-Long Reckoning with AI",
         "Lenny's Podcast: \"Coding Is Solved — Now What Do We Do?\" Simon Willison's Take on AI's Inflection Year",
         "Nvidia and SpaceX to Co-Design \"Kyber Galaxy\": The First AI Datacenter Built for Orbital Deployment"
-      ]
-    },
-    {
-      "run_at": "2026-12-03T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604860",
-        "https://news.yahoo.co.jp/pickup/6604866",
-        "https://news.yahoo.co.jp/pickup/6604861",
-        "https://news.yahoo.co.jp/pickup/6604863",
-        "https://news.yahoo.co.jp/pickup/6604875",
-        "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-        "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-        "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "https://github.com/finiteloop/truss"
-      ],
-      "titles": [
-        "日銀が追加利上げを本格検討、政策金利を1.5%に引き上げる公算",
-        "ロシア、拘束の北海道新聞記者を「目的外活動」と主張——日本側は即時解放を要求",
-        "ウーバーイーツに公取委が調査——専属契約の持ちかけが独禁法に抵触か",
-        "MLBがロックアウト突入——サラリーキャップをめぐり選手会と機構が対立",
-        "「恐怖新聞」の漫画家つのだじろうさんが死去——オカルト漫画の先駆者、享年90歳",
-        "「野良AIエージェント」を許さない——AWS Continuum for Agentsがマルチクラウド横断でエージェントを自動検出",
-        "AIがバイナリを直接最適化してコンパイラの -O3 を超える速度を達成、正しさをLean 4で証明",
-        "Google・Anthropic・OpenAIのモデル、どれが最も「不正行為」をするか——第三者機関が評価公開",
-        "NSA Issues Urgent Advisory: Migrate to Post-Quantum Cryptography Immediately",
-        "DeepMind: Autonomous Agents + Formal Verification Discover Faster Quantum Algorithms",
-        "Truss: A New Programming Language Designed to Be Written by AI Agents, Not Humans"
       ]
     }
   ]

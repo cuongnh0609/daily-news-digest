@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-05T00:00:00+09:00",
+  "last_run_at": "2026-12-05T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-05T05:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+        "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
+        "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
+        "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+        "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+        "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+        "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "https://an.dywa.ng/ecc.html"
+      ],
+      "titles": [
+        "NTTデータのシステム障害、8金融機関の融資業務に影響――ローン審査が一時停止",
+        "楽天証券、情報漏えい被害者への補償を発表――ステージング環境の設定ミスが原因",
+        "メルカリ、マイナンバーカードのDC APIを国内初採用――本人確認をデジタルで完結",
+        "Coinbase、耐量子暗号への移行で「コードレッド」宣言――2025年末までに主要システムを更新へ",
+        "さかなAI、スマートフォン向けチャットアプリをiOS・Android同時リリース",
+        "自分専用のAIコーディングエージェントハーネスを作る――Finatextのエージェント制御設計",
+        "AWS「Continuum for Agents」プレビュー公開――クラウド横断のAIエージェント検出・追跡基盤",
+        "VueからReactへの大規模移行でAIを活用したテスト設計――hacobell流・フロントエンドリプレイス術",
+        "Anthropic Donates Agent Skills Framework to Agentic AI Foundation — Open Standard for Skill Sharing",
+        "Google Cloud Sends User to Collections After AI Alert Fires 10 Hours Late — $76K Bill from Vertex AI Runaway",
+        "Did AI Independently Rediscover a Cryptographic Attack NSA Had Known Since 2015?"
+      ]
+    },
     {
       "run_at": "2026-12-05T00:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "GitHub Actions Blocks pull_request_target by Default in Public Repos — Enforcement Begins December 2",
         "Agent Harnesses Need Their eBPF: University of Texas Research Proposes Policy-Controlled Harness Extensions",
         "Anthropic, OpenAI, Google, Apple, Microsoft, Amazon, Cloudflare, Oracle Issue Joint Statement on Post-Quantum Cryptography Transition"
-      ]
-    },
-    {
-      "run_at": "2026-12-03T15:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-        "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-        "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-        "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
-        "https://www.itmedia.co.jp/news/article/2612/03/2000003656/",
-        "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
-        "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
-        "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-        "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-        "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-        "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
-      ],
-      "titles": [
-        "OpenAI、SpaceX系「Grok Build」へのモデル提供を継続——方針転換し次世代AIも供給へ",
-        "Google、音声対話モデル「Gemini 4 Live」発表——応答0.39秒、70言語同時通訳にも対応",
-        "クアルコム、日本にロボット開発拠点を設立——「日本は最良のパートナー」と強調",
-        "AOKIのネット通販に不正アクセス——認証情報を悪用し個人情報が流出のおそれ",
-        "NVIDIAフアンCEO、GTC登壇で宇宙データセンター構想を披露——SpaceXとの共同設計「Kyber Galaxy」も発表",
-        "AIリサーチを「表面」で終わらせないために——grove-insight と grove-search スキルの実装記録",
-        "2027年、AIをどう捉えるか——Google Cloud JPが問う「次のフェーズ」への問いかけ",
-        "AWSとOpenAIが「FDE」で協力——Forward Deployed Engineeringで企業への深い技術支援を展開へ",
-        "The End of Freelance Web Development? One Developer's Year-Long Reckoning with AI",
-        "Lenny's Podcast: \"Coding Is Solved — Now What Do We Do?\" Simon Willison's Take on AI's Inflection Year",
-        "Nvidia and SpaceX to Co-Design \"Kyber Galaxy\": The First AI Datacenter Built for Orbital Deployment"
       ]
     }
   ]

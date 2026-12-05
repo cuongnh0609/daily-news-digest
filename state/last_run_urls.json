@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-06T00:00:00+09:00",
+  "last_run_at": "2026-12-06T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-06T05:00:00+09:00",
+      "urls": [
+        "https://www.jiji.com/jc/article?k=2026120500342&g=pol&m=rss",
+        "https://www.jiji.com/jc/article?k=2026120500432&g=soc&m=rss",
+        "https://news.yahoo.co.jp/pickup/6605159",
+        "https://www.jiji.com/jc/article?k=2026120500406&g=soc&m=rss",
+        "https://www.jiji.com/jc/article?k=2026120500468&g=soc&m=rss",
+        "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+        "https://zenn.dev/contrea/articles/8f46067b3071da",
+        "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://github.com/openai/mcpfs",
+        "https://mistral.ai/products/vibe/"
+      ],
+      "titles": [
+        "防衛費積み増し検討、最大70兆円視野に――高市首相が近く判断",
+        "水俣病公式確認70年――胎児性患者・坂本しのぶさんとドクさんが熊本で対談",
+        "阿部詩、まさかの反則負け――柔道GS東京で因縁のウズベク選手に雪辱ならず",
+        "東・西日本、8日にかけて大雨・突風に注意――前線停滞で九州北部に120ミリ予想",
+        "SCOグループ代表が傷害容疑で逮捕――JFA、パートナー契約の終了を発表",
+        "NotebookLM を Claude Code で使う――公式 MCP でメモを Git に残しながら横断検索",
+        "Orca Bots が便利すぎたので色々作ってみた――PRレビュー・朝スケジュール・Claudeセッション改善ボットを実装",
+        "Claude が Apple Watch での音声対話に対応――全プラン・全言語で即日リリース",
+        "Anthropic and OpenAI Issue Joint Statement on AI-Discovered Cryptographic Weaknesses",
+        "OpenAI Releases mcpfs — Mount MCP Servers as a Linux Filesystem",
+        "Mistral Renames Le Chat to Vibe, Launches Dedicated Coding Agent for Large Codebases"
+      ]
+    },
     {
       "run_at": "2026-12-06T00:00:00+09:00",
       "urls": [
@@ -202,122 +231,6 @@
         "GitHub Copilot Server-to-Server Authentication Now Generally Available",
         "CodeQL 2.27.5 Now Tracks Tainted Input to MCP Servers in JS, TS, and Python",
         "ty 1.0: Astral's Python Type Checker Reaches Production Stability — 24x Faster at OpenAI"
-      ]
-    },
-    {
-      "run_at": "2026-12-04T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605024",
-        "https://news.yahoo.co.jp/pickup/6605021",
-        "https://news.yahoo.co.jp/pickup/6605020",
-        "https://news.yahoo.co.jp/pickup/6605026",
-        "https://news.yahoo.co.jp/pickup/6605022",
-        "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
-        "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
-        "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
-        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-        "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-      ],
-      "titles": [
-        "高市前経済安保相、政治資金パーティー出席を文科相が認める――「政治とカネ」問題再燃か",
-        "核兵器禁止条約の「政治宣言」草案が判明――核保有国との溝埋める内容か",
-        "中低所得者への経済支援、現金給付「最大10万円」で政府が最終調整へ",
-        "祖父母ら3人を殺害した男に無期懲役の判決――裁判所「更生可能性を考慮」",
-        "丸亀製麺、12月24日ディナータイムを全店休業へ――従業員への特別配慮、業界に波紋",
-        "AIエージェントの\"やらかし\"108件を再現テスト――主要5モデルのミス再発率は最大3割",
-        "GitHub Copilot FusionとAutoの違い、どのモデルが実際に使われたかを確認する方法",
-        "富士通が「フルスクラッチ国産LLM」を開発――Kozuchi PHOTON 35B A3B、Gemma 4と同等以上の性能主張",
-        "Qwen4-35B-A3B: Alibaba Releases New Open-Weight MoE Model Topping HuggingFace Leaderboards",
-        "GitHub Copilot Code Review Gains Dependency Vulnerability and License Compliance Scanning in Public Preview",
-        "Cognition Valued at $78B as Devin Bots Hit Scale — Latent Space AINews on the Agentic Funding Wave"
-      ]
-    },
-    {
-      "run_at": "2026-12-04T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604996",
-        "https://news.yahoo.co.jp/pickup/6604981",
-        "https://www.jiji.com/jc/article?k=2026120300650&g=soc",
-        "https://news.yahoo.co.jp/pickup/6604989",
-        "https://www.jiji.com/jc/article?k=2026120403672&g=int",
-        "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-        "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
-        "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
-        "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-        "https://blog.cloudflare.com/project-quantum-leap/",
-        "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-      ],
-      "titles": [
-        "日韓首脳会談、来年1月に福井で開催へ――岸田・ユン体制以降初の地方開催",
-        "エヌビディアCEO「半導体、供給網の過程で中国に密輸された」――米議会公聴会で証言",
-        "SNS起因の重大事件、18歳未満の被害者が昨年598人に急増――警察庁が対策強化を表明",
-        "経営破綻の恐れある私立大学、文科省が募集停止を勧告できる制度を新設へ",
-        "AI技術の発展、暗号資産に新たな脅威――ビットコイン、2年4カ月ぶりの安値に",
-        "Antigravity でエージェントスウォーム開発（後編）：12時間ベンチマークが明かした限界と playbook",
-        "雑な指示でもOK――Claude Codeを自分だけの「常駐エージェント」にする実践ガイド",
-        "「AI社員」の資料、管理職のチェックが甘くなる？――ボストン大・BCGが800人で実験",
-        "GitHub Copilot Adds 17 MCP Server Connectors — Azure DevOps, Trello, Cypress and More in Public Preview",
-        "Cloudflare to Be Fully Post-Quantum by 2027 — Project Quantum Leap Covers All Products and Internal Systems",
-        "Unmodified 748B DeepSeek-v4.1-Flash on a Single RTX 4090 — Axel Labs Demonstrates Sub-10B Equivalent Latency"
-      ]
-    },
-    {
-      "run_at": "2026-12-04T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604960",
-        "https://news.yahoo.co.jp/pickup/6604972",
-        "https://news.yahoo.co.jp/pickup/6604973",
-        "https://www.jiji.com/jc/article?k=2026120309925&g=flash",
-        "https://www.jiji.com/jc/article?k=2026120300400&g=int",
-        "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-        "https://zenn.dev/kauche/articles/f8ca28fa05885f",
-        "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-        "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-        "https://github.com/MiniMax-AI/MiniMax-M4",
-        "https://openeurollm.eu/blog/prelude-announcement"
-      ],
-      "titles": [
-        "NY州で販売停止へ、AIぬいぐるみを贈る前に考えたい「会話の終わり方」",
-        "変わる郵便局「第4の本来業務」",
-        "「最強」培養筋肉 百円玉持ち上げ",
-        "日米財務相は、為替を含む市場動向に高い警戒感を持って連携することで一致した",
-        "トランプ氏、国防長官交代検討か　後任候補にＣＩＡ長官ら",
-        "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-        "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
-        "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
-        "How Far Behind Are Open-Weight Models? A Data-Driven Analysis of the Proprietary Gap",
-        "MiniMax Introduces M4: 2.74T Parameter Open-Weight MoE with 1M Context and Agentic Benchmarks",
-        "Prelude 9B: OpenEuroLLM Consortium Releases First Fully Open European Language Model"
-      ]
-    },
-    {
-      "run_at": "2026-12-04T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6604970",
-        "https://www.jiji.com/jc/article?k=2026120300163&g=int",
-        "https://news.yahoo.co.jp/pickup/6604967",
-        "https://news.yahoo.co.jp/pickup/6604969",
-        "https://www.jiji.com/jc/article?k=2026120304299&g=spo",
-        "https://zenn.dev/wn_engineering/articles/2165b3f83a9288",
-        "https://zenn.dev/edash_tech_blog/articles/c3081d65f597ba",
-        "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
-        "https://ai-killchain.airwars.org"
-      ],
-      "titles": [
-        "在留資格「高度専門職」の取得要件、政府が厳格化へ——学術分野に最大700万円の年収要件",
-        "中国軍機が東シナ海で異例のパトロール——「日本の挑発への対応」と声明",
-        "リニア中央新幹線、本線トンネル掘削は「25%程度」——JR東海社長が進捗を明かす",
-        "スーパーコンピューター「富岳」に不正アクセス——理研、設定の組み合わせを突かれたと説明",
-        "体操の伝説・塚原光男さん死去、享年78歳——「月面宙返り」で五輪5個の金",
-        "AI時代の開発が陥る「自己消費ループ」をどう防ぐか——速く作れる時代だからこそ「終わらせることを始める」",
-        "コーディングエージェントにdocsとADRを渡したときの規約違反を比較——Claudeへの文脈提供、どちらが効果的か",
-        "AWS「Project C2」発表——AIエージェントがLeanコードを生成し、バグゼロを数学的に証明",
-        "Anthropic Introduces Claude Fable 5.2 and Mythos 5.2 — Fastest Claude Ever, 90%+ of Anthropic Code Now AI-Written",
-        "GitHub Command Palette Rebuilt from the Ground Up — Five Years in Preview, Now Generally Available",
-        "Anatomy of an AI Kill Chain — Interactive Visualization Maps How Autonomous Weapons Target Civilians"
       ]
     }
   ]

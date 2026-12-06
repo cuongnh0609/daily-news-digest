@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デイリーダイジェスト - 2026-12-07 05:00 JST</title>
+<style>
+  :root,
+  [data-theme="light"] {
+    --bg: #f8f5f0;
+    --card: #ffffff;
+    --card-alt: #fdfcf8;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --accent-jp: #b91c1c;
+    --accent-tech-jp: #059669;
+    --accent-global: #0369a1;
+    --accent-soft-jp: #fef2f2;
+    --accent-soft-tech-jp: #ecfdf5;
+    --accent-soft-global: #f0f9ff;
+    --sub: #6b6b6b;
+    --border: #e5e1da;
+    --divider: #d4cfc5;
+    --jp-mark: #c2410c;
+    --vi: #0369a1;
+    --vi-bg: #f0f9ff;
+    --vi-ink: #0c4a6e;
+    --grammar: #7c3aed;
+    --grammar-bg: #fafaf5;
+    --code-bg: #f1efe9;
+    --note-bg: #fef9e7;
+    --note-border: #d69e2e;
+    --note-ink: #744210;
+    --impact-high: #dc2626;
+    --impact-med: #ea580c;
+    --impact-low: #ca8a04;
+    --header-gradient-start: #fafaf5;
+    --shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f0e0c;
+    --card: #1a1814;
+    --card-alt: #15130f;
+    --ink: #e8e4dc;
+    --ink-soft: #b8b4ac;
+    --accent-jp: #f87171;
+    --accent-tech-jp: #34d399;
+    --accent-global: #60a5fa;
+    --accent-soft-jp: #2a1515;
+    --accent-soft-tech-jp: #0d2820;
+    --accent-soft-global: #0c2440;
+    --sub: #8b8680;
+    --border: #332f28;
+    --divider: #2a2620;
+    --jp-mark: #fb923c;
+    --vi: #60a5fa;
+    --vi-bg: #0c2440;
+    --vi-ink: #bfdbfe;
+    --grammar: #c4b5fd;
+    --grammar-bg: #1c1a16;
+    --code-bg: #2a2620;
+    --note-bg: #2a2410;
+    --note-border: #ca8a04;
+    --note-ink: #fde68a;
+    --impact-high: #ef4444;
+    --impact-med: #f97316;
+    --impact-low: #eab308;
+    --header-gradient-start: #1c1a16;
+    --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: #0f0e0c;
+      --card: #1a1814;
+      --card-alt: #15130f;
+      --ink: #e8e4dc;
+      --ink-soft: #b8b4ac;
+      --accent-jp: #f87171;
+      --accent-tech-jp: #34d399;
+      --accent-global: #60a5fa;
+      --accent-soft-jp: #2a1515;
+      --accent-soft-tech-jp: #0d2820;
+      --accent-soft-global: #0c2440;
+      --sub: #8b8680;
+      --border: #332f28;
+      --divider: #2a2620;
+      --jp-mark: #fb923c;
+      --vi: #60a5fa;
+      --vi-bg: #0c2440;
+      --vi-ink: #bfdbfe;
+      --grammar: #c4b5fd;
+      --grammar-bg: #1c1a16;
+      --code-bg: #2a2620;
+      --note-bg: #2a2410;
+      --note-border: #ca8a04;
+      --note-ink: #fde68a;
+      --impact-high: #ef4444;
+      --impact-med: #f97316;
+      --impact-low: #eab308;
+      --header-gradient-start: #1c1a16;
+      --shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+    line-height: 1.75;
+  }
+  header.page-head {
+    border-bottom: 3px double var(--accent-jp);
+    padding-bottom: 1.2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  header.page-head h1 {
+    font-size: 2rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.08em;
+  }
+  header.page-head .meta {
+    color: var(--sub);
+    font-size: 0.95rem;
+    font-family: system-ui, sans-serif;
+  }
+
+  nav.toc {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+  }
+  nav.toc a {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  nav.toc a:hover { background: var(--accent-soft-jp); color: var(--accent-jp); }
+
+  section.digest-section { margin-bottom: 3rem; }
+  .section-title {
+    font-size: 1.5rem;
+    padding: 0.6rem 1.2rem;
+    margin: 0 0 1.5rem;
+    border-radius: 4px;
+    font-family: system-ui, "Noto Sans", sans-serif;
+    font-weight: 600;
+  }
+  #japan-news .section-title {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    border-left: 5px solid var(--accent-jp);
+  }
+  #japan-tech .section-title {
+    background: var(--accent-soft-tech-jp);
+    color: var(--accent-tech-jp);
+    border-left: 5px solid var(--accent-tech-jp);
+  }
+  #global-tech .section-title {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    border-left: 5px solid var(--accent-global);
+  }
+
+  article.news-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .card-header {
+    padding: 1rem 1.5rem;
+    background: linear-gradient(to bottom, var(--header-gradient-start), var(--card));
+    border-bottom: 1px solid var(--border);
+  }
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .news-no {
+    display: inline-block;
+    font-size: 0.7rem;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  #japan-news .news-no { background: var(--accent-jp); color: white; }
+  #japan-tech .news-no { background: var(--accent-tech-jp); color: white; }
+  #global-tech .news-no { background: var(--accent-global); color: white; }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .col {
+    padding: 1.25rem 1.5rem;
+  }
+  .col-left {
+    border-right: 1px solid var(--divider);
+  }
+  .col-right {
+    background: var(--card-alt);
+  }
+  .col-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sub);
+    font-family: system-ui, sans-serif;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+
+  .content-text {
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 0 0 1rem;
+    text-align: justify;
+  }
+  .content-text.lang-en {
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+  .content-text.lang-ja {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+
+  .translation-vi {
+    font-family: "Noto Sans", system-ui, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 1rem 0;
+    padding: 0.8rem 1rem;
+    background: var(--vi-bg);
+    border-left: 3px solid var(--vi);
+    border-radius: 2px;
+    color: var(--vi-ink);
+  }
+  .translation-vi::before {
+    content: "🇻🇳 ";
+    font-weight: bold;
+  }
+
+  .impact-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+    margin: 0.8rem 0;
+    padding: 0.4rem 0;
+  }
+  .impact-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: white;
+  }
+  .impact-badge.high { background: var(--impact-high); }
+  .impact-badge.medium { background: var(--impact-med); }
+  .impact-badge.low { background: var(--impact-low); }
+  .impact-text { color: var(--sub); }
+
+  .impact-note {
+    font-family: system-ui, sans-serif;
+    font-size: 0.88rem;
+    color: var(--note-ink);
+    padding: 0.55rem 0.85rem;
+    background: var(--note-bg);
+    border-left: 3px solid var(--note-border);
+    border-radius: 2px;
+    margin: 0.6rem 0 1rem;
+  }
+  .impact-note::before { content: "💡 "; }
+
+  .edu-block {
+    margin-top: 1rem;
+    font-family: system-ui, "Noto Sans", sans-serif;
+  }
+  .edu-block h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sub);
+    margin: 0.8rem 0 0.4rem;
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 3px;
+  }
+  table.vocab, table.term-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  table.vocab th, table.vocab td,
+  table.term-table th, table.term-table td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.vocab th {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  table.term-table th {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  td.jp-word { font-family: "Hiragino Mincho ProN", serif; font-size: 1rem; white-space: nowrap; }
+  td.reading { color: var(--sub); font-size: 0.8rem; white-space: nowrap; }
+  td.hanviet { color: var(--accent-jp); font-style: italic; font-size: 0.8rem; white-space: nowrap; }
+  td.meaning { font-size: 0.85rem; }
+  td.term-en { font-family: "SF Mono", Monaco, monospace; font-size: 0.9rem; font-weight: 600; color: var(--accent-global); white-space: nowrap; }
+  td.term-pron { font-size: 0.8rem; color: var(--sub); font-style: italic; white-space: nowrap; }
+  td.term-explain { font-size: 0.85rem; line-height: 1.6; }
+
+  .grammar-item { margin-bottom: 0.7rem; font-size: 0.9rem; }
+  .grammar-item strong {
+    color: var(--grammar);
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 2px;
+  }
+  .example {
+    background: var(--grammar-bg);
+    padding: 0.55rem 0.8rem;
+    margin-top: 0.35rem;
+    border-left: 2px solid var(--grammar);
+    font-size: 0.88rem;
+  }
+  .example .jp { font-family: "Hiragino Mincho ProN", serif; display: block; }
+  .example .vi { color: var(--vi); font-size: 0.82rem; display: block; margin-top: 3px; }
+
+  .source {
+    font-size: 0.78rem;
+    color: var(--sub);
+    margin-top: 0.8rem;
+    padding-top: 0.6rem;
+    border-top: 1px dotted var(--border);
+    font-family: system-ui, sans-serif;
+  }
+  .source a { color: var(--vi); text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
+
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 0.88em;
+    font-family: "SF Mono", Monaco, "Courier New", monospace;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100;
+    display: flex;
+    gap: 4px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow);
+  }
+  .theme-toggle button {
+    background: transparent;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: var(--sub);
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .theme-toggle button:hover { color: var(--ink); }
+  .theme-toggle button.active { background: var(--accent-jp); color: white; }
+  .theme-toggle button.active:hover { color: white; }
+
+  .prev-digests {
+    margin-top: 3.5rem;
+    padding: 1.2rem 1.4rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: system-ui, sans-serif;
+  }
+  .prev-digests h3 {
+    margin: 0 0 0.8rem;
+    font-size: 0.95rem;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .prev-digests-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .prev-digests-list a {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-size: 0.78rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .prev-digests-list a:hover {
+    background: transparent;
+    border-color: var(--accent-jp);
+  }
+  footer {
+    text-align: center;
+    color: var(--sub);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+    font-family: system-ui, sans-serif;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 1000px) {
+    body { padding: 1rem 0.9rem 3rem; max-width: 100%; }
+    header.page-head h1 { font-size: 1.4rem; }
+    .card-body { grid-template-columns: 1fr; }
+    .col-left {
+      border-right: none;
+      border-bottom: 2px dashed var(--divider);
+    }
+    .col { padding: 1rem 1.1rem; }
+    .section-title { font-size: 1.2rem; }
+    td.reading, td.hanviet, td.term-en, td.term-pron { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<div class="theme-toggle" role="group" aria-label="Theme selector">
+  <button type="button" data-theme-value="light" title="Light mode">☀️</button>
+  <button type="button" data-theme-value="system" title="Auto (follow system)">💻</button>
+  <button type="button" data-theme-value="dark" title="Dark mode">🌙</button>
+</div>
+
+<script>
+  (function() {
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    if (saved !== 'system') {
+      document.documentElement.setAttribute('data-theme', saved);
+    }
+  })();
+</script>
+
+<header class="page-head">
+  <h1>🗞️ デイリーダイジェスト</h1>
+  <div class="meta">2026-12-07（月）05:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
+</header>
+
+<nav class="toc">
+  <a href="#japan-news">🗾 日本ニュース (5)</a>
+  <a href="#japan-tech">🇯🇵 Tech JP (3)</a>
+  <a href="#global-tech">🌐 Global Tech (3)</a>
+</nav>
+
+<!-- SECTION A: JAPAN NEWS -->
+<section id="japan-news" class="digest-section">
+  <h2 class="section-title">🗾 日本ニュース</h2>
+
+  <!-- A1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">01</span>台湾・九份で不明の日本人とみられる遺体発見——観光中に行方不明となった男性か</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          台湾北部の観光地・九份（キュウフン）周辺で、行方不明になっていた日本人男性とみられる遺体が発見された。男性は観光のため九份を訪れていたが、同行者と離れた後に連絡が途絶え、地元当局が捜索活動を続けていた。九份は映画「千と千尋の神隠し」のモデルとなった街並みで知られ、多くの日本人観光客が訪れる人気スポットである。急峻な地形と夜間の視界不良が捜索を困難にしていたが、地元当局と日本領事館が連携して対応にあたっていた。台湾警察は遺体の身元確認を進めており、在台日本国大使館も家族への連絡など必要な支援を行っている。
+        </p>
+        <div class="translation-vi">
+          Tại khu vực cảng Cửu Phần (Jiufen) ở phía bắc Đài Loan, thi thể được cho là của một người đàn ông Nhật Bản mất tích đã được phát hiện. Người đàn ông này đến Cửu Phần để du lịch, sau khi tách khỏi nhóm thì mất liên lạc, buộc chính quyền địa phương phải tiến hành tìm kiếm. Cửu Phần nổi tiếng là địa điểm được lấy cảm hứng tạo nên bối cảnh phim hoạt hình "Spirited Away" và là điểm đến được đông đảo du khách Nhật Bản yêu thích. Địa hình dốc đứng và tầm nhìn kém vào ban đêm khiến công tác tìm kiếm gặp nhiều khó khăn. Cảnh sát Đài Loan đang tiến hành xác minh danh tính thi thể, trong khi Đại sứ quán Nhật Bản tại Đài Loan đang hỗ trợ liên hệ với gia đình nạn nhân.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-07 ·
+          <a href="https://news.yahoo.co.jp/pickup/6605277" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">遺体</td>
+              <td class="reading">いたい</td>
+              <td class="hanviet">di thể</td>
+              <td class="meaning">thi thể, thi hài</td>
+            </tr>
+            <tr>
+              <td class="jp-word">行方不明</td>
+              <td class="reading">ゆくえふめい</td>
+              <td class="hanviet">hành phương bất minh</td>
+              <td class="meaning">mất tích, không rõ tung tích</td>
+            </tr>
+            <tr>
+              <td class="jp-word">捜索活動</td>
+              <td class="reading">そうさくかつどう</td>
+              <td class="hanviet">tìm sách hoạt động</td>
+              <td class="meaning">hoạt động tìm kiếm</td>
+            </tr>
+            <tr>
+              <td class="jp-word">急峻</td>
+              <td class="reading">きゅうしゅん</td>
+              <td class="hanviet">cấp tuấn</td>
+              <td class="meaning">dốc đứng, hiểm trở</td>
+            </tr>
+            <tr>
+              <td class="jp-word">連携</td>
+              <td class="reading">れんけい</td>
+              <td class="hanviet">liên kết</td>
+              <td class="meaning">phối hợp, liên kết</td>
+            </tr>
+            <tr>
+              <td class="jp-word">領事館</td>
+              <td class="reading">りょうじかん</td>
+              <td class="hanviet">lãnh sự quán</td>
+              <td class="meaning">lãnh sự quán</td>
+            </tr>
+            <tr>
+              <td class="jp-word">身元確認</td>
+              <td class="reading">みもとかくにん</td>
+              <td class="hanviet">thân nguyên xác nhận</td>
+              <td class="meaning">xác nhận danh tính</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～とみられる</strong> — được cho là, có vẻ là (phỏng đoán dựa trên bằng chứng)
+            <div class="example">
+              <span class="jp">遺体は不明の日本人男性とみられている。</span>
+              <span class="vi">Thi thể được cho là của người đàn ông Nhật Bản mất tích.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～にあたる</strong> — phụ trách, đảm nhận (xử lý một việc gì đó)
+            <div class="example">
+              <span class="jp">当局と領事館が連携して対応にあたっていた。</span>
+              <span class="vi">Chính quyền và lãnh sự quán đã phối hợp phụ trách công tác ứng phó.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">02</span>滝川クリステルさんが長男と警備員をはねる——小泉進次郎防衛相が「おわび」</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          タレントの滝川クリステルさんが東京・港区のスーパーマーケット駐車場で乗用車を運転中に、6歳の長男と警備員の男性をはねる事故が発生した。警備員の男性は骨盤骨折の重傷を負い、長男は軽傷だった。事故当時、現場に居合わせた夫の小泉進次郎防衛大臣は、負傷した息子を助け出すなど初期対応にあたった。その後、小泉大臣はメディアを通じて「このような事態となり、大変申し訳ございません」とおわびの言葉を述べた。警視庁は過失運転傷害の疑いで捜査を進めており、事故の経緯や原因についてさらに調査を続けている。
+        </p>
+        <div class="translation-vi">
+          Người mẫu kiêm diễn viên Takigawa Christel đã gây tai nạn tại bãi đậu xe của một siêu thị ở quận Minato, Tokyo, khi điều khiển ô tô tông vào con trai 6 tuổi và một nhân viên bảo vệ. Nhân viên bảo vệ bị gãy xương chậu với thương tích nặng, trong khi con trai bị thương nhẹ. Chồng bà là Bộ trưởng Quốc phòng Koizumi Shinjiro khi đó có mặt tại hiện trường và đã kịp thời giải cứu con trai. Sau đó, Bộ trưởng Koizumi đã xin lỗi công khai qua truyền thông và bày tỏ sự hối tiếc. Cảnh sát Tokyo đang điều tra vụ việc theo hướng vô ý gây thương tích.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース (TBS NEWS DIG) · 2026-12-06 ·
+          <a href="https://news.yahoo.co.jp/pickup/6605302" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">骨盤骨折</td>
+              <td class="reading">こつばんこっせつ</td>
+              <td class="hanviet">cốt bàn cốt chiết</td>
+              <td class="meaning">gãy xương chậu</td>
+            </tr>
+            <tr>
+              <td class="jp-word">重傷</td>
+              <td class="reading">じゅうしょう</td>
+              <td class="hanviet">trọng thương</td>
+              <td class="meaning">thương tích nặng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">軽傷</td>
+              <td class="reading">けいしょう</td>
+              <td class="hanviet">khinh thương</td>
+              <td class="meaning">thương tích nhẹ</td>
+            </tr>
+            <tr>
+              <td class="jp-word">過失運転傷害</td>
+              <td class="reading">かしつうんてんしょうがい</td>
+              <td class="hanviet">quá thất vận chuyển thương hại</td>
+              <td class="meaning">vô ý gây thương tích khi lái xe</td>
+            </tr>
+            <tr>
+              <td class="jp-word">おわび</td>
+              <td class="reading">おわび</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">lời xin lỗi, sự cáo lỗi (kính ngữ)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">居合わせる</td>
+              <td class="reading">いあわせる</td>
+              <td class="hanviet">cư hợp</td>
+              <td class="meaning">tình cờ có mặt tại chỗ</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～ながら</strong> — trong khi, vừa...vừa (đồng thời)
+            <div class="example">
+              <span class="jp">駐車場で車を運転しながら、前方を確認していなかった可能性がある。</span>
+              <span class="vi">Có khả năng bà đang lái xe trong bãi đỗ mà không kiểm tra phía trước.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～の疑いで</strong> — với nghi vấn/tội danh... (cụm từ pháp lý)
+            <div class="example">
+              <span class="jp">警視庁は過失運転傷害の疑いで捜査している。</span>
+              <span class="vi">Cảnh sát Tokyo đang điều tra với nghi vấn vô ý gây thương tích khi lái xe.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">03</span>学童大会にヌートバー選手がサプライズ登場——子どもたちの歓声に笑顔で応える</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          読売ジャイアンツの外野手、ラーズ・ヌートバー選手が学童野球大会にサプライズで登場し、会場に詰めかけた子どもたちと保護者から大きな歓声を受けた。ヌートバー選手は日米両国の血を引くアメリカ出身の選手で、2023年のWBCで侍ジャパンの一員として優勝を果たして以来、日本でも絶大な人気を誇っている。イベントでは参加した子どもたちと記念撮影に応じたり、野球の楽しさについてメッセージを送ったりするなど、ファンサービスを惜しみなく行った。子どもたちにとっては憧れの選手と直接会える貴重な機会となり、会場全体が熱気に包まれた。
+        </p>
+        <div class="translation-vi">
+          Vận động viên ngoại dã thủ Lars Nootbaar của đội Giants Yomiuri đã bất ngờ xuất hiện tại một giải đấu bóng chày thiếu nhi, nhận được những tiếng歓声 to lớn từ các em nhỏ và phụ huynh tham dự. Nootbaar là cầu thủ người Mỹ có dòng máu hỗn hợp Nhật-Mỹ, và đã trở nên cực kỳ nổi tiếng tại Nhật Bản sau khi cùng đội tuyển Nhật Bản giành chức vô địch WBC 2023. Tại sự kiện, anh đã vui vẻ chụp ảnh lưu niệm với các em nhỏ và gửi đi những thông điệp về niềm vui của môn bóng chày. Đây là cơ hội quý giá để các em được gặp trực tiếp thần tượng của mình, khiến không khí cả hội trường vô cùng sôi động.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-07 ·
+          <a href="https://news.yahoo.co.jp/pickup/6605298" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">学童</td>
+              <td class="reading">がくどう</td>
+              <td class="hanviet">học đồng</td>
+              <td class="meaning">học sinh tiểu học, thiếu nhi</td>
+            </tr>
+            <tr>
+              <td class="jp-word">外野手</td>
+              <td class="reading">がいやしゅ</td>
+              <td class="hanviet">ngoại dã thủ</td>
+              <td class="meaning">ngoại dã thủ (bóng chày)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">歓声</td>
+              <td class="reading">かんせい</td>
+              <td class="hanviet">hoan thanh</td>
+              <td class="meaning">tiếng歡呼, tiếng vỗ tay reo hò</td>
+            </tr>
+            <tr>
+              <td class="jp-word">絶大な</td>
+              <td class="reading">ぜつだいな</td>
+              <td class="hanviet">tuyệt đại</td>
+              <td class="meaning">vô cùng lớn, to lớn vô song</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ファンサービス</td>
+              <td class="reading">ファンサービス</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">fan service (giao lưu với người hâm mộ)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">惜しみなく</td>
+              <td class="reading">おしみなく</td>
+              <td class="hanviet">tích (không) vô</td>
+              <td class="meaning">không tiếc, hào phóng, tận tâm</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を果たす</strong> — hoàn thành, đạt được (mục tiêu quan trọng)
+            <div class="example">
+              <span class="jp">WBCで侍ジャパンの一員として優勝を果たして以来、人気が高まった。</span>
+              <span class="vi">Kể từ khi đạt được chiến thắng tại WBC với tư cách thành viên đội tuyển Nhật, anh ấy ngày càng nổi tiếng.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A4 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">04</span>滝川クリステル事故の詳細——車から降りた長男を小泉氏が救助、事故直後の状況が判明</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          滝川クリステルさんの事故について、目撃者や関係者からの証言をもとに当時の詳細な状況が明らかになってきた。報道によると、事故後に車から飛び出してきた長男（6歳）を、現場に居た父親の小泉進次郎防衛大臣が素早く救助したという。一方、警備員の男性は一時、車両の下に挟まれた状態となっており、緊急搬送後に骨盤骨折と診断された。滝川さんの所属事務所はコメントを発表し、被害を受けた方々に謝罪するとともに、警察の捜査に誠意をもって協力すると述べた。事故の正確な原因究明は今後の捜査に委ねられる。
+        </p>
+        <div class="translation-vi">
+          Dựa trên lời khai của nhân chứng và những người liên quan, các chi tiết cụ thể của vụ tai nạn do Takigawa Christel gây ra đã dần được làm sáng tỏ. Theo các báo cáo, Bộ trưởng Quốc phòng Koizumi Shinjiro - người cha có mặt tại hiện trường - đã nhanh chóng cứu con trai 6 tuổi khi em chạy ra khỏi xe sau vụ va chạm. Trong khi đó, nhân viên bảo vệ bị kẹt tạm thời dưới gầm xe và được chẩn đoán gãy xương chậu sau khi được cấp cứu. Công ty quản lý của Takigawa đã ra tuyên bố xin lỗi các nạn nhân và cam kết hợp tác với cảnh sát trong quá trình điều tra.
+        </div>
+        <div class="source">
+          出典: スポニチアネックス · 2026-12-06 ·
+          <a href="https://news.yahoo.co.jp/articles/a1a5d5bf000493ff8cd5e407a0865261928df4cb" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">目撃者</td>
+              <td class="reading">もくげきしゃ</td>
+              <td class="hanviet">mục kích giả</td>
+              <td class="meaning">nhân chứng mắt thấy</td>
+            </tr>
+            <tr>
+              <td class="jp-word">証言</td>
+              <td class="reading">しょうげん</td>
+              <td class="hanviet">chứng ngôn</td>
+              <td class="meaning">lời khai, lời chứng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">緊急搬送</td>
+              <td class="reading">きんきゅうはんそう</td>
+              <td class="hanviet">khẩn cấp vận tống</td>
+              <td class="meaning">vận chuyển khẩn cấp (cấp cứu)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">誠意</td>
+              <td class="reading">せいい</td>
+              <td class="hanviet">thành ý</td>
+              <td class="meaning">thành tâm, thiện chí</td>
+            </tr>
+            <tr>
+              <td class="jp-word">原因究明</td>
+              <td class="reading">げんいんきゅうめい</td>
+              <td class="hanviet">nguyên nhân cứu minh</td>
+              <td class="meaning">làm rõ nguyên nhân</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～に委ねられる</strong> — được giao phó cho, trao lại cho (thụ động)
+            <div class="example">
+              <span class="jp">正確な原因究明は今後の捜査に委ねられる。</span>
+              <span class="vi">Việc làm rõ nguyên nhân chính xác được giao phó cho cuộc điều tra tiếp theo.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A5 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">05</span>ZOZOデータ漏えい、取引先1,506社の銀行口座情報に拡大——ステージング環境の設定漏れが原因</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          ファッション通販大手ZOZOは、個人情報漏えい問題が当初の報告より深刻であることを明らかにした。最新の調査では、取引先企業1,506社の銀行口座情報が外部に漏えいした可能性があることが判明した。原因はステージング（テスト）環境における設定ミスで、適切なアクセス制御が行われていなかったことが確認されている。ZOZOはすでに該当する取引先への個別通知を進めており、金融機関とも情報共有を行っている。セキュリティ体制の見直しと再発防止策の実施を急ぐと同時に、今後は外部専門機関による監査も検討するとしている。
+        </p>
+        <div class="translation-vi">
+          Tập đoàn thương mại điện tử thời trang lớn ZOZO đã xác nhận vụ rò rỉ dữ liệu nghiêm trọng hơn nhiều so với báo cáo ban đầu. Điều tra mới nhất cho thấy thông tin tài khoản ngân hàng của 1.506 công ty đối tác có thể đã bị lộ ra bên ngoài. Nguyên nhân là do lỗi cấu hình trong môi trường staging (thử nghiệm), thiếu kiểm soát truy cập phù hợp. ZOZO đang tiến hành thông báo riêng lẻ đến từng đối tác bị ảnh hưởng và chia sẻ thông tin với các tổ chức tài chính liên quan. Công ty cho biết sẽ gấp rút rà soát hệ thống bảo mật, triển khai các biện pháp phòng ngừa tái phát, và xem xét kiểm toán bởi các chuyên gia bên ngoài.
+        </div>
+        <div class="source">
+          出典: ITmedia NEWS · 2026-12-04 ·
+          <a href="https://www.itmedia.co.jp/news/article/2612/04/2000003745/" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">漏えい</td>
+              <td class="reading">ろうえい</td>
+              <td class="hanviet">lậu dật</td>
+              <td class="meaning">rò rỉ, lộ (thông tin, dữ liệu)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">取引先</td>
+              <td class="reading">とりひきさき</td>
+              <td class="hanviet">thủ dẫn tiên</td>
+              <td class="meaning">đối tác kinh doanh, khách hàng/nhà cung cấp</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ステージング環境</td>
+              <td class="reading">ステージングかんきょう</td>
+              <td class="hanviet">— hoàn cảnh</td>
+              <td class="meaning">môi trường staging (testing environment)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">アクセス制御</td>
+              <td class="reading">アクセスせいぎょ</td>
+              <td class="hanviet">— chế ngự</td>
+              <td class="meaning">kiểm soát truy cập (access control)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">再発防止</td>
+              <td class="reading">さいはつぼうし</td>
+              <td class="hanviet">tái phát phòng chỉ</td>
+              <td class="meaning">ngăn ngừa tái phát</td>
+            </tr>
+            <tr>
+              <td class="jp-word">監査</td>
+              <td class="reading">かんさ</td>
+              <td class="hanviet">giám tra</td>
+              <td class="meaning">kiểm toán, kiểm tra, audit</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～が確認されている</strong> — được xác nhận là (trạng thái đã xác minh)
+            <div class="example">
+              <span class="jp">適切なアクセス制御が行われていなかったことが確認されている。</span>
+              <span class="vi">Đã được xác nhận rằng kiểm soát truy cập phù hợp không được thực hiện.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION B: JAPAN TECH -->
+<section id="japan-tech" class="digest-section">
+  <h2 class="section-title">🇯🇵 Tech / AI in Japanese</h2>
+
+  <!-- B1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">06</span>コーディングエージェントのハーネスは自作せよ——ミニマル設計と「Bitter Lesson」の実践</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          Finatext CTOの隅田氏がZennに投稿した論考では、コーディングエージェントのハーネスを既存ツールに頼らず自作すべき理由として、「技術力向上」と「組織ごとの最適解の違い」を挙げている。ハーネスとは、AIエージェントに与えるシステムプロンプトや制約、ツール設定などの仕組みの総体を指す。同氏はGarfield Sutterland（通称pstack）のような有名ハーネスを参考にしつつも、鵜呑みにせず自社の技術スタック（データエンジニアリング特化）に合わせた最適化が必要だと主張する。また、AIが基盤モデルとして強くなるほどハーネス自体は小さくすべきという「Bitter Lesson」的な考え方を採用し、プロンプトは数百行を超えたら削減を検討すべきだと説く。Claude Codeがシステムプロンプトを大幅に削減した事例もその根拠として示している。
+        </p>
+        <div class="translation-vi">
+          Trong bài phân tích đăng trên Zenn, CTO của Finatext là Sumida đã lập luận rằng các kỹ sư nên tự xây dựng harness (khung triển khai) cho coding agent thay vì phụ thuộc vào các công cụ có sẵn, với hai lý do: nâng cao năng lực kỹ thuật và tối ưu hóa phù hợp với đặc thù từng tổ chức. Harness ở đây bao gồm system prompt, các ràng buộc và cấu hình tool cho AI agent. Tác giả đề xuất áp dụng tư duy "Bitter Lesson" - khi các foundation model ngày càng mạnh, harness cần được thu gọn tương ứng. Hệ thống prompt vượt quá vài trăm dòng là dấu hiệu cần rút gọn. Claude Code đã thu gọn đáng kể system prompt của mình được dẫn ra làm minh chứng cho xu hướng này.
+        </div>
+        <div class="source">
+          出典: Zenn (Finatext Tech Blog) · 2026-12-04 ·
+          <a href="https://zenn.dev/finatext/articles/5f8e8dc8a4bc41" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">ハーネス</td>
+              <td class="reading">ハーネス</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">harness — khung triển khai agent (prompt + tools + constraints)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">基盤モデル</td>
+              <td class="reading">きばんモデル</td>
+              <td class="hanviet">cơ bàn —</td>
+              <td class="meaning">foundation model, mô hình nền tảng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ドッグフーディング</td>
+              <td class="reading">ドッグフーディング</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">dogfooding — tự dùng sản phẩm mình tạo ra</td>
+            </tr>
+            <tr>
+              <td class="jp-word">ミニマル</td>
+              <td class="reading">ミニマル</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">minimal — tối giản</td>
+            </tr>
+            <tr>
+              <td class="jp-word">鵜呑み</td>
+              <td class="reading">うのみ</td>
+              <td class="hanviet">ô thôn</td>
+              <td class="meaning">nuốt nguyên (không suy nghĩ), tin tưởng mù quáng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">論考</td>
+              <td class="reading">ろんこう</td>
+              <td class="hanviet">luận khảo</td>
+              <td class="meaning">bài phân tích, luận văn ngắn</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を根拠として</strong> — lấy ... làm căn cứ, bằng chứng
+            <div class="example">
+              <span class="jp">Claude Codeの事例を根拠として、プロンプト削減の必要性を説いている。</span>
+              <span class="vi">Lấy trường hợp Claude Code làm căn cứ, tác giả lập luận về sự cần thiết phải rút gọn prompt.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に合わせた</strong> — phù hợp với, điều chỉnh theo
+            <div class="example">
+              <span class="jp">自社の技術スタックに合わせた最適化が必要だ。</span>
+              <span class="vi">Cần tối ưu hóa phù hợp với tech stack của chính tổ chức mình.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">07</span>AIに任せて作った個人ツールたち——Googleミート字幕監視からRaspberry Piコーヒー管理まで</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          BABY JOBのエンジニアがZennのAdvent Calendarに投稿した記事では、AIを活用して作った3つの実用的な個人ツールが紹介されている。第1は「サンキュースクリプト」で、Google Meetの字幕を監視し「すみません」などの謝罪表現を検知すると自動でチャットに「ｻﾝｷｭｰ」と投稿する仕組みだ。チームの心理的安全性向上を目的として作られた。第2はGAS（Google Apps Script）で動く個人カンバンで、スプレッドシートをデータソースとしUIをAIに生成させた。第3はRaspberry Pi Zero搭載カメラとAprilTagを組み合わせたコーヒーサーバー洗浄忘れ防止システムで、Slackへの通知でタンクの手入れ状況を管理する。いずれも「作るほどでもないが、あったら嬉しいツール」をAIのおかげで即日実現できた例として紹介されている。
+        </p>
+        <div class="translation-vi">
+          Một kỹ sư tại BABY JOB đã đăng bài lên Zenn Advent Calendar giới thiệu 3 công cụ cá nhân thực tế được tạo ra với sự hỗ trợ của AI. Công cụ đầu tiên là "Thank You Script" - theo dõi phụ đề Google Meet và tự động đăng "サンキュー" vào chat khi phát hiện từ ngữ xin lỗi, nhằm cải thiện tâm lý an toàn trong nhóm. Công cụ thứ hai là bảng kanban cá nhân chạy trên Google Apps Script, với dữ liệu lưu trong spreadsheet và UI được AI tạo ra. Công cụ thứ ba là hệ thống nhắc nhở vệ sinh máy pha cà phê văn phòng sử dụng camera Raspberry Pi Zero và AprilTag để phát hiện khi bình nước chưa được vệ sinh, sau đó thông báo qua Slack. Cả ba đều là ví dụ điển hình về "công cụ nhỏ không đáng để bỏ công sức lớn, nhưng nhờ AI có thể thực hiện trong ngày".
+        </div>
+        <div class="source">
+          出典: Zenn (BABY JOB テックブログ) · 2026-12-06 ·
+          <a href="https://zenn.dev/babyjob/articles/introduction-to-personal-tools" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">心理的安全性</td>
+              <td class="reading">しんりてきあんぜんせい</td>
+              <td class="hanviet">tâm lý đích an toàn tính</td>
+              <td class="meaning">psychological safety — an toàn tâm lý</td>
+            </tr>
+            <tr>
+              <td class="jp-word">字幕</td>
+              <td class="reading">じまく</td>
+              <td class="hanviet">tự mạc</td>
+              <td class="meaning">phụ đề, caption</td>
+            </tr>
+            <tr>
+              <td class="jp-word">カンバン</td>
+              <td class="reading">カンバン</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">kanban — bảng quản lý công việc</td>
+            </tr>
+            <tr>
+              <td class="jp-word">即日</td>
+              <td class="reading">そくじつ</td>
+              <td class="hanviet">tức nhật</td>
+              <td class="meaning">ngay trong ngày, cùng ngày</td>
+            </tr>
+            <tr>
+              <td class="jp-word">検知</td>
+              <td class="reading">けんち</td>
+              <td class="hanviet">kiểm tri</td>
+              <td class="meaning">phát hiện, detect</td>
+            </tr>
+            <tr>
+              <td class="jp-word">形骸化</td>
+              <td class="reading">けいがいか</td>
+              <td class="hanviet">hình hài hóa</td>
+              <td class="meaning">trở thành hình thức, không còn thực chất</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～ほどでもないが</strong> — không đáng (bỏ công sức) nhưng... (giảm nhẹ mức độ)
+            <div class="example">
+              <span class="jp">作るほどでもないが、あったら嬉しいツールをAIで実現できる。</span>
+              <span class="vi">Những công cụ không đáng để bỏ công sức lớn, nhưng có thì tiện - nhờ AI có thể hiện thực hóa được.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">08</span>「野良AIエージェント」を追跡・管理——AWS Continuum for Agents がマルチクラウド対応でプレビュー公開</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          AWSはre:Invent 2026で「AWS Continuum for Agents」のプレビュー公開を発表した。企業内でAIエージェントの導入が急速に進む中、どのエージェントが稼働しているかを把握・管理する手段がない「野良AIエージェント問題」への対策として開発されたサービスだ。AWS、Microsoft Azure、Google Cloud上で稼働するAIエージェントを自動的に検出し、各エージェントが使用するAIモデル、フレームワーク、ツール、IDを把握できる。さらにエージェントの設計目的と付与された権限を比較分析し、過剰な権限設定をセキュリティリスクとして報告する機能を持つ。AWS上のエージェントについては、Agent Registryへの自動登録、Greenlightによるポリシー作成支援、プロンプト保護機能との連携も提供される。
+        </p>
+        <div class="translation-vi">
+          AWS đã công bố preview của "AWS Continuum for Agents" tại re:Invent 2026 — một dịch vụ được phát triển để giải quyết vấn đề "rogue AI agent" (AI agent lang thang), tức là tình trạng các doanh nghiệp không có cách nào biết được AI agent nào đang hoạt động trong hệ thống của mình. Dịch vụ này tự động phát hiện các AI agent chạy trên AWS, Azure và Google Cloud, đồng thời ghi nhận AI model, framework, tool và danh tính mà mỗi agent sử dụng. Hơn nữa, hệ thống so sánh mục đích thiết kế của agent với quyền truy cập được cấp, và báo cáo khi phát hiện quyền hạn vượt mức cần thiết như là rủi ro bảo mật. Với các agent chạy trên AWS, dịch vụ còn tích hợp thêm tính năng tự động đăng ký vào Agent Registry, hỗ trợ tạo policy bằng Greenlight và bảo vệ prompt.
+        </div>
+        <div class="source">
+          出典: Publickey · 2026-12-03 ·
+          <a href="https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">野良</td>
+              <td class="reading">のら</td>
+              <td class="hanviet">dã (không thuần)</td>
+              <td class="meaning">lang thang, không có chủ (thường dùng: 野良猫 = mèo hoang)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">把握</td>
+              <td class="reading">はあく</td>
+              <td class="hanviet">bả ác</td>
+              <td class="meaning">nắm bắt, nắm rõ tình hình</td>
+            </tr>
+            <tr>
+              <td class="jp-word">過剰</td>
+              <td class="reading">かじょう</td>
+              <td class="hanviet">quá thặng</td>
+              <td class="meaning">quá mức, dư thừa (excessive)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">付与</td>
+              <td class="reading">ふよ</td>
+              <td class="hanviet">phó dữ</td>
+              <td class="meaning">cấp cho, trao cho (grant)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">フレームワーク</td>
+              <td class="reading">フレームワーク</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">framework — khung phát triển phần mềm</td>
+            </tr>
+            <tr>
+              <td class="jp-word">プレビュー</td>
+              <td class="reading">プレビュー</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">preview — phiên bản xem trước</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～として開発された</strong> — được phát triển với tư cách là, được tạo ra nhằm mục đích
+            <div class="example">
+              <span class="jp">このサービスは野良AIエージェント問題への対策として開発された。</span>
+              <span class="vi">Dịch vụ này được phát triển như một biện pháp đối phó với vấn đề rogue AI agent.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に進む中</strong> — trong bối cảnh ... đang tiến triển
+            <div class="example">
+              <span class="jp">AIエージェントの導入が急速に進む中、管理手段の必要性が高まっている。</span>
+              <span class="vi">Trong bối cảnh việc áp dụng AI agent đang tiến triển nhanh chóng, nhu cầu về phương tiện quản lý ngày càng tăng cao.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION C: GLOBAL TECH -->
+<section id="global-tech" class="digest-section">
+  <h2 class="section-title">🌐 Global Tech / AI (English)</h2>
+
+  <!-- C1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">09</span>Nine Tech Giants Back U.S. Government's Call to Accelerate Post-Quantum Cryptography Migration</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article (English)</div>
+        <p class="content-text lang-en">
+          On December 2, 2026, nine major technology companies — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle — issued a joint statement endorsing U.S. government guidance to migrate infrastructure to NIST's Post-Quantum Cryptography (PQC) standards as soon as possible. The statement signals a rare industry-wide consensus driven by recent advances in cryptographic capabilities that have made the timeline for quantum-safe migration more urgent. NIST finalized its first set of PQC algorithms in 2024 (CRYSTALS-Kyber, CRYSTALS-Dilithium, FALCON, SPHINCS+), and the U.S. government has since been pushing critical infrastructure operators to begin migration. With nine cloud and AI heavyweights publicly co-signing the advisory, the message to enterprise adopters is clear: begin your PQC inventory and migration planning now, well ahead of the previously assumed 2030+ deadlines. Cloudflare, notably, also independently announced it would complete its own full PQC migration by end of 2027.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">PQC migration window is shortening — inventory your TLS certs, SSH keys, and signing infrastructure now.</span>
+        </div>
+        <div class="source">
+          Source: Anthropic.com · 2026-12-02 · Authors: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle ·
+          <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
+        <div class="translation-vi">
+          Ngày 2 tháng 12 năm 2026, chín công ty công nghệ lớn gồm Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI và Oracle đã cùng nhau ký vào tuyên bố chung ủng hộ hướng dẫn của chính phủ Mỹ về việc di chuyển hạ tầng sang các chuẩn mã hóa hậu lượng tử (Post-Quantum Cryptography - PQC) của NIST càng sớm càng tốt. Tuyên bố này phản ánh sự đồng thuận hiếm có trên toàn ngành, được thúc đẩy bởi những tiến bộ gần đây trong lĩnh vực mã hóa làm cho lịch trình chuyển đổi trở nên cấp bách hơn. NIST đã hoàn thiện bộ thuật toán PQC đầu tiên vào năm 2024, và chính phủ Mỹ kể từ đó đã thúc giục các nhà vận hành cơ sở hạ tầng quan trọng bắt đầu quá trình di chuyển. Với chín gã khổng lồ cloud và AI cùng đứng ra ký tên, thông điệp dành cho các doanh nghiệp rất rõ ràng: hãy bắt đầu kiểm kê TLS certificate, SSH key và cơ sở hạ tầng ký số của bạn ngay bây giờ, trước mốc 2030+ được giả định trước đó.
+        </div>
+        <div class="impact-note">
+          Với tư cách SE/Cloud Engineer, đây là lúc bắt đầu inventory: liệt kê các TLS cert, SSH key và signing key trong hệ thống, kiểm tra xem thư viện nào cần update để support các thuật toán PQC như CRYSTALS-Kyber.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ khó</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
+            <tr>
+              <td class="term-en">Post-Quantum Cryptography</td>
+              <td class="term-pron">/poʊst ˈkwɒntəm krɪpˈtɒɡrəfi/</td>
+              <td class="term-explain">Mật mã học hậu lượng tử — các thuật toán mã hóa được thiết kế để chống lại tấn công từ máy tính lượng tử</td>
+            </tr>
+            <tr>
+              <td class="term-en">CRYSTALS-Kyber</td>
+              <td class="term-pron">/ˈkrɪstəlz ˈkaɪbər/</td>
+              <td class="term-explain">Thuật toán trao đổi khóa PQC tiêu chuẩn NIST, dùng để thay thế RSA/ECDH trong TLS và các giao thức mã hóa khác</td>
+            </tr>
+            <tr>
+              <td class="term-en">TLS certificate inventory</td>
+              <td class="term-pron">/ˌtiːɛlˈɛs ˈsɜːtɪfɪkɪt ˈɪnvəntri/</td>
+              <td class="term-explain">Kiểm kê TLS certificate — danh sách tất cả các certificate đang dùng trong hệ thống, bước đầu tiên của PQC migration</td>
+            </tr>
+            <tr>
+              <td class="term-en">quantum-safe</td>
+              <td class="term-pron">/ˈkwɒntəm seɪf/</td>
+              <td class="term-explain">An toàn trước lượng tử — chỉ các hệ thống mã hóa có thể chống lại tấn công từ máy tính lượng tử</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">10</span>Tencent's HyMath: Making Open-Source LLMs Reliable Research Assistants for Mathematicians</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article (English)</div>
+        <p class="content-text lang-en">
+          Tencent AI has released HyMath, a system designed to make open-source language models function as reliable research assistants specifically for professional mathematicians. The key challenge is that standard LLMs, while capable of generating plausible mathematical text, frequently hallucinate when asked to verify proofs, generate new conjectures, or assist with rigorous formal reasoning. HyMath addresses this by coupling a fine-tuned open-source model with a formal verification layer — essentially grounding the LLM's outputs against a formal proof checker. The system scored 570 upvotes on Hacker News front page, reflecting strong interest from the developer community. This approach represents an important shift: rather than relying solely on model capability to avoid hallucination, HyMath enforces correctness through automated verification, a pattern increasingly seen in agentic systems where tool-use loops replace pure generation. The implication for AI-assisted development more broadly is clear — hybrid architectures that combine LLMs with deterministic verification are more reliable than LLMs alone.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">Formal verification + LLM hybrid pattern — relevant to anyone building reliable AI agents that reason or verify code.</span>
+        </div>
+        <div class="source">
+          Source: Tencent AI (Hacker News front page, 570 pts) · 2026-12-06 ·
+          <a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
+        <div class="translation-vi">
+          Tencent AI đã phát hành HyMath — một hệ thống được thiết kế để biến các mô hình ngôn ngữ mã nguồn mở thành trợ lý nghiên cứu đáng tin cậy dành riêng cho các nhà toán học chuyên nghiệp. Thách thức cốt lõi là các LLM tiêu chuẩn, dù có thể tạo ra văn bản toán học trông có vẻ đúng, thường xuyên bịa đặt (hallucinate) khi được yêu cầu xác minh bằng chứng, tạo ra các phỏng đoán mới hoặc hỗ trợ lập luận hình thức chặt chẽ. HyMath giải quyết vấn đề này bằng cách kết hợp một mô hình mã nguồn mở được fine-tune với một lớp xác minh hình thức — thực chất là kiểm tra output của LLM bằng một công cụ kiểm tra bằng chứng hình thức. Hệ thống nhận được 570 upvote trên trang đầu Hacker News, phản ánh sự quan tâm lớn từ cộng đồng developer. Cách tiếp cận này đại diện cho một sự thay đổi quan trọng: thay vì chỉ dựa vào năng lực mô hình để tránh hallucination, HyMath đảm bảo tính đúng đắn thông qua xác minh tự động — một pattern ngày càng được áp dụng rộng rãi trong các hệ thống agentic.
+        </div>
+        <div class="impact-note">
+          Pattern "LLM + formal verification" này rất liên quan đến việc xây dựng AI agent đáng tin cậy trong phát triển phần mềm. Nếu bạn đang build agent để verify code, review security, hay kiểm tra logic nghiệp vụ, hybrid architecture này đáng nghiên cứu thêm.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ khó</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
+            <tr>
+              <td class="term-en">formal verification</td>
+              <td class="term-pron">/ˈfɔːrməl ˌverɪfɪˈkeɪʃən/</td>
+              <td class="term-explain">Xác minh hình thức — phương pháp toán học để chứng minh tính đúng đắn của một hệ thống hay chương trình</td>
+            </tr>
+            <tr>
+              <td class="term-en">hallucination</td>
+              <td class="term-pron">/həˌluːsɪˈneɪʃən/</td>
+              <td class="term-explain">Ảo giác LLM — hiện tượng AI tạo ra thông tin sai lệch nhưng trông có vẻ đúng và tự tin</td>
+            </tr>
+            <tr>
+              <td class="term-en">hybrid architecture</td>
+              <td class="term-pron">/ˈhaɪbrɪd ˈɑːrkɪtektʃər/</td>
+              <td class="term-explain">Kiến trúc lai — kết hợp LLM với các hệ thống xác định (deterministic) như proof checker, test runner</td>
+            </tr>
+            <tr>
+              <td class="term-en">tool-use loop</td>
+              <td class="term-pron">/tuːl juːz luːp/</td>
+              <td class="term-explain">Vòng lặp dùng tool — pattern trong agentic AI: LLM gọi tool, nhận kết quả, tiếp tục lý luận, lặp lại</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">11</span>Local Models Are Good Enough Now — The Case for Running LLMs Locally in Production</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article (English)</div>
+        <p class="content-text lang-en">
+          A widely-discussed Hacker News post (410 upvotes) by Alec Potluri argues that local LLMs have crossed a quality threshold where they are now genuinely viable for real-world developer tasks — not just experimentation. The argument centers on the rapid improvement of open-weight models in the 7B–32B parameter range that can run on modern MacBook Pros or single consumer GPUs, now matching GPT-3.5-class performance on many tasks. Key use cases cited include code completion, local context-aware chat, automated documentation generation, and code review — all without sending data to external API endpoints. The practical benefits are significant: zero per-token cost (after hardware), sub-100ms latency for many operations, full data privacy, and no network dependency. The author acknowledges that frontier-model tasks (complex multi-step reasoning, cutting-edge code generation) still require cloud APIs, but positions local models as the right default for the majority of everyday developer workflows. The post reflects a broader shift in developer opinion — previously local models were seen as "good enough for tinkering," but that perception is changing.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge low">🟡 LOW</span>
+          <span class="impact-text">Not an immediate action item, but worth revisiting your toolchain to see if local inference can replace some cloud API calls.</span>
+        </div>
+        <div class="source">
+          Source: potluria.com (via Hacker News front page, 410 pts) · 2026-12-06 · Author: Alec Potluri ·
+          <a href="https://www.potluria.com/blog/local-models-are-good-enough-now" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
+        <div class="translation-vi">
+          Một bài viết được thảo luận rộng rãi trên Hacker News (410 upvote) của Alec Potluri lập luận rằng các LLM local đã vượt qua ngưỡng chất lượng để thực sự khả dụng cho các tác vụ developer thực tế — không chỉ còn là thử nghiệm nữa. Lập luận tập trung vào sự cải thiện nhanh chóng của các mô hình open-weight trong dải 7B–32B tham số, hiện có thể chạy trên MacBook Pro hiện đại hoặc GPU consumer đơn, và đạt hiệu suất tương đương GPT-3.5 cho nhiều tác vụ. Các use case được nêu bao gồm: code completion, chat nhận biết ngữ cảnh cục bộ, tự động tạo tài liệu, và code review — tất cả mà không cần gửi dữ liệu ra API bên ngoài. Lợi ích thực tế rất đáng kể: không tốn chi phí per-token (sau khi mua phần cứng), độ trễ dưới 100ms cho nhiều thao tác, bảo mật dữ liệu hoàn toàn, và không phụ thuộc vào mạng. Tác giả thừa nhận rằng các tác vụ cần frontier model vẫn cần cloud API, nhưng định vị local model là lựa chọn mặc định phù hợp cho phần lớn workflow developer hàng ngày.
+        </div>
+        <div class="impact-note">
+          Nếu bạn đang chi nhiều tiền cho Claude API cho các tác vụ đơn giản như code completion hay tóm tắt tài liệu nội bộ, đây là lúc thử nghiệm Ollama + Qwen2.5 hoặc Llama 3.3 trên máy local. Tác vụ phức tạp vẫn cần frontier model.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ khó</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
+            <tr>
+              <td class="term-en">open-weight model</td>
+              <td class="term-pron">/ˈoʊpən weɪt ˈmɒdəl/</td>
+              <td class="term-explain">Mô hình open-weight — LLM được phát hành kèm theo trọng số (weights) để chạy locally, ví dụ Llama, Mistral, Qwen</td>
+            </tr>
+            <tr>
+              <td class="term-en">per-token cost</td>
+              <td class="term-pron">/pər ˈtoʊkən kɒst/</td>
+              <td class="term-explain">Chi phí mỗi token — mô hình tính phí của cloud LLM API (tính theo số lượng token input + output)</td>
+            </tr>
+            <tr>
+              <td class="term-en">local inference</td>
+              <td class="term-pron">/ˈloʊkəl ˈɪnfərəns/</td>
+              <td class="term-explain">Suy luận cục bộ — chạy LLM trực tiếp trên máy của mình thay vì gửi request đến API bên ngoài</td>
+            </tr>
+            <tr>
+              <td class="term-en">frontier model</td>
+              <td class="term-pron">/frʌnˈtɪər ˈmɒdəl/</td>
+              <td class="term-explain">Mô hình tiên tiến nhất — các LLM mạnh nhất hiện tại (Claude 3.7, GPT-4o, Gemini 2.0) yêu cầu nhiều tài nguyên nhất</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<section class="prev-digests" aria-label="Bản tin gần đây">
+  <h3>📅 Bản tin trước đó</h3>
+  <ul class="prev-digests-list">
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-07_0000.html">2026-12-07 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-06_2000.html">2026-12-06 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-06_1500.html">2026-12-06 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-06_1000.html">2026-12-06 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-06_0500.html">2026-12-06 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-06_0000.html">2026-12-06 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-05_2000.html">2026-12-05 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-05_1500.html">2026-12-05 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-05_1000.html">2026-12-05 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-05_0500.html">2026-12-05 05:00</a></li>
+  </ul>
+</section>
+
+<footer>
+  <p>📚 デイリーダイジェスト | 2026-12-07 05:00 JST | 11 articles · JLPT N2+ · For SE/Cloud Engineer</p>
+  <p>Auto-generated by Claude Code Routine</p>
+</footer>
+
+<script>
+  (function() {
+    var buttons = document.querySelectorAll('.theme-toggle button');
+    var html = document.documentElement;
+
+    function applyTheme(theme) {
+      if (theme === 'system') {
+        html.removeAttribute('data-theme');
+      } else {
+        html.setAttribute('data-theme', theme);
+      }
+      localStorage.setItem('digest-theme', theme);
+      updateActiveButton(theme);
+    }
+
+    function updateActiveButton(theme) {
+      buttons.forEach(function(btn) {
+        if (btn.getAttribute('data-theme-value') === theme) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+    }
+
+    buttons.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        applyTheme(btn.getAttribute('data-theme-value'));
+      });
+    });
+
+    var current = localStorage.getItem('digest-theme') || 'system';
+    updateActiveButton(current);
+  })();
+</script>
+
+</body>
+</html>

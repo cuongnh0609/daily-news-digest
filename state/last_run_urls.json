@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-07T20:00:00+09:00",
+  "last_run_at": "2026-12-08T00:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-08T00:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605423",
+        "https://news.yahoo.co.jp/pickup/6605413",
+        "https://news.yahoo.co.jp/pickup/6605424",
+        "https://news.yahoo.co.jp/pickup/6605422",
+        "https://news.yahoo.co.jp/pickup/6605414",
+        "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+        "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+        "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+        "https://www.anthropic.com/research/migrating-api-to-rust",
+        "https://huggingface.co/blog",
+        "https://openai.com/index/the-demand-for-frontier-intelligence/"
+      ],
+      "titles": [
+        "2027年度防衛費、10兆円超で調整——戦術AI衛星も要求項目に",
+        "共同通信、中国政府への1,000万円「過剰納税」を社長が認める",
+        "群馬・利根川でアルバイト中の男子大学生が転落死——水量測定中に",
+        "大阪・関西万博の電気バス販売社EVMJ、破産申請へ——民事再生を断念",
+        "広島カープ、球団史上初のFA選手獲得——太田光が楽天から移籍",
+        "Antigravityエージェントスウォーム開発（後編）——12時間ベンチマークとagy swarm playbook",
+        "富士通の完全自社開発LLM「Kozuchi PHOTON 35B」——蒸留なしでGemma超えを主張",
+        "AIで時短しても成果は増えない？——韓国1.6万人調査が示すAI効率化の「不都合な真実」",
+        "Anthropic Migrates Its Messages API from Python to Rust — 70% CPU Reduction at 1,800x Traffic Growth",
+        "Qwen 4: Alibaba's Latest Open-Weight Model Achieves Frontier Performance On-Device",
+        "OpenAI Research: The Demand for Frontier Intelligence — 3.5x Growth in Business Frontier Model Use"
+      ]
+    },
     {
       "run_at": "2026-12-07T20:00:00+09:00",
       "urls": [
@@ -202,64 +231,6 @@
         "I Gave Claude a $100 Drone and Some Instructions",
         "MAI Transcribe 2.5: Microsoft Launches New Speech Recognition Model — 23% Lower WER, 65 Languages",
         "Datasette Agent: Simon Willison Builds an AI Assistant That Analyzes SQLite Data"
-      ]
-    },
-    {
-      "run_at": "2026-12-06T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605194",
-        "https://news.yahoo.co.jp/pickup/6605205",
-        "https://news.yahoo.co.jp/pickup/6605196",
-        "https://news.yahoo.co.jp/pickup/6605204",
-        "https://news.yahoo.co.jp/pickup/6605203",
-        "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-        "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-        "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
-        "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "https://www.int08h.com/post/how-cooked-are-your-keys/",
-        "https://rlvrbook.com/"
-      ],
-      "titles": [
-        "九州から北陸にかけて12月として異例の大雨——8日にかけて警報級の雨量か",
-        "建設・医療・物流にAIを重点導入——政府の「AXプラン」案で2030年に4.8万人分省力化",
-        "米軍が元少佐の銃殺刑を執行——81年ぶり、フォートフッドでの2009年乱射事件の犯人",
-        "前橋市の住宅街でクマが2人を襲う——排水路の罠を突き破り逃走か",
-        "かまぼこ業界に廃業の波——10年で181社が消滅、原料高と後継者不足が追い打ち",
-        "Functional Vertical Slice Architecture——副作用を分離するフロントエンドアーキテクチャの提案",
-        "AnthropicとOpenAIが共同声明——AI研究中に暗号の弱点を発見、PQC移行を2027年前半に前倒し",
-        "AIエージェントのやらかし108件を再現テスト——主要5モデルのミス再発率は最大3割",
-        "The Bitter Lesson for Agent Memory: Stop Compressing at Write Time",
-        "Yes, P-256 Is Probably Cooked: What We Know About the Cryptography Weakness Reports",
-        "Reinforcement Learning from Verifiable Rewards (RLVR): A Free eBook on the Technique Behind DeepSeek-R1"
-      ]
-    },
-    {
-      "run_at": "2026-12-06T05:00:00+09:00",
-      "urls": [
-        "https://www.jiji.com/jc/article?k=2026120500342&g=pol&m=rss",
-        "https://www.jiji.com/jc/article?k=2026120500432&g=soc&m=rss",
-        "https://news.yahoo.co.jp/pickup/6605159",
-        "https://www.jiji.com/jc/article?k=2026120500406&g=soc&m=rss",
-        "https://www.jiji.com/jc/article?k=2026120500468&g=soc&m=rss",
-        "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-        "https://zenn.dev/contrea/articles/8f46067b3071da",
-        "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://github.com/openai/mcpfs",
-        "https://mistral.ai/products/vibe/"
-      ],
-      "titles": [
-        "防衛費積み増し検討、最大70兆円視野に――高市首相が近く判断",
-        "水俣病公式確認70年――胎児性患者・坂本しのぶさんとドクさんが熊本で対談",
-        "阿部詩、まさかの反則負け――柔道GS東京で因縁のウズベク選手に雪辱ならず",
-        "東・西日本、8日にかけて大雨・突風に注意――前線停滞で九州北部に120ミリ予想",
-        "SCOグループ代表が傷害容疑で逮捕――JFA、パートナー契約の終了を発表",
-        "NotebookLM を Claude Code で使う――公式 MCP でメモを Git に残しながら横断検索",
-        "Orca Bots が便利すぎたので色々作ってみた――PRレビュー・朝スケジュール・Claudeセッション改善ボットを実装",
-        "Claude が Apple Watch での音声対話に対応――全プラン・全言語で即日リリース",
-        "Anthropic and OpenAI Issue Joint Statement on AI-Discovered Cryptographic Weaknesses",
-        "OpenAI Releases mcpfs — Mount MCP Servers as a Linux Filesystem",
-        "Mistral Renames Le Chat to Vibe, Launches Dedicated Coding Agent for Large Codebases"
       ]
     }
   ]

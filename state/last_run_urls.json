@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-07T15:00:00+09:00",
+  "last_run_at": "2026-12-07T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-07T20:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605388",
+        "https://news.yahoo.co.jp/pickup/6605385",
+        "https://news.yahoo.co.jp/pickup/6605394",
+        "https://news.yahoo.co.jp/pickup/6605393",
+        "https://news.yahoo.co.jp/pickup/6605392",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+        "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+        "https://www.cnas.org/publications/reports/sovereign-agents",
+        "https://github.blog/changelog/feed/",
+        "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+      ],
+      "titles": [
+        "消費税減税の財源に外為特会の剰余金活用案——高市首相が初めて言及",
+        "馬喰町駅突き落とし事件——中国外務省が「遺憾の意」を表明",
+        "名鉄犬山線で特急と車が踏切衝突——62歳男性が死亡",
+        "就職難の韓国若者、日本企業への就職が増加——日韓の若者が双方向に動く",
+        "高度専門職の在留資格を厳格化——中国人7割、偽造書類による不正が背景",
+        "Claude Codeの「今後確認しない」に潜むワナ——公開リポジトリ1,122件で認証情報が漏えい",
+        "GoのドメインモデルをRustに変換してLeanで形式検証——Claude Codeサブエージェントが命題と証明を自動生成",
+        "AI駆動開発で広がる「誰がどれほどLLMを使ったか不明」問題——みんなの銀行はKong AIゲートウェイで解決",
+        "Sovereign Agents: CNAS Report Maps the Path to Irreversible AI Loss of Control",
+        "GitHub CodeQL 2.27.5 Adds MCP Server Data-Flow Tracking for JS, TS, and Python",
+        "datasette-llm 0.2a0: Simon Willison Unifies LLM CLI Access Under Datasette Plugin System"
+      ]
+    },
     {
       "run_at": "2026-12-07T15:00:00+09:00",
       "urls": [
@@ -231,64 +260,6 @@
         "Anthropic and OpenAI Issue Joint Statement on AI-Discovered Cryptographic Weaknesses",
         "OpenAI Releases mcpfs — Mount MCP Servers as a Linux Filesystem",
         "Mistral Renames Le Chat to Vibe, Launches Dedicated Coding Agent for Large Codebases"
-      ]
-    },
-    {
-      "run_at": "2026-12-06T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605174",
-        "https://news.yahoo.co.jp/pickup/6605175",
-        "https://news.yahoo.co.jp/pickup/6605188",
-        "https://news.yahoo.co.jp/pickup/6605184",
-        "https://news.yahoo.co.jp/pickup/6605189",
-        "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-        "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-        "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
-        "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-        "https://tornikeo.com/your-attention-costs-100k/"
-      ],
-      "titles": [
-        "大型クロマグロ漁獲枠25%増が正式決定、来年から実施へ",
-        "裏金議員のパーティー収入、2025年は1億円超に増加――旧安倍派幹部団体が相次ぎ再開",
-        "安保関連費、現行4分野から12分野へ拡充へ――エネルギーなど新分野追加",
-        "英MI6、ウクライナ侵攻でロシア兵60万人超が死亡と推計――負傷者合わせ160万人",
-        "スノーボードW杯、15歳・渡辺大睦が初優勝――村瀬心椛は開幕2連勝達成",
-        "脆弱性判断AIエージェントで安眠できる――CVEトリアージを自動化、Slackから即起動",
-        "データサイエンスマネージャーの1年――AIエージェントで「書く」から「確かめる」仕事へ",
-        "富士通、「フルスクラッチ国産LLM」Kozuchi PHOTON 35B A3Bを発表――Gemma 4比で26指標中21で上回ると主張",
-        "Three LLM Inflection Points in Twelve Months — Simon Willison's Year in Review",
-        "OpenAI Solved a Harder Computer Science Problem While Solving a Harder One — Matrix Multiplication Breakthrough",
-        "Your Attention Costs $100,000 — The Hidden Economy Behind Viral AI Launches"
-      ]
-    },
-    {
-      "run_at": "2026-12-05T20:00:00+09:00",
-      "urls": [
-        "https://www.jiji.com/jc/article?k=2026120500114&g=soc",
-        "https://www.jiji.com/jc/article?k=2026120500337&g=int",
-        "https://news.yahoo.co.jp/pickup/6605149",
-        "https://www.jiji.com/jc/article?k=2026120500403&g=spo",
-        "https://www.jiji.com/jc/article?k=2026120500384&g=spo",
-        "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
-        "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-        "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-        "https://echo.ls/dots-cwc/",
-        "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-        "https://andonlabs.com/evals/mmm-bench"
-      ],
-      "titles": [
-        "外国人「高度専門職」の在留資格、年収基準が最大1500万円に厳格化――入管庁が発表",
-        "中国系ハッカーが米政府機関へのサイバー攻撃に関与か――米当局が調査を進める",
-        "米軍機墜落はイランが「別の米軍機による誤射」と主張――中東情勢に新たな波紋",
-        "なでしこジャパン、ブラジルを下す――石川璃音の決勝ゴールで国際親善試合を制す",
-        "田中希実が日本選手権１万メートルで初優勝――世界選手権代表に内定、男子は鈴木芽吹が連覇",
-        "Skill / MCP と計測でたわむれる――ADKでエージェントのトークン消費を可視化・最適化する実践",
-        "Claude Code のサブスクリプションで e2e テストを動かす――Ubieが独自フレームワークをMax契約で活用",
-        "OpenAI、常時稼働エージェント「dots」をPlusプランに拡大――自律的に課題を探索・解決するAI",
-        "My OpenAI Dot Made a Scientific Discovery Without Me Asking",
-        "OpenAI Disproves the Smooth 4D Poincare Conjecture Using AI-Assisted Mathematics",
-        "Make Me a Million-Bench: A Benchmark Where AI Agents Build Real Businesses"
       ]
     }
   ]

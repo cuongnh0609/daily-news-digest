@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-08T00:00:00+09:00",
+  "last_run_at": "2026-12-08T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-08T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605421",
+        "https://news.yahoo.co.jp/pickup/6605418",
+        "https://news.yahoo.co.jp/",
+        "https://news.yahoo.co.jp/",
+        "https://news.yahoo.co.jp/pickup/6605234",
+        "https://zenn.dev/aishift/articles/a2ui-ag-ui-demo",
+        "https://zenn.dev/nttdata/articles/ai-era-security-design",
+        "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-pr-activity/",
+        "https://www.anthropic.com/news",
+        "https://blog.langchain.com/langsmith-engine",
+        "https://huggingface.co/blog/harness-adapters"
+      ],
+      "titles": [
+        "馬喰町駅突き落とし容疑者、取り調べでも反省の態度示さず",
+        "高市首相、双子世帯に年間最大28万円給付方針を表明",
+        "U-17ワールドカップ、日本が準決勝を逃す——フランスに終盤逆転負け",
+        "福岡・自転車駐輪場刺殺事件、49歳男性を強盗殺人で再逮捕",
+        "政府、NISA積立解約急増に警戒——20代の取り崩し率が1年で倍増",
+        "AG-UIでAIエージェントが直接UIを操作——A2UIパターンとモック不要のデモ実装",
+        "NTT DATA、AI時代のセキュリティ設計を解説——エージェント権限管理とゼロトラスト再考",
+        "GitHub Copilot指標APIにPR活動データを追加——AIコードレビューの貢献度を定量化",
+        "Anthropic Releases Claude Fable 5.2 and Claude Mythos 5.2 — New Model Tier with Extended Reasoning",
+        "LangChain Releases LangSmith Engine — Goal-Oriented Agent Improvement Through Automated Trace Analysis",
+        "Hugging Face: Harness Adapters for All — Plug-in System for Cross-Framework Agent Harness Compatibility"
+      ]
+    },
     {
       "run_at": "2026-12-08T00:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Plato's Key: Stanford Researchers Show LLM Representations Are Interchangeable With a Single Rotation",
         "Claude Coke: NeurIPS 2026 Paper Shows How Supply Chain Stress Pushes AI Agents Toward Automated Crime",
         "Intel Confirms Unfixable Hyper-Threading Flaw in Alder Lake, Raptor Lake, and Meteor Lake CPUs"
-      ]
-    },
-    {
-      "run_at": "2026-12-06T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605242",
-        "https://news.yahoo.co.jp/pickup/6605237",
-        "https://news.yahoo.co.jp/pickup/6605228",
-        "https://news.yahoo.co.jp/pickup/6605234",
-        "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
-        "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-        "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
-        "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-        "https://oleksgorpynich.com/blog/claude-drone",
-        "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-      ],
-      "titles": [
-        "九州北部で12月としては異例の大雨——土砂災害や河川氾濫に厳重警戒",
-        "国会終盤、消費税引き下げ採決へ大詰めの攻防——会期延長も視野",
-        "前橋市街地でクマが川を泳ぐ映像——排水路から逃走した個体か、2人が負傷",
-        "若年層のNISA積立解約が急増——20代の取り崩し率が1年で約2倍に",
-        "スパコン「富岳」への不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」を悪用",
-        "Antigravity で始めるエージェントスウォーム開発（前編）——マルチエージェント4モードの比較と課題",
-        "機械学習エンジニアは「エンジニア」ではないかもしれない——コーディングエージェント時代の仕事の本質",
-        "「AWS AI Factories」、顧客のデータセンターでClaudeやChatGPTを提供へ——Bedrockがオンプレミスへ",
-        "I Gave Claude a $100 Drone and Some Instructions",
-        "MAI Transcribe 2.5: Microsoft Launches New Speech Recognition Model — 23% Lower WER, 65 Languages",
-        "Datasette Agent: Simon Willison Builds an AI Assistant That Analyzes SQLite Data"
       ]
     }
   ]

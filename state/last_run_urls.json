@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-09T00:00:00+09:00",
+  "last_run_at": "2026-12-09T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-09T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605516",
+        "https://news.yahoo.co.jp/pickup/6605524",
+        "https://news.yahoo.co.jp/pickup/6605523",
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
+        "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
+        "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+        "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
+        "https://openrouter.ai/state-of-ai/2026",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html"
+      ],
+      "titles": [
+        "授業で教師が児童に「踏み絵」を実施——特定の価値観を強制する指導が発覚",
+        "しゃぶ葉、カニ食べ放題めぐり謝罪——「カニが小さい」クレームが炎上",
+        "冬の夜道に注意——歩行者の「蒸発現象」でドライバーから見えなくなる仕組み",
+        "DoorDash経由のAIアシスト型不正アクセス——2億7400万件のメールアドレスがHIBPに追加",
+        "Cygames、データセンター管理サーバへの攻撃でゲームサービスを停止",
+        "AIエージェント時代にQAは死ぬのか——「テストする人」から「品質を保証する人」へ",
+        "スマートバンク、AIエージェント専用プリペイドカード「ワンバンク AIカード」を日本初公開",
+        "AI時代にモバイルエンジニアは必要か——「作る」から「設計・判断」へのシフト論",
+        "OpenRouter State of AI 2026: Agents Now Drive 79% of All Tokens, Open-Weight Models Hit 73% Share",
+        "Google Releases Nano Banana 3: Object-Level Image Editing with Layer-Aware Fill and SVG Output",
+        "Next.js 16.5 Adds Go Language Support for API Routes: Compiled Backends for JS/TS Frontends"
+      ]
+    },
     {
       "run_at": "2026-12-09T00:00:00+09:00",
       "urls": [
@@ -202,93 +231,6 @@
         "Sovereign Agents: CNAS Report Maps the Path to Irreversible AI Loss of Control",
         "GitHub CodeQL 2.27.5 Adds MCP Server Data-Flow Tracking for JS, TS, and Python",
         "datasette-llm 0.2a0: Simon Willison Unifies LLM CLI Access Under Datasette Plugin System"
-      ]
-    },
-    {
-      "run_at": "2026-12-07T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605351",
-        "https://news.yahoo.co.jp/pickup/6605357",
-        "https://news.yahoo.co.jp/pickup/6605354",
-        "https://news.yahoo.co.jp/pickup/6605353",
-        "https://news.yahoo.co.jp/pickup/6605347",
-        "https://zenn.dev/aishift/articles/7246500ac3064f",
-        "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
-        "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-        "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-        "https://vectoral.com/blog/llm-honeypot-network",
-        "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
-      ],
-      "titles": [
-        "米株の23時間取引開始 活性化狙い",
-        "韓国LGES工場停止 サイバー攻撃",
-        "新給付 世帯最大で年間28万円方針",
-        "またAIか 読書感想文に教師ため息",
-        "VIVANT公開3日興収が日本歴代1位",
-        "LLMアプリケーション評価のアンチパターン7選",
-        "GoogleとMozilla、WebブラウザのPQC対応を加速　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
-        "AWS Project C2: AIエージェントとLeanで希少バグを発見する形式証明を生成",
-        "The Unreasonable Effectiveness of Ticketing Systems for Agents",
-        "What We Learned Running an LLM Honeypot Network",
-        "LLM UI Smells & How to Avoid Them"
-      ]
-    },
-    {
-      "run_at": "2026-12-07T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605310",
-        "https://news.yahoo.co.jp/pickup/6605315",
-        "https://news.yahoo.co.jp/pickup/6605312",
-        "https://news.yahoo.co.jp/pickup/6605308",
-        "https://news.yahoo.co.jp/rss/topics/top-picks.xml",
-        "https://zenn.dev/zundamon_tools/articles/storybook-ai-skills-claude-code-stories",
-        "https://zenn.dev/hach/articles/chat-agent-specialist-handoff-design",
-        "https://zenn.dev/handa_lab/articles/14-preskillshellcommand",
-        "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-        "https://openai.com/index/how-we-measure-alignment",
-        "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
-      ],
-      "titles": [
-        "12月7日「大雪」の日に記録的な大雨——西日本を中心に季節外れの荒天、土砂災害に警戒",
-        "F16墜落は米軍の誤追尾——中央軍が「別の米軍機が誤って捕捉」と声明",
-        "小4が自由研究で「流星クラスター」を発見——未知の小惑星由来の可能性、論文に名前も",
-        "「なりすまし」で血縁ない子が出生——精子提供のクリニックを父親が提訴",
-        "熊本・イオンモールでガス爆発か——店舗一部が損壊、負傷者の有無を確認中",
-        "Storybook 11 beta のスキルと AGENTS.md で、Claude Code が作った画面にストーリーとテストまで書かせる",
-        "常駐型AIチャットエージェントを別の専門エージェントへ引き継ぐときの設計——HandoffPackage と可視化戦略",
-        "Claude Code 2.1.332 の新フック「PreSkillShellCommand」——スキルロード時のシェルコマンドを制御する仕組み",
-        "GitHub Copilot in VS Code — November 2026: Browser Use, Inbox Mode, and Remote Dev Container Creation",
-        "OpenAI: How We Measure Alignment — Adversarial Auditing and the Limits of Static Evals",
-        "GitHub Copilot Gains Dependency Vulnerability and License Compliance Scans in Code Review"
-      ]
-    },
-    {
-      "run_at": "2026-12-07T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605277",
-        "https://news.yahoo.co.jp/pickup/6605302",
-        "https://news.yahoo.co.jp/pickup/6605298",
-        "https://news.yahoo.co.jp/articles/a1a5d5bf000493ff8cd5e407a0865261928df4cb",
-        "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
-        "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-        "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
-        "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "https://hy.tencent.ai/research/hymath?langVersion=en",
-        "https://www.potluria.com/blog/local-models-are-good-enough-now"
-      ],
-      "titles": [
-        "台湾・九份で不明の日本人とみられる遺体発見——観光中に行方不明となった男性か",
-        "滝川クリステルさんが長男と警備員をはねる——小泉進次郎防衛相が「おわび」",
-        "学童大会にヌートバー選手がサプライズ登場——子どもたちの歓声に笑顔で応える",
-        "滝川クリステル事故の詳細——車から降りた長男を小泉氏が救助、事故直後の状況が判明",
-        "ZOZOデータ漏えい、取引先1,506社の銀行口座情報に拡大——ステージング環境の設定漏れが原因",
-        "コーディングエージェントのハーネスは自作せよ——ミニマル設計と「Bitter Lesson」の実践",
-        "AIに任せて作った個人ツールたち——Googleミート字幕監視からRaspberry Piコーヒー管理まで",
-        "「野良AIエージェント」を追跡・管理——AWS Continuum for Agents がマルチクラウド対応でプレビュー公開",
-        "Nine Tech Giants Back U.S. Government's Call to Accelerate Post-Quantum Cryptography Migration",
-        "Tencent's HyMath: Making Open-Source LLMs Reliable Research Assistants for Mathematicians",
-        "Local Models Are Good Enough Now — The Case for Running LLMs Locally in Production"
       ]
     }
   ]

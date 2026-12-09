@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-09T20:00:00+09:00",
+  "last_run_at": "2026-12-10T00:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-10T00:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605644",
+        "https://news.yahoo.co.jp/pickup/6605642",
+        "https://news.yahoo.co.jp/pickup/6605643",
+        "https://news.yahoo.co.jp/pickup/6605639",
+        "https://news.yahoo.co.jp/pickup/6605649",
+        "https://zenn.dev/onepiece/articles/e4d9405556825a",
+        "https://zenn.dev/kubell/articles/24ee426fe76eca",
+        "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+        "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+        "https://github.com/google/anneal"
+      ],
+      "titles": [
+        "三原則見直し——緊急時の核持ち込みを容認へ、政府が方針固める",
+        "会期末迫る国会——関文科相をめぐる政治資金問題で野党が追及強化",
+        "私的訓練で死亡した3等陸尉——遺族「つらい思いをしている」と会見",
+        "マンション8階から誤って転落か——6歳男児が死亡、東京都内",
+        "オウム真理教後継団体アレフが資産隠しか——元幹部が内部構造を証言",
+        "ローカルとクラウドのAIエージェントを組み合わせてメール対応を自動化——実験レポート",
+        "KubernetesのRolling UpdateをPodsが数百台でも30分超から約2分に短縮",
+        "OpenAIのAIが.NETフレームワークの緊急脆弱性を発見——修正パッチが緊急配布へ",
+        "Anthropic Updates Claude Usage Policy: Prohibits Cryptanalysis and Cyber-Weapon Research",
+        "The Unreasonable Effectiveness of Ticketing Systems for AI Agents",
+        "Google Open-Sources Anneal: Formal Verification for Rust Programs Using Lean 4"
+      ]
+    },
     {
       "run_at": "2026-12-09T20:00:00+09:00",
       "urls": [
@@ -173,93 +202,6 @@
         "Measuring Model Capabilities for Pacing the Frontier — Anthropic's Counter-Proposal to Pretraining Loss Limits",
         "CVE-2026-143532: Unprivileged Users Can Hijack TCP Ports on Linux Kernels Since 4.11",
         "Cohere Transcribe 2: State-of-the-Art Open-Weight Speech Recognition with Nano Variant for Edge Devices"
-      ]
-    },
-    {
-      "run_at": "2026-12-08T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605477",
-        "https://news.yahoo.co.jp/pickup/6605475",
-        "https://news.yahoo.co.jp/pickup/6605476",
-        "https://news.yahoo.co.jp/pickup/6605472",
-        "https://news.yahoo.co.jp/pickup/6605471",
-        "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-        "https://zenn.dev/dalab/articles/574b7fd4c42313",
-        "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
-        "https://code.claude.com/docs/en/changelog",
-        "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
-        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
-      ],
-      "titles": [
-        "富山交番襲撃事件 判決主文後回し",
-        "物価高倒産 初の年間1000件突破",
-        "パルクローゼット 約960万件流出",
-        "京都市バス二重価格へ 条例可決",
-        "最新宇宙望遠鏡の画像 NASA公開",
-        "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
-        "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-        "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
-        "Claude Code 2.1.339: /plugin install from Git, Remote Control GA, and Breaking Self-Hosted Changes",
-        "OpenAI, Microsoft, NVIDIA and Notion Launch Interoperable Context — Cross-Agent Skill and Knowledge Sharing Standard",
-        "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets"
-      ]
-    },
-    {
-      "run_at": "2026-12-08T10:00:00+09:00",
-      "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261208de88104",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88075",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88107",
-        "https://news.yahoo.co.jp/pickup/6605443",
-        "https://news.web.nhk/newsweb/na/nd-20261208de88072",
-        "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-        "https://zenn.dev/joer/articles/9634a58675d492",
-        "https://zenn.dev/nttdata_tech/articles/cc8159cc5a1208",
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-        "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
-      ],
-      "titles": [
-        "10月家計調査 実質消費支出1.4%減（11か月連続）",
-        "20代の陸自隊員「私的な訓練」参加後に死亡——長野県警が業務上過失致死で捜査",
-        "米誌フォーブス「世界で最も影響力ある女性」1位に高市首相",
-        "10月の実質賃金、10カ月連続プラス——物価上昇との綱引き続く",
-        "濱口竜介監督「急に具合が悪くなる」と「ゴジラ-0.0」が米ゴールデングローブ賞候補に",
-        "「ハーネスエンジニアリング」とは何か——コーディングエージェント時代の新職能を定義する",
-        "AIエージェントが量産するSupabase RLS事故5選——インメモリPostgresでPRごとに自動攻撃・遮断する仕組み",
-        "誰の権限で動かす？Hosted Agentで実務データを扱う認可設計の考え方",
-        "Anthropic and OpenAI Issue Joint Statement on Post-Quantum Cryptography Vulnerabilities Found in AI Research",
-        "AWS AI Factories: Deploy Claude and ChatGPT in Your Own Data Center — Private Cloud AI Infrastructure at Scale",
-        "They Are Vibecoding in the Field: Coral Reef Scientists Build Production AI Tools With Zero Coding Background"
-      ]
-    },
-    {
-      "run_at": "2026-12-08T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605421",
-        "https://news.yahoo.co.jp/pickup/6605418",
-        "https://news.yahoo.co.jp/",
-        "https://news.yahoo.co.jp/",
-        "https://news.yahoo.co.jp/pickup/6605234",
-        "https://zenn.dev/aishift/articles/a2ui-ag-ui-demo",
-        "https://zenn.dev/nttdata/articles/ai-era-security-design",
-        "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-pr-activity/",
-        "https://www.anthropic.com/news",
-        "https://blog.langchain.com/langsmith-engine",
-        "https://huggingface.co/blog/harness-adapters"
-      ],
-      "titles": [
-        "馬喰町駅突き落とし容疑者、取り調べでも反省の態度示さず",
-        "高市首相、双子世帯に年間最大28万円給付方針を表明",
-        "U-17ワールドカップ、日本が準決勝を逃す——フランスに終盤逆転負け",
-        "福岡・自転車駐輪場刺殺事件、49歳男性を強盗殺人で再逮捕",
-        "政府、NISA積立解約急増に警戒——20代の取り崩し率が1年で倍増",
-        "AG-UIでAIエージェントが直接UIを操作——A2UIパターンとモック不要のデモ実装",
-        "NTT DATA、AI時代のセキュリティ設計を解説——エージェント権限管理とゼロトラスト再考",
-        "GitHub Copilot指標APIにPR活動データを追加——AIコードレビューの貢献度を定量化",
-        "Anthropic Releases Claude Fable 5.2 and Claude Mythos 5.2 — New Model Tier with Extended Reasoning",
-        "LangChain Releases LangSmith Engine — Goal-Oriented Agent Improvement Through Automated Trace Analysis",
-        "Hugging Face: Harness Adapters for All — Plug-in System for Cross-Framework Agent Harness Compatibility"
       ]
     }
   ]

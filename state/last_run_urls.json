@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-09T10:00:00+09:00",
+  "last_run_at": "2026-12-09T15:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-09T15:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605556",
+        "https://news.yahoo.co.jp/pickup/6605560",
+        "https://news.yahoo.co.jp/pickup/6605557",
+        "https://news.yahoo.co.jp/pickup/6605558",
+        "https://news.yahoo.co.jp/pickup/6605555",
+        "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+        "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+        "https://www.publickey1.jp/blog/26/kubevirtcncfkubernetes.html",
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://nianticspatial.com/blog/vega",
+        "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+      ],
+      "titles": [
+        "北海道へのミサイル配備計画、ロシアが外交ルートで強く抗議",
+        "羽田など複数空港でシステム障害、一時フライト情報が表示不能に",
+        "広島でクリニック院長が銃撃し自殺か——患者1人も死亡、2人が重傷",
+        "三井住友信託銀行、転職に関する「5年ルール」を撤廃——人材流動化を後押し",
+        "宮城・遺体遺棄事件、容疑者の男は遺棄当日も通常通り出勤していた疑い",
+        "みずほ証券、AIエージェント「Devin」でPHP脆弱性調査を数日から38分に短縮",
+        "AIトークン消費量を2倍にしても生産性向上は10%止まり——404人IT技術者調査",
+        "KubeVirtがCNCFの「卒業」プロジェクトに——仮想マシンをKubernetesネイティブで管理",
+        "GitHub Copilot Fusion: #1 Coding Agent at One-Third the Cost via Intelligent Model Routing",
+        "Niantic Spatial Introduces Vega: Foundation Model for Physical AI with 15× Faster Scene Reconstruction",
+        "Cloudflare CLI 1.0 Generally Available: 2,900+ Commands, TypeScript Config, Replaces Wrangler"
+      ]
+    },
     {
       "run_at": "2026-12-09T10:00:00+09:00",
       "urls": [
@@ -202,64 +231,6 @@
         "Anthropic Releases Claude Fable 5.2 and Claude Mythos 5.2 — New Model Tier with Extended Reasoning",
         "LangChain Releases LangSmith Engine — Goal-Oriented Agent Improvement Through Automated Trace Analysis",
         "Hugging Face: Harness Adapters for All — Plug-in System for Cross-Framework Agent Harness Compatibility"
-      ]
-    },
-    {
-      "run_at": "2026-12-08T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605423",
-        "https://news.yahoo.co.jp/pickup/6605413",
-        "https://news.yahoo.co.jp/pickup/6605424",
-        "https://news.yahoo.co.jp/pickup/6605422",
-        "https://news.yahoo.co.jp/pickup/6605414",
-        "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-        "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
-        "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
-        "https://www.anthropic.com/research/migrating-api-to-rust",
-        "https://huggingface.co/blog",
-        "https://openai.com/index/the-demand-for-frontier-intelligence/"
-      ],
-      "titles": [
-        "2027年度防衛費、10兆円超で調整——戦術AI衛星も要求項目に",
-        "共同通信、中国政府への1,000万円「過剰納税」を社長が認める",
-        "群馬・利根川でアルバイト中の男子大学生が転落死——水量測定中に",
-        "大阪・関西万博の電気バス販売社EVMJ、破産申請へ——民事再生を断念",
-        "広島カープ、球団史上初のFA選手獲得——太田光が楽天から移籍",
-        "Antigravityエージェントスウォーム開発（後編）——12時間ベンチマークとagy swarm playbook",
-        "富士通の完全自社開発LLM「Kozuchi PHOTON 35B」——蒸留なしでGemma超えを主張",
-        "AIで時短しても成果は増えない？——韓国1.6万人調査が示すAI効率化の「不都合な真実」",
-        "Anthropic Migrates Its Messages API from Python to Rust — 70% CPU Reduction at 1,800x Traffic Growth",
-        "Qwen 4: Alibaba's Latest Open-Weight Model Achieves Frontier Performance On-Device",
-        "OpenAI Research: The Demand for Frontier Intelligence — 3.5x Growth in Business Frontier Model Use"
-      ]
-    },
-    {
-      "run_at": "2026-12-07T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605388",
-        "https://news.yahoo.co.jp/pickup/6605385",
-        "https://news.yahoo.co.jp/pickup/6605394",
-        "https://news.yahoo.co.jp/pickup/6605393",
-        "https://news.yahoo.co.jp/pickup/6605392",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
-        "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
-        "https://www.cnas.org/publications/reports/sovereign-agents",
-        "https://github.blog/changelog/feed/",
-        "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-      ],
-      "titles": [
-        "消費税減税の財源に外為特会の剰余金活用案——高市首相が初めて言及",
-        "馬喰町駅突き落とし事件——中国外務省が「遺憾の意」を表明",
-        "名鉄犬山線で特急と車が踏切衝突——62歳男性が死亡",
-        "就職難の韓国若者、日本企業への就職が増加——日韓の若者が双方向に動く",
-        "高度専門職の在留資格を厳格化——中国人7割、偽造書類による不正が背景",
-        "Claude Codeの「今後確認しない」に潜むワナ——公開リポジトリ1,122件で認証情報が漏えい",
-        "GoのドメインモデルをRustに変換してLeanで形式検証——Claude Codeサブエージェントが命題と証明を自動生成",
-        "AI駆動開発で広がる「誰がどれほどLLMを使ったか不明」問題——みんなの銀行はKong AIゲートウェイで解決",
-        "Sovereign Agents: CNAS Report Maps the Path to Irreversible AI Loss of Control",
-        "GitHub CodeQL 2.27.5 Adds MCP Server Data-Flow Tracking for JS, TS, and Python",
-        "datasette-llm 0.2a0: Simon Willison Unifies LLM CLI Access Under Datasette Plugin System"
       ]
     }
   ]

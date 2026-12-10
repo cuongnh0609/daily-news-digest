@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-10T05:00:00+09:00",
+  "last_run_at": "2026-12-10T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-10T10:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605657",
+        "https://news.yahoo.co.jp/pickup/6605664",
+        "https://news.yahoo.co.jp/pickup/6605656",
+        "https://news.yahoo.co.jp/pickup/6605659",
+        "https://news.yahoo.co.jp/pickup/6605667",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+        "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+        "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "https://www.anthropic.com/news",
+        "https://blog.github.com/changelog/2026-12-09-copilot-code-review-severity-filters/"
+      ],
+      "titles": [
+        "安保関連費「GDP比3%」へ引き上げ方針——防衛費5年総額は「60兆円台」、高市首相が最終判断へ",
+        "福岡県議会の海外視察——行程表を改ざんか、「公務減らして」という議員要望で計画変更",
+        "死亡の20代自衛官——「私的訓練」後に自力で歩けず、他の隊員が病院搬送せずに放置",
+        "ロシア拘束の北海道新聞記者——勾留3か月延長、法廷でスパイ容疑を否定・娘へ「パパは元気だ」",
+        "NVIDIAフアンCEOの基本給、年1ドルへ——行動規範違反と利益相反で株式報酬300億円相当も失効",
+        "AnthropicらがWAGを支持——OAuthベースのエージェント認可標準、安全なAIエージェント連携を実現へ",
+        "GoogleのGeminiエージェントとminis——Workspaceビジネスプランで提供開始、マルチステップタスクを自律実行",
+        "ローカルLLMでシステム障害の一次対応トリアージは可能か——NTTデータが実験レポートを公開",
+        "Kimi K3.1 Pro Matches Claude Mythos 5 on UK Safety Institute's New Cyber Ranges",
+        "Anthropic and OpenAI Issue Joint Statement Urging Rapid Transition to Post-Quantum Cryptography",
+        "GitHub Copilot Code Review Gets Severity Filters: Choose Which AI Comments Actually Reach Your Team"
+      ]
+    },
     {
       "run_at": "2026-12-10T05:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Anthropic Donates Agent Skills Standard to Agentic AI Foundation — 1 Million Skills, 70+ Platforms Integrated",
         "HashiCorp CI Systems Breached — Terraform Releases Paused, Credential Rotation Underway",
         "Simon Willison's LLM CLI 0.32: Reasoning Token Display and One-Shot OpenAI-Compatible Endpoint Calls"
-      ]
-    },
-    {
-      "run_at": "2026-12-08T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605491",
-        "https://news.yahoo.co.jp/pickup/6605498",
-        "https://news.yahoo.co.jp/pickup/6605501",
-        "https://news.yahoo.co.jp/pickup/6605496",
-        "https://news.yahoo.co.jp/pickup/6605503",
-        "https://zenn.dev/mediba/articles/8ac621d40b67da",
-        "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
-        "https://www.publickey1.jp/blog/26/mcp39.html",
-        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-        "https://agus.red/writeups/tcp-port-hijack/",
-        "https://cohere.com/blog/transcribe-2"
-      ],
-      "titles": [
-        "特攻隊員の妹、98歳——「米兵の遺族に謝りたい」",
-        "情報漏えい、前年比13倍の6億6千万件——2026年最悪の記録",
-        "陸上自衛官が私的訓練後に死亡——長野県警、業務上過失致死で捜査",
-        "馬喰町駅、ホームドア設置を前倒しへ——JR東日本社長が表明",
-        "9日に急激な冷え込み——関東・東海で気温10度以上下落へ",
-        "仕様書をAIが読める形にする——取得・整形・AGENTS.md振り分けの設計（Spec-Driven開発）",
-        "GitHub Copilot導入企業でITエンジニア採用が29%減——MIT・Microsoft、5414社を分析",
-        "MCP仕様、3月・9月の半年サイクルで定期更新へ——Linux Foundation傘下AAIFが発表",
-        "Measuring Model Capabilities for Pacing the Frontier — Anthropic's Counter-Proposal to Pretraining Loss Limits",
-        "CVE-2026-143532: Unprivileged Users Can Hijack TCP Ports on Linux Kernels Since 4.11",
-        "Cohere Transcribe 2: State-of-the-Art Open-Weight Speech Recognition with Nano Variant for Edge Devices"
       ]
     }
   ]

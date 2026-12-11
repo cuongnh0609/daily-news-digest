@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-11T10:00:00+09:00",
+  "last_run_at": "2026-12-11T15:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-11T15:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6605802",
+        "https://news.yahoo.co.jp/pickup/6605849",
+        "https://news.yahoo.co.jp/pickup/6605851",
+        "https://news.yahoo.co.jp/pickup/6605853",
+        "https://news.yahoo.co.jp/pickup/6605854",
+        "https://zenn.dev/topics/claudecode/feed",
+        "https://zenn.dev/topics/agent/feed",
+        "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+        "https://www.anthropic.com/news",
+        "https://grafana.com/blog/2026/12/11/open-weight-models-observability/",
+        "https://hn.algolia.com/api/v1/search?tags=front_page"
+      ],
+      "titles": [
+        "入管収容施設での死亡訴訟——東京地裁が国に賠償命令",
+        "中国の自動車輸出が初めて1000万台を突破——世界市場を席巻",
+        "生徒から教師への暴力が深刻——教師1人が退職・5人が休養",
+        "アフリカの女子スポーツ選手への暴力が深刻——国際機関が実態報告",
+        "回転寿司業界に「2強時代」——スシローとくら寿司が市場を二分",
+        "CLAUDE.md 2026年12月版——何を書き、何を書かないか、実践的なガイドライン",
+        "Claude Projectのオーケストレーションで約300件のPRを自動生成——チーム開放と/swarmの比較",
+        "GoogleがリアルタイムAI音声認識モデル「Gemini Transcribe 1」を発表",
+        "Anthropic Updates Alignment and AI R&D Risk Assessments from August 2026 Report",
+        "Grafana Introduces Open-Weight Models for Observability — Self-Hosted AI Ops Intelligence",
+        "Attention Really Is All You Need — Revisiting the Transformer at Its Ninth Anniversary"
+      ]
+    },
     {
       "run_at": "2026-12-11T10:00:00+09:00",
       "urls": [
@@ -202,93 +231,6 @@
         "GitHub Copilot Fusion: #1 Coding Agent at One-Third the Cost via Intelligent Model Routing",
         "Niantic Spatial Introduces Vega: Foundation Model for Physical AI with 15× Faster Scene Reconstruction",
         "Cloudflare CLI 1.0 Generally Available: 2,900+ Commands, TypeScript Config, Replaces Wrangler"
-      ]
-    },
-    {
-      "run_at": "2026-12-09T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605536",
-        "https://news.yahoo.co.jp/pickup/6605539",
-        "https://news.yahoo.co.jp/pickup/6605538",
-        "https://news.yahoo.co.jp/pickup/6605537",
-        "https://news.yahoo.co.jp/pickup/6605541",
-        "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
-        "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-        "https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview",
-        "https://lesswrong.com/posts/knuth-claude-taocp-2026",
-        "https://github.blog/changelog/2026-12-04-copilot-in-vs-code-november-2026/",
-        "https://simonwillison.net/2026/Dec/8/earshot/"
-      ],
-      "titles": [
-        "消費税減税、与党が「逆転可決」に向けて準備——衆参ねじれ国会で攻防激化",
-        "「65歳から高齢者」の定義を見直しへ——厚労省審議会が提起、就労・医療の実態を反映",
-        "陸上自衛隊員「私的訓練」死亡事件——警察がむちと竹刀を押収、業務上過失致死で捜査",
-        "事業売却益への課税を8割繰り延べ容認へ——スタートアップ投資の活性化狙う",
-        "都税収5000億円を地方に配分へ——東京一極集中の是正に向けた政府・与党案",
-        "みずほ証券、AIエージェント「Devin」でPHP脆弱性調査を数日から38分に短縮",
-        "AnthropicがClaudeによる暗号解読を禁止——利用規約改定",
-        "Aurora PostgreSQLのデータベースブランチとLambda Web FunctionsでPRごとのプレビュー環境を構築",
-        "Donald Knuth Delivers Lecture on \"Claude and The Art of Computer Programming\"",
-        "GitHub Copilot in VS Code November 2026: Browser Use Preview, Inbox Mode, and Chat Windows",
-        "Earshot: On-Device Speech-to-Text Running Cohere Transcribe 2 Nano in Mobile Safari at 290 MB"
-      ]
-    },
-    {
-      "run_at": "2026-12-09T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605516",
-        "https://news.yahoo.co.jp/pickup/6605524",
-        "https://news.yahoo.co.jp/pickup/6605523",
-        "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
-        "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
-        "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
-        "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
-        "https://zenn.dev/trustdock/articles/625fb31b1cf4df",
-        "https://openrouter.ai/state-of-ai/2026",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html"
-      ],
-      "titles": [
-        "授業で教師が児童に「踏み絵」を実施——特定の価値観を強制する指導が発覚",
-        "しゃぶ葉、カニ食べ放題めぐり謝罪——「カニが小さい」クレームが炎上",
-        "冬の夜道に注意——歩行者の「蒸発現象」でドライバーから見えなくなる仕組み",
-        "DoorDash経由のAIアシスト型不正アクセス——2億7400万件のメールアドレスがHIBPに追加",
-        "Cygames、データセンター管理サーバへの攻撃でゲームサービスを停止",
-        "AIエージェント時代にQAは死ぬのか——「テストする人」から「品質を保証する人」へ",
-        "スマートバンク、AIエージェント専用プリペイドカード「ワンバンク AIカード」を日本初公開",
-        "AI時代にモバイルエンジニアは必要か——「作る」から「設計・判断」へのシフト論",
-        "OpenRouter State of AI 2026: Agents Now Drive 79% of All Tokens, Open-Weight Models Hit 73% Share",
-        "Google Releases Nano Banana 3: Object-Level Image Editing with Layer-Aware Fill and SVG Output",
-        "Next.js 16.5 Adds Go Language Support for API Routes: Compiled Backends for JS/TS Frontends"
-      ]
-    },
-    {
-      "run_at": "2026-12-09T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605521",
-        "https://news.yahoo.co.jp/pickup/6605525",
-        "https://news.yahoo.co.jp/pickup/6605519",
-        "https://news.yahoo.co.jp/pickup/6605527",
-        "https://news.yahoo.co.jp/pickup/6605526",
-        "https://zenn.dev/aws_japan/articles/strands-harness-optimizer",
-        "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
-        "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
-        "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-        "https://simonwillison.net/2026/Dec/7/llm/"
-      ],
-      "titles": [
-        "関文科相側、政治資金収支報告書の寄付金記載に不一致",
-        "立憲民主党、旧民主勢力へ再結集を呼びかけ",
-        "世田谷一家殺害事件——長女が事件前に不審者について周囲に相談",
-        "インドでニパウイルス感染疑い2人死亡",
-        "PASMOのAndroid移行機能が一時停止",
-        "Strands Evals Harness Optimizationでエージェントを最適化しよう",
-        "AIで「ABC予想」も証明か——AnthropicのAlpoge数学者がXに投稿",
-        "DatadogがPostgreSQL向けプロキシ「PG Proxy」をオープンソース公開",
-        "Anthropic Donates Agent Skills Standard to Agentic AI Foundation — 1 Million Skills, 70+ Platforms Integrated",
-        "HashiCorp CI Systems Breached — Terraform Releases Paused, Credential Rotation Underway",
-        "Simon Willison's LLM CLI 0.32: Reasoning Token Display and One-Shot OpenAI-Compatible Endpoint Calls"
       ]
     }
   ]

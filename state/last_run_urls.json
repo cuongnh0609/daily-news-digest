@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-12T00:00:00+09:00",
+  "last_run_at": "2026-12-12T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-12T05:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+        "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003909/",
+        "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+        "https://zenn.dev/karamage/articles/b43b54961559ea",
+        "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      ],
+      "titles": [
+        "松井証券、楽天証券からの口座移管が月間平均の20倍超に急増——データ漏えい問題が波紋を広げる",
+        "「イラスト AC」運営会社が不正アクセス被害——クリエイター100人以上の個人情報が流出の可能性",
+        "日本サッカー協会のアプリ「JFA パスポート」、最大250万件の個人情報が漏えいか",
+        "米中、AI安全で事前協議——今月の首脳会談に向けた対話が進む",
+        "「ウマ娘」「グランブルー」「プリコネ」、サイバー攻撃で停止中——AWS移行で年内再開へ",
+        "地獄への道は「非決定論×非決定論」で舗装されている——AI駆動開発の確率的リスクを解剖する",
+        "富岳を超える1,000GPU超の計算基盤「Gaggle Cluster 2」——自動運転AIに向けたTuringの挑戦",
+        "国内62事例で見るAIエージェントの活用実態——用途・サービス名をまとめたExcelリストを無料公開",
+        "OpenAI Launches GPT-6.3 Astra — New Flagship Model with Persistent Mode and Native Audio/Video",
+        "GitHub Issue Artifacts Go GA — Agents Can Now Attach Plans, Research, and Visualizations to Issues",
+        "Anthropic's Jared Kaplan: Pretraining Loss Alone Is Not Enough to Pace Frontier AI Safely"
+      ]
+    },
     {
       "run_at": "2026-12-12T00:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Theta: Foundation Model Trained Directly on Neural Network Weights — Weight Space Learning Arrives",
         "Interoperable Context: OpenAI, Microsoft, NVIDIA, and Notion Back AGENTS.md and MCP as Universal Agent Standards",
         "LangSmith Managed Agents: LangChain Launches Hosted Agent Execution with Built-In Observability"
-      ]
-    },
-    {
-      "run_at": "2026-12-10T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6605644",
-        "https://news.yahoo.co.jp/pickup/6605642",
-        "https://news.yahoo.co.jp/pickup/6605643",
-        "https://news.yahoo.co.jp/pickup/6605639",
-        "https://news.yahoo.co.jp/pickup/6605649",
-        "https://zenn.dev/onepiece/articles/e4d9405556825a",
-        "https://zenn.dev/kubell/articles/24ee426fe76eca",
-        "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-        "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-        "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-        "https://github.com/google/anneal"
-      ],
-      "titles": [
-        "三原則見直し——緊急時の核持ち込みを容認へ、政府が方針固める",
-        "会期末迫る国会——関文科相をめぐる政治資金問題で野党が追及強化",
-        "私的訓練で死亡した3等陸尉——遺族「つらい思いをしている」と会見",
-        "マンション8階から誤って転落か——6歳男児が死亡、東京都内",
-        "オウム真理教後継団体アレフが資産隠しか——元幹部が内部構造を証言",
-        "ローカルとクラウドのAIエージェントを組み合わせてメール対応を自動化——実験レポート",
-        "KubernetesのRolling UpdateをPodsが数百台でも30分超から約2分に短縮",
-        "OpenAIのAIが.NETフレームワークの緊急脆弱性を発見——修正パッチが緊急配布へ",
-        "Anthropic Updates Claude Usage Policy: Prohibits Cryptanalysis and Cyber-Weapon Research",
-        "The Unreasonable Effectiveness of Ticketing Systems for AI Agents",
-        "Google Open-Sources Anneal: Formal Verification for Rust Programs Using Lean 4"
       ]
     }
   ]

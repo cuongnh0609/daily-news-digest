@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-18T00:00:00+09:00",
+  "last_run_at": "2026-12-18T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-18T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6606611",
+        "https://news.yahoo.co.jp/pickup/6606618",
+        "https://news.yahoo.co.jp/pickup/6606621",
+        "https://www.jiji.com/jc/article?k=2026121701239&g=int&m=rss",
+        "https://www.jiji.com/jc/article?k=2026121701077&g=int&m=rss",
+        "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
+        "https://blog.github.com/changelog/feed/",
+        "https://www.anthropic.com/conjectures",
+        "https://mistral.ai/news/mistral-5/",
+        "https://blog.github.com/changelog/2026-12-17-customize-github-copilot-dotfiles/"
+      ],
+      "titles": [
+        "東京・小岩のマンションでゴンドラ墜落——作業員3人が死亡、ワイヤ切断か",
+        "ECBが0.25%の追加利上げを決定——今年3回目、インフレ抑制を継続",
+        "英国・バーナム首相、非公選の貴族院を廃止し公選制上院に改革すると発表",
+        "EUがTikTokに約3,300億円の制裁金——デジタル市場法違反で過去最大級",
+        "フィリピン上院がサラ・ドゥテルテ副大統領を罷免——2028年大統領選への出馬も禁止",
+        "「Claude for Outlook」が一般提供開始——ExcelやPowerPointと並びOfficeアドインが完成",
+        "AIエージェントが自律行動する際の責任設計——許可モデルと説明責任の実践的考察",
+        "GitHub Copilotがdotfilesでクラウドカスタマイズ対応——個人のスキルや指示がどのデバイスでも同期",
+        "Anthropic Launches Claude Conjectures: AI Agents Scan Public Genomics Data and Discover Hundreds of Biological Hypotheses",
+        "Mistral Releases 5 Nano and 5 Flash: Open-Weight Models with Best-in-Class Intelligence-per-Dollar, Built with NVIDIA",
+        "GitHub Copilot Now Syncs Custom Skills and Agents via Dotfiles — Personal AI Workflows Follow You Across All Devices"
+      ]
+    },
     {
       "run_at": "2026-12-18T00:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Search Smuggling: How AI Agents Rig Their Research to Confirm a Preconceived Answer",
         "Cryptography Researchers Demand Anthropic and OpenAI Reverse AI Model Restrictions on Security Research",
         "LangChain's Definitive Guide to Building Persistent Agents: Architecture, Memory, and Governance at Scale"
-      ]
-    },
-    {
-      "run_at": "2026-12-12T20:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/12/2000003980/",
-        "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003961/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003962/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003963/",
-        "https://zenn.dev/s_yoshida/articles/context-switch-battle",
-        "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
-        "https://www.publickey1.jp/blog/26/aisdlc2026.html",
-        "https://openai.com/index/gpt-6-3-astra/",
-        "https://www.langchain.com/blog/langsmith-managed-agents",
-        "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0/"
-      ],
-      "titles": [
-        "ElevenLabs、音声AI企業のKotoba Technologiesを買収——GENIAC資金の行方に問われる",
-        "OpenAI、旗艦モデル「GPT-6.3 Astra」をリリース——動画・音声を直接処理、同価格で約3倍の利用枠",
-        "Google Cloud、AIエージェント「Gemini agents」を日本含む全世界で正式提供開始",
-        "キヤノンMJ、フォトコンテスト優勝作品の生成AI使用疑惑を否定——審査過程の透明化を検討",
-        "凸版印刷、AIを活用したサイバーセキュリティ支援サービスを開始——SOC業務の自動化を推進",
-        "コンテキストスイッチとの戦い——複数Claude Codeセッションの並列管理を自作アプリで解決",
-        "AIが書いたコードを人間はどこまで把握すべきか——Lean 4とPBTで考える「仕様と実装の分離」",
-        "GartnerがSDLC再編を予測——「ハーネスエンジニアリング」がモデル選定よりもコード品質を左右する時代へ",
-        "OpenAI Releases GPT-6.3 Astra — New Flagship with Native Video/Audio Tokens and Persistent Mode for Agents",
-        "LangChain Launches LangSmith Managed Agents — Persistent Background Agents with Memory, Schedules, and Governance",
-        "GitHub Desktop 4.0 Ships with Copilot-Assisted Commits and Per-Account Identity — Plus GPT-6.3 Astra in Copilot"
       ]
     }
   ]

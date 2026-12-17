@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-13T15:00:00+09:00",
+  "last_run_at": "2026-12-17T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-17T10:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6606519",
+        "https://news.yahoo.co.jp/pickup/6606520",
+        "https://news.yahoo.co.jp/pickup/6606522",
+        "https://news.yahoo.co.jp/pickup/6606525",
+        "https://news.yahoo.co.jp/pickup/6606516",
+        "https://zenn.dev/feed",
+        "https://zenn.dev/feed#porting-python-to-typescript",
+        "https://zenn.dev/feed#e2e-test-rules-ai",
+        "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "https://blog.github.com/changelog/2026-12-16-mcp-apps-github-copilot/",
+        "https://blog.google/gemini-titanium"
+      ],
+      "titles": [
+        "自衛官ら複数名が逮捕——傷害致死容疑での立件も視野に捜査継続",
+        "グテレス国連事務総長が最後の会見——「過去10年は極端だった」と振り返る",
+        "新免税制度で訪日外国人の購買意欲が低下——小売業界に影響広がる",
+        "乗用車が6台に衝突し11人重軽傷——運転手は逃走、警察が行方を追う",
+        "県議がマッサージ費用を公費で負担——「疲労回復」として経費処理、議会で批判噴出",
+        "AWS Bedrock AgentCoreのIAMエージェントIDでマルチエージェントの認証を分離する実践手法",
+        "Python 4,000行をAIが人間レビューなしでTypeScriptに移植——精度と落とし穴を検証する",
+        "AIにE2Eテスト作成を任せる前に整備すべきルールセット——人間が事前定義すべき境界線",
+        "Anthropic and Arm Advance Model Hardware Standard for AI Accelerators",
+        "MCP Apps Enter Public Preview in GitHub Copilot — Agents Can Now Call External Tools via MCP",
+        "Google Releases Gemini Titanium — On-Device Model with 1M Token Context for Pixel and Tensor Chips"
+      ]
+    },
     {
       "run_at": "2026-12-13T15:00:00+09:00",
       "urls": [
@@ -173,64 +202,6 @@
         "Crush v1.0: Charmbracelet Ships Its AI Coding Agent with Shared Terminal and Context Compaction",
         "Simon Willison's Datasette Advent Day 11: GraphQL Endpoint + AI Agent Query Builder",
         "Portable Markdown: An Open Format Proposal to Replace PDFs for Technical Documentation"
-      ]
-    },
-    {
-      "run_at": "2026-12-12T10:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003938/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003934/",
-        "https://zenn.dev/microcms/articles/b46c5028f73452",
-        "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "https://arxiv.org/abs/2509.24372",
-        "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
-      ],
-      "titles": [
-        "全銀協の個人信用情報センター、約12万人分の個人情報が漏えいの恐れ",
-        "「食べログ」開発環境に不正アクセス——約8.5万件の個人情報が流出の恐れ",
-        "国税庁サイト、「不審な通信」でシステム停止——復旧のめど示されず",
-        "AI活用で生まれた余裕、85%が「別の仕事に回す」——デンマーク2.5万人調査",
-        "学研の共通ID「Gakken ID」に不正アクセス——未成年含む最大262万件が漏えい",
-        "MetaのAIエージェント「Muse」がAdobeと連携——PhotoshopやAcrobatを呼び出せるコネクタ開始",
-        "NTTドコモビジネス、200人超の「AIボス」を37組織に展開",
-        "人類とAIには「useEffect」が早すぎた——microCMSがESLintで直接インポートを全面禁止",
-        "God Mode at the Border: Critical Authorization Flaws Exposed in Six Nations' Passport and Visa Systems",
-        "Evolution Strategies Beat RL for LLM Fine-Tuning at Scale — ICML 2026 Paper",
-        "LLM UI Smells: A Checklist for Auditing AI-Generated Interfaces"
-      ]
-    },
-    {
-      "run_at": "2026-12-12T05:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003909/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
-        "https://zenn.dev/karamage/articles/b43b54961559ea",
-        "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
-        "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-      ],
-      "titles": [
-        "松井証券、楽天証券からの口座移管が月間平均の20倍超に急増——データ漏えい問題が波紋を広げる",
-        "「イラスト AC」運営会社が不正アクセス被害——クリエイター100人以上の個人情報が流出の可能性",
-        "日本サッカー協会のアプリ「JFA パスポート」、最大250万件の個人情報が漏えいか",
-        "米中、AI安全で事前協議——今月の首脳会談に向けた対話が進む",
-        "「ウマ娘」「グランブルー」「プリコネ」、サイバー攻撃で停止中——AWS移行で年内再開へ",
-        "地獄への道は「非決定論×非決定論」で舗装されている——AI駆動開発の確率的リスクを解剖する",
-        "富岳を超える1,000GPU超の計算基盤「Gaggle Cluster 2」——自動運転AIに向けたTuringの挑戦",
-        "国内62事例で見るAIエージェントの活用実態——用途・サービス名をまとめたExcelリストを無料公開",
-        "OpenAI Launches GPT-6.3 Astra — New Flagship Model with Persistent Mode and Native Audio/Video",
-        "GitHub Issue Artifacts Go GA — Agents Can Now Attach Plans, Research, and Visualizations to Issues",
-        "Anthropic's Jared Kaplan: Pretraining Loss Alone Is Not Enough to Pace Frontier AI Safely"
       ]
     }
   ]

@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-17T10:00:00+09:00",
+  "last_run_at": "2026-12-17T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-17T20:00:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92764",
+        "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+        "https://news.web.nhk/newsweb/na/nd-20261217de92987",
+        "https://news.web.nhk/newsweb/na/nd-20261217de92837",
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+        "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
+        "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
+        "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+      ],
+      "titles": [
+        "自衛官ら複数名が逮捕——「私的訓練」死亡事件、スタンガン使用か",
+        "安保3文書改定、あす閣議決定へ——自民・維新の作業チームが合意",
+        "今年度の国の税収、初めて90兆円を超える見通し",
+        "ストーカー加害者にGPS装着を——警察庁有識者会議が報告書",
+        "ピザハット、顧客データ407万件漏えい——カード番号の下4桁と有効期限も",
+        "AIにAWSを触らせるなら、先に権限と課金を設計しろ——GPUが立たなかった実践記録",
+        "OrcaでworktreeをつくるだけでClaude・Codex・Geminiのオーケストレーションを始められるようにした",
+        "GitHub、プルリクエストに画像・図・グラフを添付できる「Pull Request Artifacts」をパブリックプレビュー公開",
+        "Google Releases Gemini Titanium — Frontier Cyber Defense AI Finds 100+ Zero-Days in 48 Hours",
+        "Google Launches Gemini Live Duplex 1 — The First Full-Duplex AI Model That Talks, Listens, and Sees Simultaneously",
+        "AI Undermines Decades of Research on Effective Problem Solving — fast.ai Analysis"
+      ]
+    },
     {
       "run_at": "2026-12-17T10:00:00+09:00",
       "urls": [
@@ -173,35 +202,6 @@
         "OpenAI Releases GPT-6.3 Astra — New Flagship with Native Video/Audio Tokens and Persistent Mode for Agents",
         "LangChain Launches LangSmith Managed Agents — Persistent Background Agents with Memory, Schedules, and Governance",
         "GitHub Desktop 4.0 Ships with Copilot-Assisted Commits and Per-Account Identity — Plus GPT-6.3 Astra in Copilot"
-      ]
-    },
-    {
-      "run_at": "2026-12-12T15:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003951/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003929/",
-        "https://www.itmedia.co.jp/news/article/2612/09/2000003874/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003916/",
-        "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
-        "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-        "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-        "https://news.ycombinator.com/item?id=50853721"
-      ],
-      "titles": [
-        "悪質なGoogleマップ口コミで損害賠償命令——大阪地裁が約140万円の支払いを認める",
-        "Luup、渋谷で「飲酒なし」ラッピングの電動キックボード展開——飲酒運転根絶キャンペーン開始",
-        "「シャドウバース WB」、AIプレイを禁止——自作AIで上位ランクに到達したユーザーの問題が発覚",
-        ".NET Frameworkに深刻な脆弱性——OpenAIモデルが発見、CVSS 9.8の緊急パッチを配布",
-        "iMessageのプライバシーに潜む新たな弱点——CCS 2026論文で通信パターン解析リスクが判明",
-        "「とりあえずアップデート」で終わらせないために——脆弱性の影響判定エージェントを11リポジトリに展開",
-        "日立とSakana AIが戦略提携——サイバーセキュリティとソブリンAIで「国産AI」の産業適用を加速",
-        "ChatGPT/Codexの1クエリあたり電力消費は「テレビ15秒分」——OpenAIが初の公式消費量データを公表",
-        "Crush v1.0: Charmbracelet Ships Its AI Coding Agent with Shared Terminal and Context Compaction",
-        "Simon Willison's Datasette Advent Day 11: GraphQL Endpoint + AI Agent Query Builder",
-        "Portable Markdown: An Open Format Proposal to Replace PDFs for Technical Documentation"
       ]
     }
   ]

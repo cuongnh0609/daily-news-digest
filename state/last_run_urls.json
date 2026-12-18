@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-18T15:00:00+09:00",
+  "last_run_at": "2026-12-19T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-19T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6606743",
+        "https://news.yahoo.co.jp/pickup/6606739",
+        "https://news.yahoo.co.jp/pickup/6606740",
+        "https://news.yahoo.co.jp/pickup/6606749",
+        "https://www.jiji.com/jc/article?k=2026121800194&g=pol&m=rss",
+        "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+        "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+        "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+        "https://github.com/anthropics/rattle",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://hamel.dev/blog/posts/benchmarks/"
+      ],
+      "titles": [
+        "北海道東部でM7.2の地震——最大震度5強、後発地震への注意情報が発令",
+        "新安保3文書改定、閣議決定——中国が「懸念」表明、米国は支持",
+        "国土交通相、住宅ローン軽減策を強化——フラット35拡充と変動・固定切替商品を新設",
+        "カバヤ食品がサイバー攻撃を受け全商品の出荷を停止——個人情報漏えいの有無を調査中",
+        "与党税制改正大綱を決定——法人税引き上げで4800億円を地方に再配分、防衛増税は来年末検討へ",
+        "Claude Code ProjectsにすべてのAI開発作業を移行——ターミナル起動不要のクラウドワークフローへ",
+        "AI駆動開発の認知負荷を劇的に下げる5つの工夫——情報をAIでフィルタリングし、テストを敵対的に自動化する",
+        "「GPT-6.3 Astra」がMicrosoft Copilotで従量課金提供開始——Word・Excel・PowerPointに統合、Work IQで業務データ連携",
+        "Anthropic Open-Sources Rattle: A Rust-Like Verified Language Built to Scale with More Capable AI Models",
+        "Google Launches Gemini Helium: Faster, Cheaper Model Outperforms Gemini Hydrogen on Agentic Benchmarks",
+        "Lies, Damned Lies, and AI Benchmarks: How Public Scores Are Misleading Your Model Selection"
+      ]
+    },
     {
       "run_at": "2026-12-18T15:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "What It Actually Takes to Build on the Second Frontier of Intelligence",
         "GitHub Copilot Gets Programmatic Tool Calling — Agents Can Now Chain Tools with JavaScript",
         "The Unreasonable Effectiveness of Ticketing Systems for Agents"
-      ]
-    },
-    {
-      "run_at": "2026-12-13T10:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003943/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003864/",
-        "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
-        "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-        "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-        "https://www.anthropic.com/news/risk-report-updates",
-        "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-        "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-      ],
-      "titles": [
-        "AnthropicがAI研究自動化のリスク評価を「不確実」に引き上げ——次期フロンティアモデルの事前学習を1月まで延期",
-        "Luupが「私は飲酒運転してません」ラッピングの電動キックボードを年末展開——夜間は光る仕様で視認性向上",
-        "Googleマップの悪質口コミに140万円の損害賠償命令——大阪地裁が調査費用も全額認定",
-        "YouTubeが書籍専用ページを開設——オーディオブック市場でAudibleへの対抗姿勢を鮮明に",
-        "英国各地のXerox製プリンタQRコードを読み取ったらアダルトサイトに——原因はドメイン失効",
-        "Claude Codeでプロジェクトの業務知識をためて、探す時間を考える時間に変える実践ガイド",
-        "駆け出しエンジニアがAI承認マシーンにならないために——主体的思考を守る実践的アドバイス",
-        "AWS「Project C2」発表——AIエージェントがLeanコードを生成してソフトウェアの論理的正確性を数学的に検証",
-        "Anthropic Updates Risk Report: AI R&D Automation Risk Now Uncertain, Pre-training Paused Until January",
-        "GitHub Copilot Gets Decision Models: Specialized AI for Architecture Reviews, Code Reliability, and Security",
-        "OpenAI's AI Proves the abc Conjecture and Posts Lean-Verified Proof on GitHub — A Mathematics Milestone"
       ]
     }
   ]

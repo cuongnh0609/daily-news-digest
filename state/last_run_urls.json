@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-18T10:00:00+09:00",
+  "last_run_at": "2026-12-18T15:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-18T15:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6606689",
+        "https://news.yahoo.co.jp/pickup/6606694",
+        "https://news.yahoo.co.jp/pickup/6606688",
+        "https://news.yahoo.co.jp/pickup/6606685",
+        "https://news.yahoo.co.jp/pickup/6606691",
+        "https://zenn.dev/mediba/articles/bda41840a0f52f",
+        "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+        "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+        "https://opencode.ai/changelog/v2.6.0",
+        "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+      ],
+      "titles": [
+        "日銀が政策金利を1.5%に引き上げ——変動型住宅ローン金利への影響が焦点に",
+        "警視庁が1960年以来初の警察署再編——14署を7署に統合し機動力強化へ",
+        "小泉防衛相「私的訓練への参加、当面見合わせを指示」——陸自死亡問題で国会追及続く",
+        "札幌の70代女性、6億6600万円の特殊詐欺被害——北海道史上最大の被害額",
+        "熊本地震から4カ月以上、4人の子を持つ夫婦が断水生活——井戸が修復されず毎日3時間半の水汲み",
+        "ローカルLLMコーディングエージェントを試してみた——MacBook M5でOllama+Flint+OpenCodeの実用評価",
+        "週明けにCI のLLM料金が15万円になっていた——RenovateとCI自動化ループが招いた165,000回のGemini呼び出し",
+        "国産AI開発プロジェクト初成果——Noetra、110B・226B MoEのLLM2種を非商用・国内組織向けに無償提供",
+        "OpenCode v2.6.0: Goodbye Electron — Native Desktop and Web UI Rebuilt on Rune (Rust)",
+        "Using Fly Sprites as a Sandboxed Code Execution Backend for Datasette Agent",
+        "Anthropic Publishes Policy Principles for Embedding Independent Safety Evaluators in Frontier AI Companies"
+      ]
+    },
     {
       "run_at": "2026-12-18T10:00:00+09:00",
       "urls": [
@@ -202,64 +231,6 @@
         "Anthropic Updates Risk Report: AI R&D Automation Risk Now Uncertain, Pre-training Paused Until January",
         "GitHub Copilot Gets Decision Models: Specialized AI for Architecture Reviews, Code Reliability, and Security",
         "OpenAI's AI Proves the abc Conjecture and Posts Lean-Verified Proof on GitHub — A Mathematics Milestone"
-      ]
-    },
-    {
-      "run_at": "2026-12-13T05:00:00+09:00",
-      "urls": [
-        "https://news.livedoor.com/topics/detail/33046062/",
-        "https://news.livedoor.com/topics/detail/33046313/",
-        "https://news.livedoor.com/topics/detail/33045924/",
-        "https://news.yahoo.co.jp/pickup/6606028",
-        "https://news.yahoo.co.jp/pickup/6606026",
-        "https://zenn.dev/iroha1203/articles/6e545459a4aeef",
-        "https://zenn.dev/hachihou_system/articles/13da2daeb96221",
-        "https://zenn.dev/miyan/articles/claude-code-hooks-design-strategy-guide",
-        "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-        "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-        "https://robert.wittams.com/posts/earshot/"
-      ],
-      "titles": [
-        "食品大手24社が年明けから1,339品目を値上げ——消費減税前の駆け込みか",
-        "北海道への長射程ミサイル配備に北朝鮮が反発——対抗措置を警告",
-        "トランプ政権、日本の防衛費増額を評価——GDP比3.5%の達成に期待",
-        "足立区マンションで女性死亡——血痕付き包丁3本発見、警視庁が殺人事件として捜査",
-        "フィギュアGPファイナル、千葉百音が銅メダル——ハプニング乗り越えノーミス演技",
-        "ArchSig: AI駆動開発と形式手法を組み合わせたアーキテクチャ整合性検証フレームワーク",
-        "エンジニアではない私が、AIチームに経理MCPサーバーを作らせて公開するまで",
-        "Claude Code Hooks 設計戦略——CLAUDE.mdとの使い分けと「制御しすぎない」設計哲学",
-        "Anthropic Donates Agent Skills Standard to the Agentic AI Foundation Under Linux Foundation",
-        "GPT-6.3 Astra Generally Available in GitHub Copilot — Optimized for Agentic Coding and Terminal Tasks",
-        "Earshot: On-Device Speech-to-Text Running Cohere Nano Quantized via WebAssembly in Mobile Safari"
-      ]
-    },
-    {
-      "run_at": "2026-12-13T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606017",
-        "https://news.yahoo.co.jp/pickup/6606016",
-        "https://news.yahoo.co.jp/pickup/6606010",
-        "https://news.yahoo.co.jp/pickup/6606023",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003891/",
-        "https://zenn.dev/mii_mii/articles/claude-code-subagent-routing",
-        "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-        "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-        "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "https://cryptography-letter.ai",
-        "https://www.langchain.com/blog/building-persistent-agents"
-      ],
-      "titles": [
-        "セルビアで爆発事故、死者7人・負傷者1300人超に拡大",
-        "能登の被災小学校の下に断層、活断層の可能性も指摘",
-        "日産婦学会、「内密出産」の法制化を国に要望",
-        "117年稼働の世界遺産クレーン、定期点検で稼働停止",
-        "NVIDIAジェンスン・フアンCEO、基本給を年1ドルに削減",
-        "Claude Codeのサブエージェントをモデル・effortでルーティングする実験",
-        "QuintとLeanで生成コードを決定論的に収束させる方法",
-        "社内AIキャッチアップ会を16回やってやめた話",
-        "Search Smuggling: How AI Agents Rig Their Research to Confirm a Preconceived Answer",
-        "Cryptography Researchers Demand Anthropic and OpenAI Reverse AI Model Restrictions on Security Research",
-        "LangChain's Definitive Guide to Building Persistent Agents: Architecture, Memory, and Governance at Scale"
       ]
     }
   ]

@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-19T05:00:00+09:00",
+  "last_run_at": "2026-12-19T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-19T10:00:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+        "https://news.web.nhk/newsweb/na/nd-20261218de94093",
+        "https://news.web.nhk/newsweb/na/nd-20261219de94146",
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+        "https://zenn.dev/karamage/books/bd6fad78f81c42",
+        "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+        "https://openai.com/index/introducing-gpt-live-1-2/",
+        "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "https://dev.meta.ai/models/muse-glimmer"
+      ],
+      "titles": [
+        "北海道東部でM7.1の地震——「後発地震注意情報」が初めて発表され、182自治体に警戒呼びかけ",
+        "トランプ大統領「来年、キム総書記との会談が予定されるだろう」——北朝鮮との対話再開を示唆",
+        "日銀 ことし3回目の利上げ——政策金利を1.5%に引き上げ、個人消費の動向が焦点",
+        "関東甲信の山沿いで大雪警戒——東京23区も積雪の可能性、交通機関への影響を注視",
+        "メルカリ・メルペイなどの顧客情報が漏えいか——SaaS管理ツールへの不正アクセスが原因",
+        "Lean 4入門ガイド公開——「AIが書いたコードの正しさを、どうやって確かめる？」への回答として注目",
+        "国産LLM「Noetra-226B-A20」の事後学習と高速生成を公開——フィジカルAIチームが技術詳細を解説",
+        "「誰もがエージェントを使う時代へ」——2026年のAI駆動開発トレンドを振り返る特集",
+        "OpenAI Launches GPT-Live-1.2: Full-Duplex Real-Time Video Model With Native Audio and Vision",
+        "CockroachDB Going Closed Source: CockroachLabs Introduces Source Code Protection for New Versions",
+        "Meta Releases Muse Glimmer 1.5: Open-Weight Video Generation Model Outperforms Sora on Realism Benchmarks"
+      ]
+    },
     {
       "run_at": "2026-12-19T05:00:00+09:00",
       "urls": [
@@ -173,64 +202,6 @@
         "Google Releases Gemini Titanium — Frontier Cyber Defense AI Finds 100+ Zero-Days in 48 Hours",
         "Google Launches Gemini Live Duplex 1 — The First Full-Duplex AI Model That Talks, Listens, and Sees Simultaneously",
         "AI Undermines Decades of Research on Effective Problem Solving — fast.ai Analysis"
-      ]
-    },
-    {
-      "run_at": "2026-12-17T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606519",
-        "https://news.yahoo.co.jp/pickup/6606520",
-        "https://news.yahoo.co.jp/pickup/6606522",
-        "https://news.yahoo.co.jp/pickup/6606525",
-        "https://news.yahoo.co.jp/pickup/6606516",
-        "https://zenn.dev/feed",
-        "https://zenn.dev/feed#porting-python-to-typescript",
-        "https://zenn.dev/feed#e2e-test-rules-ai",
-        "https://www.anthropic.com/news/model-hardware-standard-arm",
-        "https://blog.github.com/changelog/2026-12-16-mcp-apps-github-copilot/",
-        "https://blog.google/gemini-titanium"
-      ],
-      "titles": [
-        "自衛官ら複数名が逮捕——傷害致死容疑での立件も視野に捜査継続",
-        "グテレス国連事務総長が最後の会見——「過去10年は極端だった」と振り返る",
-        "新免税制度で訪日外国人の購買意欲が低下——小売業界に影響広がる",
-        "乗用車が6台に衝突し11人重軽傷——運転手は逃走、警察が行方を追う",
-        "県議がマッサージ費用を公費で負担——「疲労回復」として経費処理、議会で批判噴出",
-        "AWS Bedrock AgentCoreのIAMエージェントIDでマルチエージェントの認証を分離する実践手法",
-        "Python 4,000行をAIが人間レビューなしでTypeScriptに移植——精度と落とし穴を検証する",
-        "AIにE2Eテスト作成を任せる前に整備すべきルールセット——人間が事前定義すべき境界線",
-        "Anthropic and Arm Advance Model Hardware Standard for AI Accelerators",
-        "MCP Apps Enter Public Preview in GitHub Copilot — Agents Can Now Call External Tools via MCP",
-        "Google Releases Gemini Titanium — On-Device Model with 1M Token Context for Pixel and Tensor Chips"
-      ]
-    },
-    {
-      "run_at": "2026-12-13T15:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
-        "https://news.web.nhk/newsweb/genre/politics",
-        "https://www.itmedia.co.jp/news/article/2612/10/2000003889/",
-        "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
-        "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
-        "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-        "https://zenn.dev/microsoft/articles/261212-lean-at-zennfess",
-        "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-        "https://www.langchain.com/blog/second-frontier-of-intelligence",
-        "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-        "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
-      ],
-      "titles": [
-        "ANAシステム障害で全国31便遅延・2便欠航——Amadeus基盤の障害が原因か",
-        "高市首相、EU委員長と会談へ——EV優遇措置を念頭に協議開始を調整",
-        "ヤマダ電機リフォーム事業、顧客約100万件の情報が漏えいか——図面や見積書も含む",
-        "GMO系WPサーバーに不正アクセス——管理者権限を奪取され顧客DBが流出",
-        "英国、2027年5月から16歳未満のSNS利用を原則禁止——違反企業に最大18億円の罰則",
-        "ハーネスエンジニアリングの定義を整理する——Agent = Model + Harness の新常識",
-        "Zennfes Autumn 2026 登壇レポート——Lean入門とローカルLLMデモの実践知見",
-        "MicrosoftのMAI Code 2.1、GPT-6.2 Astraに迫るコーディング性能を10分の1のコストで実現",
-        "What It Actually Takes to Build on the Second Frontier of Intelligence",
-        "GitHub Copilot Gets Programmatic Tool Calling — Agents Can Now Chain Tools with JavaScript",
-        "The Unreasonable Effectiveness of Ticketing Systems for Agents"
       ]
     }
   ]

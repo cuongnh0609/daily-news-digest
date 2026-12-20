@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-20T05:00:00+09:00",
+  "last_run_at": "2026-12-20T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-20T10:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6606891?source=rss",
+        "https://news.yahoo.co.jp/pickup/6606898?source=rss",
+        "https://news.yahoo.co.jp/pickup/6606889?source=rss",
+        "https://news.yahoo.co.jp/pickup/6606893?source=rss",
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+        "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+        "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+        "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+        "https://www.anthropic.com/conjectures",
+        "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+        "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+      ],
+      "titles": [
+        "能登地震の復興団地、6割が新たな災害リスク地域に立地——専門家が調査結果を公表",
+        "米情報機関、セルビアの爆発事故にロシアの関与を分析——テロリストへの爆発物提供疑い",
+        "住宅内で高齢女性が死亡、車窃盗で孫を逮捕——犯行後に遺体を放置か",
+        "突然の「お寺倒産」相次ぐ——無縁墓地化する墓の行方、後継者不足が深刻",
+        "SSL/TLSサーバ証明書の一斉失効、一部を22日に延期——医療・インフラへの影響を考慮",
+        "Google DeepMindのAI安全性研究責任者が退社——「AI版チェルノブイリ」を警告し、開発の減速を訴え",
+        "AnthropicがClaudeによるLLM研究を制限——次世代Opusモデルの事前学習データ利用を禁止へ",
+        "Cloudflare Workers の OIDC Bindings を試してみる——APIキーなしでAWS・GCPを呼び出す新機能",
+        "Anthropic Launches Claude Conjectures: AI Scientists Scan Public Data and Propose Hundreds of Biology Discoveries",
+        "Top Google DeepMind AI Safety Researcher Resigns, Warns of AI Chernobyl Risk — Joins METR",
+        "Manifold Security Open-Sources Chicane — A Web Decoy System Built to Defeat AI-Powered Attackers"
+      ]
+    },
     {
       "run_at": "2026-12-20T05:00:00+09:00",
       "urls": [
@@ -202,122 +231,6 @@
         "OpenCode v2.6.0: Goodbye Electron — Native Desktop and Web UI Rebuilt on Rune (Rust)",
         "Using Fly Sprites as a Sandboxed Code Execution Backend for Datasette Agent",
         "Anthropic Publishes Policy Principles for Embedding Independent Safety Evaluators in Frontier AI Companies"
-      ]
-    },
-    {
-      "run_at": "2026-12-18T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606641",
-        "https://news.yahoo.co.jp/pickup/6606651",
-        "https://news.yahoo.co.jp/pickup/6606652",
-        "https://news.yahoo.co.jp/pickup/6606649",
-        "https://news.yahoo.co.jp/pickup/6606647",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-        "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-        "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://go.dev/doc/go1.28",
-        "https://www.terra.security/blog/1leak-1password-autofill-leak"
-      ],
-      "titles": [
-        "陸自死亡事案——押収スマホに暴行動画、「私的制裁」の実態が明らかに",
-        "防衛相「監察で自らの責任も対象に」——陸自死亡事案への対応表明",
-        "日本、ウクライナへ5600億円追加支援——世界銀行通じG7財務相会議で表明",
-        "日本版DBS導入へ、システム改修費101億円を2027年度予算に計上",
-        "無人餃子店が急減——ブームはなぜ終わったのか、価格競争と管理コストが原因",
-        "Claudeデスクトップに「クイック入力」β機能——ほぼ全アプリに音声・AI文章生成、60言語対応",
-        "Cloudflare公式MCPサーバーをClaudeに接続——不正アクセス調査を一問で完結させる実践",
-        "AIエージェント企業導入の本当の壁——「実装の難しさ」より「組織の準備不足」がボトルネック",
-        "Anthropic & OpenAI Issue Joint Statement on Cryptographic Vulnerabilities — Support Post-Quantum Migration",
-        "Go 1.28 Release Candidate — 20% Faster Builds, Post-Quantum TLS by Default, New SIMD APIs",
-        "1Password Autofill Bug Leaked Name, Email, and Card Digits to Any Website's JavaScript"
-      ]
-    },
-    {
-      "run_at": "2026-12-18T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606611",
-        "https://news.yahoo.co.jp/pickup/6606618",
-        "https://news.yahoo.co.jp/pickup/6606621",
-        "https://www.jiji.com/jc/article?k=2026121701239&g=int&m=rss",
-        "https://www.jiji.com/jc/article?k=2026121701077&g=int&m=rss",
-        "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-        "https://blog.github.com/changelog/feed/",
-        "https://www.anthropic.com/conjectures",
-        "https://mistral.ai/news/mistral-5/",
-        "https://blog.github.com/changelog/2026-12-17-customize-github-copilot-dotfiles/"
-      ],
-      "titles": [
-        "東京・小岩のマンションでゴンドラ墜落——作業員3人が死亡、ワイヤ切断か",
-        "ECBが0.25%の追加利上げを決定——今年3回目、インフレ抑制を継続",
-        "英国・バーナム首相、非公選の貴族院を廃止し公選制上院に改革すると発表",
-        "EUがTikTokに約3,300億円の制裁金——デジタル市場法違反で過去最大級",
-        "フィリピン上院がサラ・ドゥテルテ副大統領を罷免——2028年大統領選への出馬も禁止",
-        "「Claude for Outlook」が一般提供開始——ExcelやPowerPointと並びOfficeアドインが完成",
-        "AIエージェントが自律行動する際の責任設計——許可モデルと説明責任の実践的考察",
-        "GitHub Copilotがdotfilesでクラウドカスタマイズ対応——個人のスキルや指示がどのデバイスでも同期",
-        "Anthropic Launches Claude Conjectures: AI Agents Scan Public Genomics Data and Discover Hundreds of Biological Hypotheses",
-        "Mistral Releases 5 Nano and 5 Flash: Open-Weight Models with Best-in-Class Intelligence-per-Dollar, Built with NVIDIA",
-        "GitHub Copilot Now Syncs Custom Skills and Agents via Dotfiles — Personal AI Workflows Follow You Across All Devices"
-      ]
-    },
-    {
-      "run_at": "2026-12-18T00:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
-        "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
-        "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
-        "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-        "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-        "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-        "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-        "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-        "https://php.net/archive/2026.php"
-      ],
-      "titles": [
-        "ソニー銀行、顧客121人分の個人情報が外部流出——Webサイト機能への不正アクセスが原因",
-        "米4州の司法長官、AIの安全対策不十分としてOpenAI・Anthropic・DeepSeekなど大手を提訴",
-        "PHPに緊急セキュリティパッチ——リモートコード実行の重大脆弱性、多数のサービスが一時停止",
-        "Adobe、生成AI機能をオフにするスイッチを導入——クリエイター・企業ユーザーの要望に応える",
-        "Redisの開発システムに不正侵入——バックアップ8.4MBが流出、ソースコードへの影響を調査中",
-        "AIエージェントに任せる前に問う3つのこと——合格基準をスクリプト化して検証精度を上げる実践法",
-        "AnthropicがClaudeを悪用したロシア向け欺瞞的勧誘作戦を摘発——CRMや勧誘スクリプト生成に利用されていた",
-        "GitHub CopilotがXcode 27.3で正式GA——ベータ版不要、エージェント的コーディング機能がSwift開発者に開放",
-        "Anthropic Disrupts Deceptive Recruitment Operation Using Claude to Lure Workers into Russia's War",
-        "GitHub Copilot Goes GA in Xcode 27.3 — Agentic Multi-File Coding Now Native in Apple's IDE",
-        "PHP Emergency Security Release Patches RCE Flaw; PgBouncer 1.26.2 Fixes 10 CVEs — Patch Now"
-      ]
-    },
-    {
-      "run_at": "2026-12-17T20:00:00+09:00",
-      "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261217de92764",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92761",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92987",
-        "https://news.web.nhk/newsweb/na/nd-20261217de92837",
-        "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
-        "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
-        "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
-        "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "https://www.fast.ai/posts/2026-12-09-problem-finding/"
-      ],
-      "titles": [
-        "自衛官ら複数名が逮捕——「私的訓練」死亡事件、スタンガン使用か",
-        "安保3文書改定、あす閣議決定へ——自民・維新の作業チームが合意",
-        "今年度の国の税収、初めて90兆円を超える見通し",
-        "ストーカー加害者にGPS装着を——警察庁有識者会議が報告書",
-        "ピザハット、顧客データ407万件漏えい——カード番号の下4桁と有効期限も",
-        "AIにAWSを触らせるなら、先に権限と課金を設計しろ——GPUが立たなかった実践記録",
-        "OrcaでworktreeをつくるだけでClaude・Codex・Geminiのオーケストレーションを始められるようにした",
-        "GitHub、プルリクエストに画像・図・グラフを添付できる「Pull Request Artifacts」をパブリックプレビュー公開",
-        "Google Releases Gemini Titanium — Frontier Cyber Defense AI Finds 100+ Zero-Days in 48 Hours",
-        "Google Launches Gemini Live Duplex 1 — The First Full-Duplex AI Model That Talks, Listens, and Sees Simultaneously",
-        "AI Undermines Decades of Research on Effective Problem Solving — fast.ai Analysis"
       ]
     }
   ]

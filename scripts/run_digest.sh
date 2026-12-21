@@ -40,6 +40,9 @@ export PATH="/Users/cuongnh0609/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr
   echo "--- claude exit: $CLAUDE_EXIT ---"
   echo "--- stream log size: $(wc -c <"$STREAM_LOG") bytes, $(wc -l <"$STREAM_LOG") lines ---"
 
+  echo "--- kotoba: gửi link bài tiếng Nhật sang /news ---"
+  /usr/bin/python3 -I "$REPO/scripts/push_kotoba.py" || echo "--- kotoba: lỗi, bỏ qua ---"
+
   if [ -f "$REPO/latest-news.html" ]; then
     PAGES_URL="https://cuongnh0609.github.io/daily-news-digest/"
     echo "--- opening $PAGES_URL in Microsoft Edge ---"

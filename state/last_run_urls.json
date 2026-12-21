@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-21T00:00:00+09:00",
+  "last_run_at": "2026-12-21T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-21T10:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+        "https://www.itmedia.co.jp/news/article/2612/18/2000004188/",
+        "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+        "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+        "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+        "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+        "https://news.ycombinator.com/item?id=gemini-chat-titles",
+        "https://news.ycombinator.com/item?id=mistral5-arch",
+        "https://news.ycombinator.com/item?id=3fs-deepseek"
+      ],
+      "titles": [
+        "ファミリーマートのネットプリントで約36万件の印刷記録が漏えい——利用者情報が外部に流出か",
+        "「ソブリンAI」をめぐる日本の議論——米中に振り回されず自律的なAI基盤を持てるか",
+        "Googleの検索結果4ページ目からログイン必須に——Googleが仕様変更を公式認める",
+        "米4州がOpenAI・DeepSeekなどをAI安全性問題で提訴——消費者保護法違反を主張",
+        "MetaがMuse AIとの会話を広告に活用——ユーザーが機能をオフにしても適用と報告",
+        "Anthropicが発表した新言語Rattleを調べてみた——AI時代の「検証可能なコード」とは何か",
+        "Authorization: Bearer を書くのをやめてDPoPを使おう——OAuth 2.0の次世代トークン方式を解説",
+        "複数プロジェクトを並行で回すときにエンジニアが意識していること——コンテキスト切り替えコストを下げる工夫",
+        "Security Researcher Gets Live Feed of Everyone's Gemini Chat Titles Through API Misconfiguration",
+        "Mistral 5 Architecture Notes: Mixture-of-Experts at Scale With Native Multimodality and Sliding Window Attention",
+        "DeepSeek Open-Sources 3FS: A High-Performance Distributed Filesystem Optimized for AI Training Workloads"
+      ]
+    },
     {
       "run_at": "2026-12-21T00:00:00+09:00",
       "urls": [
@@ -202,122 +231,6 @@
         "The Live Duplex AI Race: OpenAI, Google, and Thinking Machines All Ship Real-Time Video Models in Three Days",
         "Three Bugs Found in Anthropic's Formally Verified Rattle Parser — The Irony of Verification",
         "GitLab.com Now Supports Post-Quantum SSH Keys — Hybrid ECDH + ML-KEM-768 for Future-Proof Authentication"
-      ]
-    },
-    {
-      "run_at": "2026-12-19T15:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
-        "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-        "https://zenn.dev/softbank/articles/8263621ebd895d",
-        "https://zenn.dev/hacobu/articles/a072cd829f43cd",
-        "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-        "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
-      ],
-      "titles": [
-        "コナミのオンラインストア、最大224万件の顧客情報が漏えい——デジタルコードも一部対象に",
-        "Node.js 26.xに深刻なリモートコード実行の脆弱性——緊急アップデートを配布、速やかな適用を推奨",
-        "年末年始の大型サイバー攻撃に備え、日本企業が一斉にサービス停止を計画——担当者の休暇中を狙う手口に警戒",
-        "LINE Yahoo、Yahoo! JAPAN IDへのLINE連携は任意——誤解を招く案内を修正して改めて周知",
-        "Google、高速・低コストな新AI「Gemini Helium」を発表——無料ユーザーにも提供、エージェント機能も強化",
-        "新登場「Gemini Agent」を実機で徹底検証——自律実行・承認フロー・管理コンソールまで詳細レポート",
-        "入社2か月、AI駆動開発の認知負荷とどう付き合ってきたか——請求照合プロダクトでの実践的な工夫",
-        "E2EテストをAIに丸投げする前にやっておくべきこと——「ドキュメントから慣習」への移行で品質を守る",
-        "Anthropic Blocks Pretraining Research on Next Opus Model — Expanding Safeguards on AI R&D",
-        "GitHub MCP Server Adds Code Quality Findings Tool — AI Agents Can Now List and Triage Security Issues",
-        "GitHub Apps Can Now Exchange OIDC Tokens for Installation Tokens — Eliminating Private Key Secrets in CI/CD"
-      ]
-    },
-    {
-      "run_at": "2026-12-19T10:00:00+09:00",
-      "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261219de94102",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94165",
-        "https://news.web.nhk/newsweb/na/nd-20261218de94093",
-        "https://news.web.nhk/newsweb/na/nd-20261219de94146",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
-        "https://zenn.dev/karamage/books/bd6fad78f81c42",
-        "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-        "https://openai.com/index/introducing-gpt-live-1-2/",
-        "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "https://dev.meta.ai/models/muse-glimmer"
-      ],
-      "titles": [
-        "北海道東部でM7.1の地震——「後発地震注意情報」が初めて発表され、182自治体に警戒呼びかけ",
-        "トランプ大統領「来年、キム総書記との会談が予定されるだろう」——北朝鮮との対話再開を示唆",
-        "日銀 ことし3回目の利上げ——政策金利を1.5%に引き上げ、個人消費の動向が焦点",
-        "関東甲信の山沿いで大雪警戒——東京23区も積雪の可能性、交通機関への影響を注視",
-        "メルカリ・メルペイなどの顧客情報が漏えいか——SaaS管理ツールへの不正アクセスが原因",
-        "Lean 4入門ガイド公開——「AIが書いたコードの正しさを、どうやって確かめる？」への回答として注目",
-        "国産LLM「Noetra-226B-A20」の事後学習と高速生成を公開——フィジカルAIチームが技術詳細を解説",
-        "「誰もがエージェントを使う時代へ」——2026年のAI駆動開発トレンドを振り返る特集",
-        "OpenAI Launches GPT-Live-1.2: Full-Duplex Real-Time Video Model With Native Audio and Vision",
-        "CockroachDB Going Closed Source: CockroachLabs Introduces Source Code Protection for New Versions",
-        "Meta Releases Muse Glimmer 1.5: Open-Weight Video Generation Model Outperforms Sora on Realism Benchmarks"
-      ]
-    },
-    {
-      "run_at": "2026-12-19T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606743",
-        "https://news.yahoo.co.jp/pickup/6606739",
-        "https://news.yahoo.co.jp/pickup/6606740",
-        "https://news.yahoo.co.jp/pickup/6606749",
-        "https://www.jiji.com/jc/article?k=2026121800194&g=pol&m=rss",
-        "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-        "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-        "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-        "https://github.com/anthropics/rattle",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "https://hamel.dev/blog/posts/benchmarks/"
-      ],
-      "titles": [
-        "北海道東部でM7.2の地震——最大震度5強、後発地震への注意情報が発令",
-        "新安保3文書改定、閣議決定——中国が「懸念」表明、米国は支持",
-        "国土交通相、住宅ローン軽減策を強化——フラット35拡充と変動・固定切替商品を新設",
-        "カバヤ食品がサイバー攻撃を受け全商品の出荷を停止——個人情報漏えいの有無を調査中",
-        "与党税制改正大綱を決定——法人税引き上げで4800億円を地方に再配分、防衛増税は来年末検討へ",
-        "Claude Code ProjectsにすべてのAI開発作業を移行——ターミナル起動不要のクラウドワークフローへ",
-        "AI駆動開発の認知負荷を劇的に下げる5つの工夫——情報をAIでフィルタリングし、テストを敵対的に自動化する",
-        "「GPT-6.3 Astra」がMicrosoft Copilotで従量課金提供開始——Word・Excel・PowerPointに統合、Work IQで業務データ連携",
-        "Anthropic Open-Sources Rattle: A Rust-Like Verified Language Built to Scale with More Capable AI Models",
-        "Google Launches Gemini Helium: Faster, Cheaper Model Outperforms Gemini Hydrogen on Agentic Benchmarks",
-        "Lies, Damned Lies, and AI Benchmarks: How Public Scores Are Misleading Your Model Selection"
-      ]
-    },
-    {
-      "run_at": "2026-12-18T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606689",
-        "https://news.yahoo.co.jp/pickup/6606694",
-        "https://news.yahoo.co.jp/pickup/6606688",
-        "https://news.yahoo.co.jp/pickup/6606685",
-        "https://news.yahoo.co.jp/pickup/6606691",
-        "https://zenn.dev/mediba/articles/bda41840a0f52f",
-        "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-        "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-        "https://opencode.ai/changelog/v2.6.0",
-        "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-        "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-      ],
-      "titles": [
-        "日銀が政策金利を1.5%に引き上げ——変動型住宅ローン金利への影響が焦点に",
-        "警視庁が1960年以来初の警察署再編——14署を7署に統合し機動力強化へ",
-        "小泉防衛相「私的訓練への参加、当面見合わせを指示」——陸自死亡問題で国会追及続く",
-        "札幌の70代女性、6億6600万円の特殊詐欺被害——北海道史上最大の被害額",
-        "熊本地震から4カ月以上、4人の子を持つ夫婦が断水生活——井戸が修復されず毎日3時間半の水汲み",
-        "ローカルLLMコーディングエージェントを試してみた——MacBook M5でOllama+Flint+OpenCodeの実用評価",
-        "週明けにCI のLLM料金が15万円になっていた——RenovateとCI自動化ループが招いた165,000回のGemini呼び出し",
-        "国産AI開発プロジェクト初成果——Noetra、110B・226B MoEのLLM2種を非商用・国内組織向けに無償提供",
-        "OpenCode v2.6.0: Goodbye Electron — Native Desktop and Web UI Rebuilt on Rune (Rust)",
-        "Using Fly Sprites as a Sandboxed Code Execution Backend for Datasette Agent",
-        "Anthropic Publishes Policy Principles for Embedding Independent Safety Evaluators in Frontier AI Companies"
       ]
     }
   ]

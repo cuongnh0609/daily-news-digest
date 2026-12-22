@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-22T15:00:00+09:00",
+  "last_run_at": "2026-12-22T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-22T20:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
+        "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+        "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
+        "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+        "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+        "https://www.anthropic.com/news/claude-conjectures",
+        "https://andonlabs.com/evals/vending-bench-3",
+        "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      ],
+      "titles": [
+        "REALITYライブ配信サービス、不正アクセスで最大700万人のユーザー情報が流出",
+        "Smart Bank、AIエージェント搭載プリペイドカードの2週間利用実態を公開",
+        "e-Tax、年末年始に一時停止——セコムトラスト証明書更新で12月26日に障害",
+        "ソニー、タムロンへの完全子会社化提案を撤回——両社が協議終了を発表",
+        "ドン・キホーテの電子マネー「majica」、最大75万件の個人情報が漏えい——口座番号含む",
+        "開発パイプラインと内製コーディングエージェントの現在——自律エージェントを組織に組み込む実践",
+        "2026年のLLM系論文私的5選——エンジニアが選ぶ実装に影響した研究",
+        "「State of JavaScript 2026」発表——AIがコードを書く時代にフレームワーク選択は重要か",
+        "Anthropic Introduces Claude Conjectures: AI-Assisted Open Science with $100M in Grants",
+        "Vending-Bench 3: New Agentic Eval Pushes Long-Horizon Task Reliability Testing",
+        "Kimi K3.2 Flash: Moonshot AI Releases Fast, Low-Cost Reasoning Model with 128K Context"
+      ]
+    },
     {
       "run_at": "2026-12-22T15:00:00+09:00",
       "urls": [
@@ -173,35 +202,6 @@
         "Anthropic Expands Safeguards on AI Research — Claude to Block LLM Pretraining Work",
         "EY Study: 95% Use AI at Work, But 58% Say Checking AI Agents Takes More Effort Than Doing It Themselves",
         "GitHub Apps Can Now Trust GitHub Actions Workflows as Credentials — Workload Identity Federation in Public Preview"
-      ]
-    },
-    {
-      "run_at": "2026-12-21T10:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004188/",
-        "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-        "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-        "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-        "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
-        "https://news.ycombinator.com/item?id=gemini-chat-titles",
-        "https://news.ycombinator.com/item?id=mistral5-arch",
-        "https://news.ycombinator.com/item?id=3fs-deepseek"
-      ],
-      "titles": [
-        "ファミリーマートのネットプリントで約36万件の印刷記録が漏えい——利用者情報が外部に流出か",
-        "「ソブリンAI」をめぐる日本の議論——米中に振り回されず自律的なAI基盤を持てるか",
-        "Googleの検索結果4ページ目からログイン必須に——Googleが仕様変更を公式認める",
-        "米4州がOpenAI・DeepSeekなどをAI安全性問題で提訴——消費者保護法違反を主張",
-        "MetaがMuse AIとの会話を広告に活用——ユーザーが機能をオフにしても適用と報告",
-        "Anthropicが発表した新言語Rattleを調べてみた——AI時代の「検証可能なコード」とは何か",
-        "Authorization: Bearer を書くのをやめてDPoPを使おう——OAuth 2.0の次世代トークン方式を解説",
-        "複数プロジェクトを並行で回すときにエンジニアが意識していること——コンテキスト切り替えコストを下げる工夫",
-        "Security Researcher Gets Live Feed of Everyone's Gemini Chat Titles Through API Misconfiguration",
-        "Mistral 5 Architecture Notes: Mixture-of-Experts at Scale With Native Multimodality and Sliding Window Attention",
-        "DeepSeek Open-Sources 3FS: A High-Performance Distributed Filesystem Optimized for AI Training Workloads"
       ]
     }
   ]

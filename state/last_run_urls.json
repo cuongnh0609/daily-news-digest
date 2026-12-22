@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-22T05:00:00+09:00",
+  "last_run_at": "2026-12-22T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-22T10:00:00+09:00",
+      "urls": [
+        "https://www3.nhk.or.jp/news/html/20261222/k10014731711000.html",
+        "https://www3.nhk.or.jp/news/html/20261222/k10014731731000.html",
+        "https://www3.nhk.or.jp/news/html/20261222/k10014731681000.html",
+        "https://www3.nhk.or.jp/news/html/20261222/k10014731841000.html",
+        "https://www3.nhk.or.jp/news/html/20261222/k10014731641000.html",
+        "https://zenn.dev/aicode_jp/articles/claude-code-permissions-design",
+        "https://www.publickey1.jp/blog/26/gitlab_180airemr.html",
+        "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://about.gitlab.com/releases/2026/12/22/gitlab-18-0-released/",
+        "https://ai.pydantic.dev/blog/pydantic-ai-0-6/"
+      ],
+      "titles": [
+        "衆院解散へ——野党4党の内閣不信任案可決後、臨時国会閉幕・来年2月総選挙の公算",
+        "令和7年度予算案、一般会計115兆5415億円——過去最大規模、国会に提出へ",
+        "富士通、2500人削減計画を発表——AI化加速で国内IT各社に人員整理の動き広がる",
+        "海自護衛艦「はるさめ」中東でミサイル攻撃か——死傷者6人、政府が情報収集を急ぐ",
+        "欧州・韓国など10カ国がAIIB脱退の意向——中国主導の国際金融機関に構造的問題",
+        "Claude Codeの確認ダイアログを設計する——permissions allowlist実践と安全な自動承認の設定法",
+        "GitLab 18.0リリース——AIエージェントによるMR自動レビューとセキュリティパッチが標準搭載",
+        "Googleの「Antigravity」にスマホ版登場——クラウドでエージェントが動き、ローカルPCを遠隔操作",
+        "Anthropic Pilots a 14-Day Speed Limit on Using AI to Build More Capable AI — Model 8 Reduces Capabilities Compute by 98%",
+        "GitLab 18.0 Released — AI Agent Reviews Every MR, Suggests Patches for Known Vulnerabilities, and New CI/CD Agent API",
+        "Pydantic AI 0.6 Stable: Agent Graphs, Distributed Memory, and First Production-Ready Agentic Python Framework"
+      ]
+    },
     {
       "run_at": "2026-12-22T05:00:00+09:00",
       "urls": [
@@ -173,35 +202,6 @@
         "Databricks Open-Sources Unity Ontology: The Battle for the AI Context Layer",
         "Atlassian CEO Mike Cannon-Brookes: Dark Factories Are Total Bullshit — On AI, Jira, and the 70% AI Code Milestone",
         "Anthropic Is Becoming One of the Greatest Threats to Scientific Freedom — HN Debate Erupts Over Opus 5.5 Biology Restrictions"
-      ]
-    },
-    {
-      "run_at": "2026-12-20T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6606979",
-        "https://news.yahoo.co.jp/pickup/6606944",
-        "https://news.yahoo.co.jp/pickup/6606976",
-        "https://news.yahoo.co.jp/pickup/6606973",
-        "https://news.yahoo.co.jp/pickup/6606968",
-        "https://zenn.dev/hitorishacho_ai/books/7b43b6ec622db6",
-        "https://zenn.dev/timnish/articles/claude-md-helps-less-with-every-decision",
-        "https://zenn.dev/hironow/articles/7d43635bc87357",
-        "https://colinhacks.com/essays/typescript-content-mappers",
-        "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-      ],
-      "titles": [
-        "関東は平地でも大雪のおそれ——月曜朝にかけて積雪・路面凍結に警戒",
-        "高校駅伝ラスト100mで逆転——観衆が息をのむ激闘",
-        "M-1グランプリ決勝——2026年の漫才日本一が決定",
-        "釣り中の親子が島根の海に転落——11歳の子供が死亡",
-        "ONE PIECE新作映画、2027年8月6日公開へ——劇場版最新作の日程決定",
-        "Claude CodeとCodexを定額だけで夜間無人運転する——調べる・書く・AI2体の審査・投稿のループ実物",
-        "CLAUDE.mdは、決定を書き足すほど役に立たなくなるのはなぜか",
-        "手に負えなくなったコードベースをエージェントに渡す——境界検査とテストで整える5スキルとEGM",
-        "TypeScript 7.1 Introduces Content Mappers — First-Party Plugin System for Typing Non-TS Files",
-        "Notes From Atop the AI Summit — Maciej Cegłowski on What the AI Moment Really Looks Like From Inside",
-        "Don't Pay Claude API Rates — When Subscriptions Beat Pay-Per-Token for Developers"
       ]
     }
   ]

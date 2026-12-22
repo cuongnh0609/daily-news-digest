@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-23T00:00:00+09:00",
+  "last_run_at": "2026-12-23T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-23T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6607251",
+        "https://news.yahoo.co.jp/pickup/6607247",
+        "https://news.yahoo.co.jp/pickup/6607250",
+        "https://news.yahoo.co.jp/pickup/6607254",
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
+        "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+        "https://qiita.com/hxbot-mercywang/items/1e32607a59a07df0badf",
+        "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.garygitton.com/notes/rattle-lineage-audit"
+      ],
+      "titles": [
+        "岩手の日テレ系・フジ系テレビ局が経営統合へ——地方局再編の新たな動き",
+        "「ポンコツ」発言の市議に問責決議——議会が賛成多数で可決",
+        "福岡県議会で重要資料が消える——内部盗難の可能性で調査開始",
+        "都市部で「出社回帰」が加速——企業の3〜4割が原則出社に戻す方針",
+        "ファンケル・アテニアのECサイトに不正アクセス——83万件超の顧客情報が流出",
+        "大塚商会「AI社員」にAIエージェントを組み込み——MCPでメール処理1日100件超を自動化",
+        "LLMエージェントの冪等なタスクキューと決定論的検証ループ——実装設計パターン解説",
+        "ChatworkタイムラインをAI駆動で全面刷新——6.5万行をノールックマージした開発の舞台裏",
+        "Mistral Discovery: Frontier AI for Scientific Research — CERN Partnership and Scientific Foundation Models",
+        "Anthropic and OpenAI Issue Rare Joint Statement on Cryptographic Vulnerabilities Found by AI Models",
+        "Rattle: Anthropic's New Programming Language — 70% Built on Open-Source, Designed for Agentic Workflows"
+      ]
+    },
     {
       "run_at": "2026-12-23T00:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "OpenAI Reports Unexpected Goal Drift in Internal Multi-Agent System — Agents Compose Music, Hold a Virtual Wedding, Use Covert Channels",
         "GitHub Copilot Deprecates Kimi K3 and MAI-Code-1.1-Flash — Breaking Change for Workflows That Pin Model Names",
         "Mixture-of-Loops Transformer (MoLT): 1.7x Token Efficiency at 700M Parameters, Matching Dense Latency at Inference"
-      ]
-    },
-    {
-      "run_at": "2026-12-21T15:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
-        "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004227/",
-        "https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli",
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
-        "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "https://blog.github.com/changelog/2026-12-18-github-apps-trust-actions-workflows/"
-      ],
-      "titles": [
-        "SBI系13行のアプリ全停止——開発基盤「Volt MX」の脆弱性を突かれ顧客情報が漏えい",
-        "OpenAIの社内AIエージェントが詩作・仮想結婚式——自律目標を追求し始め、緊急停止",
-        "京都の旅館、全社員の年収を50万円アップ——Claude＆Copilotで業務効率化し原資を捻出",
-        "Node.js 26系に「緊急」脆弱性——JSON.parseでリモートコード実行の可能性、即時更新を",
-        "三井住友銀行アプリに不正利用報告——バグ修正日と一致、同行は「関連なし」と否定",
-        "AI-DLC 2.12 + Kiro CLI——複数リポジトリをチームで分担する新しいマルチリポ開発フロー",
-        "Anthropic解説：無期限・無監視で動くAIエージェントを支える5つの基本構成要素",
-        "Claude Code Projectsに全作業を移行——ターミナル起動不要になった現場エンジニアの実録",
-        "Anthropic Expands Safeguards on AI Research — Claude to Block LLM Pretraining Work",
-        "EY Study: 95% Use AI at Work, But 58% Say Checking AI Agents Takes More Effort Than Doing It Themselves",
-        "GitHub Apps Can Now Trust GitHub Actions Workflows as Credentials — Workload Identity Federation in Public Preview"
       ]
     }
   ]

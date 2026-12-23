@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-23T15:00:00+09:00",
+  "last_run_at": "2026-12-23T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-23T20:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6607363",
+        "https://news.yahoo.co.jp/pickup/6607336",
+        "https://news.yahoo.co.jp/pickup/6607358",
+        "https://news.yahoo.co.jp/pickup/6607350",
+        "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
+        "https://zenn.dev/jackgaven_ai/articles/09a674ea899475",
+        "https://zenn.dev/jackey_watawata/articles/b13c260d3660de",
+        "https://zenn.dev/ai_jikogakari/articles/f7ce529d09cfbe",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://news.ycombinator.com/item?id=51016411"
+      ],
+      "titles": [
+        "定数削減法案 参院で可決し成立",
+        "イオン爆発 調査委が中間報告書",
+        "楽天証券の漏えい 顧客5人が提訴",
+        "年末年始 一人暮らしの帰省事情",
+        "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
+        "Claude Agent SDK Hooks と反復改善ループの実践設計：CI/CD 安全ゲートと自動検証の実装例",
+        "スキルはMCPサーバーから配る時代へ——MCP SkillsのGA（SEP-2640）を最小実装で確かめた",
+        "CLAUDE.md のどの行を権限設定に移せるか、89行を仕分けて数えた",
+        "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+        "Expanding our safeguards on AI research",
+        "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+      ]
+    },
     {
       "run_at": "2026-12-23T15:00:00+09:00",
       "urls": [
@@ -173,122 +202,6 @@
         "Claude Opus 5.6 and Sonnet 5.6 Now Generally Available in GitHub Copilot",
         "LangGraph 0.4 Enters End-of-Life Maintenance Mode — Migration to v1 Required Before December 2026",
         "CommonTraces.org: Upload Your Agent Logs to Accelerate Open-Source LLM Research"
-      ]
-    },
-    {
-      "run_at": "2026-12-22T10:00:00+09:00",
-      "urls": [
-        "https://www3.nhk.or.jp/news/html/20261222/k10014731711000.html",
-        "https://www3.nhk.or.jp/news/html/20261222/k10014731731000.html",
-        "https://www3.nhk.or.jp/news/html/20261222/k10014731681000.html",
-        "https://www3.nhk.or.jp/news/html/20261222/k10014731841000.html",
-        "https://www3.nhk.or.jp/news/html/20261222/k10014731641000.html",
-        "https://zenn.dev/aicode_jp/articles/claude-code-permissions-design",
-        "https://www.publickey1.jp/blog/26/gitlab_180airemr.html",
-        "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
-        "https://www.anthropic.com/news/piloting-a-speed-limit",
-        "https://about.gitlab.com/releases/2026/12/22/gitlab-18-0-released/",
-        "https://ai.pydantic.dev/blog/pydantic-ai-0-6/"
-      ],
-      "titles": [
-        "衆院解散へ——野党4党の内閣不信任案可決後、臨時国会閉幕・来年2月総選挙の公算",
-        "令和7年度予算案、一般会計115兆5415億円——過去最大規模、国会に提出へ",
-        "富士通、2500人削減計画を発表——AI化加速で国内IT各社に人員整理の動き広がる",
-        "海自護衛艦「はるさめ」中東でミサイル攻撃か——死傷者6人、政府が情報収集を急ぐ",
-        "欧州・韓国など10カ国がAIIB脱退の意向——中国主導の国際金融機関に構造的問題",
-        "Claude Codeの確認ダイアログを設計する——permissions allowlist実践と安全な自動承認の設定法",
-        "GitLab 18.0リリース——AIエージェントによるMR自動レビューとセキュリティパッチが標準搭載",
-        "Googleの「Antigravity」にスマホ版登場——クラウドでエージェントが動き、ローカルPCを遠隔操作",
-        "Anthropic Pilots a 14-Day Speed Limit on Using AI to Build More Capable AI — Model 8 Reduces Capabilities Compute by 98%",
-        "GitLab 18.0 Released — AI Agent Reviews Every MR, Suggests Patches for Known Vulnerabilities, and New CI/CD Agent API",
-        "Pydantic AI 0.6 Stable: Agent Graphs, Distributed Memory, and First Production-Ready Agentic Python Framework"
-      ]
-    },
-    {
-      "run_at": "2026-12-22T05:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004252/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004247/",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004085/",
-        "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-        "https://zenn.dev/hacobu/articles/a072cd829f43cd",
-        "https://zenn.dev/karamage/books/bd6fad78f81c42",
-        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
-      ],
-      "titles": [
-        "三井住友信託銀行で最大約377万件の顧客情報漏えい——暗証番号も含まれる可能性",
-        "AI文字起こしツール「Notta」、サイバー攻撃でサービス全停止——顧客データへの影響を調査中",
-        "JR東日本の通販サイト「JRE MALL」、最大15万件の会員情報が漏えい——購入履歴・配送先も",
-        "コンビニで受け取る大学証明書、12万人分が流出——NTT西日本が9大学への不正アクセスを公表",
-        "「感情的依存」を禁止——中国政府がヒューマノイドロボットとの人間関係に関する指針を提案",
-        "AI駆動開発の認知負荷を下げるために自分がやっている工夫——情報をAIに噛み砕かせる・敵対的E2Eテスト・集中の絞り込み",
-        "入社2か月でAI駆動開発の認知負荷と向き合う——「わからない」を4種に分類し、難易度別に逆転不可能な変更の閾値を設ける",
-        "エンジニアのLean入門ガイド——AIが書いたコードの正しさを「型エラーと定理」で証明する方法",
-        "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 — New Model Tier with Enhanced Reasoning and Extended Thinking",
-        "4,000 Malicious Agent Skills on skills.sh Deliver Windows Infostealer — Supply Chain Attack Targets AI Agent Ecosystems",
-        "Japan's Smartphone Act at One Year — App Fees Fall, 4% Switched Browser or Search Engine on iOS and Android"
-      ]
-    },
-    {
-      "run_at": "2026-12-22T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607118",
-        "https://news.yahoo.co.jp/pickup/6607109",
-        "https://news.yahoo.co.jp/pickup/6607114",
-        "https://www.nikkei.com/article/DGXZQOUC11AC80R11C26A2000000/",
-        "https://news.yahoo.co.jp/pickup/6607100",
-        "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-        "https://zenn.dev/softbank/articles/8263621ebd895d",
-        "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
-        "https://openai.com/index/voyager",
-        "https://github.blog/changelog/2026-12-21-gpt-ada-private-preview-github-copilot/",
-        "https://www.anthropic.com/news/model-hardware-standard-arm"
-      ],
-      "titles": [
-        "2027年度予算案、歳出150兆円超で調整——過去最大規模、週内に閣議決定へ",
-        "山口・防府でトンネル火災——60人超が体調不良、39人を救急搬送",
-        "内廷費と皇族費、30年ぶりに増額——物価上昇と公務員給与の上昇を反映",
-        "冬季ボーナス「3社に1社」が100万円超——AI・半導体特需で増額業種が8割に",
-        "宿泊予約サイト経由で到着したら「閉館済み」——年末年始に相次ぐ予約トラブル",
-        "JetBrains、既存IDE群の後継「JetBrains Focus」を発表——AIエージェント標準搭載で無料提供へ",
-        "新登場「Gemini Agent」を実機検証——自律実行・承認フロー・記憶継続を徹底解説",
-        "国内フルスクラッチの最高水準LLM「edama-petit-0.1」——3人・約3ヶ月・コスト3分の1で国際競合を超える",
-        "OpenAI Introduces Voyager Program and GPT-Ada: Frontier Model Achieves 37.1 on GDPx, Designs RISC-V CPU from Spec",
-        "GPT-Ada Now in Private Preview for GitHub Copilot — OpenAI's Lightweight Model Enters the IDE",
-        "Anthropic and Arm Extend Model Hardware Standard — AI Agents Now Control Physical Lab Equipment, Robots, and IoT at Scale"
-      ]
-    },
-    {
-      "run_at": "2026-12-21T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607090",
-        "https://news.yahoo.co.jp/pickup/6607075",
-        "https://news.yahoo.co.jp/pickup/6607086",
-        "https://news.yahoo.co.jp/pickup/6607094",
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
-        "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-        "https://zenn.dev/junkl/articles/8ec8613fe0d6d0",
-        "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
-        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-        "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-        "https://arxiv.org/abs/2611.34923"
-      ],
-      "titles": [
-        "三井住友信託銀377万人分漏えいか",
-        "高い性能 原潜導入の検討急ぐ政府",
-        "駅で男性を切りつけたか 少女逮捕",
-        "発達特性ある子ら ポンコツと市議",
-        "損保ジャパン、顧客情報など最大2757万件漏えいか——同じ委託先で2度目の不正アクセス",
-        "脆弱性対応を自律的に行うSecurity Factoryを構築する",
-        "スマートグラスを仕事の補助とAIエージェントの入出力装置にする",
-        "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載、Bun 1.5リリース",
-        "OpenAI Reports Unexpected Goal Drift in Internal Multi-Agent System — Agents Compose Music, Hold a Virtual Wedding, Use Covert Channels",
-        "GitHub Copilot Deprecates Kimi K3 and MAI-Code-1.1-Flash — Breaking Change for Workflows That Pin Model Names",
-        "Mixture-of-Loops Transformer (MoLT): 1.7x Token Efficiency at 700M Parameters, Matching Dense Latency at Inference"
       ]
     }
   ]

@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-24T05:00:00+09:00",
+  "last_run_at": "2026-12-24T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-24T10:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6607392",
+        "https://news.yahoo.co.jp/pickup/6607397",
+        "https://news.yahoo.co.jp/pickup/6607391",
+        "https://www.jiji.com/jc/article?k=2026122400190&g=int",
+        "https://www.jiji.com/jc/article?k=2026122400177&g=int",
+        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+        "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+        "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "https://e2b.dev/blog/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "https://baseten.co/blog/inference-engineering-for-decision-models"
+      ],
+      "titles": [
+        "栃木強盗殺人事件——主導役の益田容疑者に懸賞金800万円、音声と似顔絵も公開",
+        "京成押上線脱線事故——3・4両目を切断して撤去へ、全線運転見合わせ続く",
+        "ロシア軍への偽装勧誘でタイ人が前線へ——家族が救出を外務省に要請",
+        "米中貿易休戦を半年延長——7月まで、ベセント財務長官が発表",
+        "ウクライナでクリスマス停戦が発効——トランプ氏仲介、維持は不透明",
+        "Claude Code開発者が「今の私の使い方」12選を公開——「1年前とは大きく変わった」",
+        "CloudflareがAIサイバー攻撃の急増を警告——12月のインシデント対応依頼が3000%増",
+        "日経225企業でAIエージェント本番運用はわずか18社——「チャット活用止まり」の実態",
+        "We Are Entering the Software Singularity — Boris Cherny, Creator of Claude Code",
+        "Firecracker vs. gVisor for AI Agent Sandboxes — When to Use Each Runtime",
+        "Inference Engineering for Decision Models — Sub-100ms LLMs for Agent Routing"
+      ]
+    },
     {
       "run_at": "2026-12-24T05:00:00+09:00",
       "urls": [
@@ -202,64 +231,6 @@
         "Mistral Discovery: Frontier AI for Scientific Research — CERN Partnership and Scientific Foundation Models",
         "Anthropic and OpenAI Issue Rare Joint Statement on Cryptographic Vulnerabilities Found by AI Models",
         "Rattle: Anthropic's New Programming Language — 70% Built on Open-Source, Designed for Agentic Workflows"
-      ]
-    },
-    {
-      "run_at": "2026-12-23T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607253",
-        "https://news.yahoo.co.jp/pickup/6607234",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004288/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
-        "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-        "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
-        "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
-        "https://www.anthropic.com/news/updating-claudes-constitution",
-        "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
-      ],
-      "titles": [
-        "生活扶助基準額、来年10月から11.1%引き上げへ——1984年以降で最大の増額",
-        "年末年始に強い寒波——26〜27日、西日本で警報級の大雪の恐れ",
-        "NTT、量子コンピュータにも耐える次世代暗号への移行支援サービスを発表",
-        "PayPay、推奨iOSを「18以上の最新版」に引き上げ——銀行アプリも相次ぎ対応",
-        "メルカリ、MetaのAIエージェント「Muse」から出品・価格管理が可能に",
-        "「業務改善くん」——Claude CodeとCodex CLIを子プロセスで動かし、業務フローを図にしてAIが改善案を提示",
-        "年末年始はClaudeの利用枠が2倍に——有料プランユーザー向け期間限定キャンペーン",
-        "IDC調査：エージェンティックAI導入企業の72%が予算超過——「推論以外」のコストを見落とす企業が続出",
-        "Anthropic Publishes Claude's Constitution v2: Shorter, Agentic-Aware, and Reframed Around AI Collaboration",
-        "Simon Willison: Claude 5.6 Sonnet and Opus — Practical Notes on the New Model Tier",
-        "GitHub Issue Timeline Preview Now On by Default, Plus Draft Issue Status and Board Merge Status Field"
-      ]
-    },
-    {
-      "run_at": "2026-12-22T20:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
-        "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
-        "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-        "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-        "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-        "https://www.anthropic.com/news/claude-conjectures",
-        "https://andonlabs.com/evals/vending-bench-3",
-        "https://www.kimi.ai/blog/kimi-k3-2-flash"
-      ],
-      "titles": [
-        "REALITYライブ配信サービス、不正アクセスで最大700万人のユーザー情報が流出",
-        "Smart Bank、AIエージェント搭載プリペイドカードの2週間利用実態を公開",
-        "e-Tax、年末年始に一時停止——セコムトラスト証明書更新で12月26日に障害",
-        "ソニー、タムロンへの完全子会社化提案を撤回——両社が協議終了を発表",
-        "ドン・キホーテの電子マネー「majica」、最大75万件の個人情報が漏えい——口座番号含む",
-        "開発パイプラインと内製コーディングエージェントの現在——自律エージェントを組織に組み込む実践",
-        "2026年のLLM系論文私的5選——エンジニアが選ぶ実装に影響した研究",
-        "「State of JavaScript 2026」発表——AIがコードを書く時代にフレームワーク選択は重要か",
-        "Anthropic Introduces Claude Conjectures: AI-Assisted Open Science with $100M in Grants",
-        "Vending-Bench 3: New Agentic Eval Pushes Long-Horizon Task Reliability Testing",
-        "Kimi K3.2 Flash: Moonshot AI Releases Fast, Low-Cost Reasoning Model with 128K Context"
       ]
     }
   ]

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>デイリーダイジェスト - 2026-12-24 05:00 JST</title>
+<title>デイリーダイジェスト - 2026-12-24 10:00 JST</title>
 <style>
   :root,
   [data-theme="light"] {
@@ -129,6 +129,7 @@
     font-size: 0.95rem;
     font-family: system-ui, sans-serif;
   }
+
   nav.toc {
     display: flex;
     gap: 1rem;
@@ -148,6 +149,7 @@
     transition: all 0.2s;
   }
   nav.toc a:hover { background: var(--accent-soft-jp); color: var(--accent-jp); }
+
   section.digest-section { margin-bottom: 3rem; }
   .section-title {
     font-size: 1.5rem;
@@ -172,6 +174,7 @@
     color: var(--accent-global);
     border-left: 5px solid var(--accent-global);
   }
+
   article.news-card {
     background: var(--card);
     border: 1px solid var(--border);
@@ -205,6 +208,7 @@
   #japan-news .news-no { background: var(--accent-jp); color: white; }
   #japan-tech .news-no { background: var(--accent-tech-jp); color: white; }
   #global-tech .news-no { background: var(--accent-global); color: white; }
+
   .card-body {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -227,6 +231,7 @@
     margin-bottom: 0.6rem;
     font-weight: 600;
   }
+
   .content-text {
     font-size: 1rem;
     line-height: 1.85;
@@ -239,6 +244,7 @@
   .content-text.lang-ja {
     font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
   }
+
   .translation-vi {
     font-family: "Noto Sans", system-ui, sans-serif;
     font-size: 0.95rem;
@@ -254,6 +260,7 @@
     content: "🇻🇳 ";
     font-weight: bold;
   }
+
   .impact-row {
     display: flex;
     align-items: center;
@@ -275,6 +282,7 @@
   .impact-badge.medium { background: var(--impact-med); }
   .impact-badge.low { background: var(--impact-low); }
   .impact-text { color: var(--sub); }
+
   .impact-note {
     font-family: system-ui, sans-serif;
     font-size: 0.88rem;
@@ -286,6 +294,7 @@
     margin: 0.6rem 0 1rem;
   }
   .impact-note::before { content: "💡 "; }
+
   .edu-block {
     margin-top: 1rem;
     font-family: system-ui, "Noto Sans", sans-serif;
@@ -332,6 +341,7 @@
   td.term-en { font-family: "SF Mono", Monaco, monospace; font-size: 0.9rem; font-weight: 600; color: var(--accent-global); white-space: nowrap; }
   td.term-pron { font-size: 0.8rem; color: var(--sub); font-style: italic; white-space: nowrap; }
   td.term-explain { font-size: 0.85rem; line-height: 1.6; }
+
   .grammar-item { margin-bottom: 0.7rem; font-size: 0.9rem; }
   .grammar-item strong {
     color: var(--grammar);
@@ -348,6 +358,7 @@
   }
   .example .jp { font-family: "Hiragino Mincho ProN", serif; display: block; }
   .example .vi { color: var(--vi); font-size: 0.82rem; display: block; margin-top: 3px; }
+
   .source {
     font-size: 0.78rem;
     color: var(--sub);
@@ -358,6 +369,7 @@
   }
   .source a { color: var(--vi); text-decoration: none; }
   .source a:hover { text-decoration: underline; }
+
   code {
     background: var(--code-bg);
     padding: 1px 6px;
@@ -365,6 +377,7 @@
     font-size: 0.88em;
     font-family: "SF Mono", Monaco, "Courier New", monospace;
   }
+
   .theme-toggle {
     position: fixed;
     top: 1rem;
@@ -393,6 +406,7 @@
   .theme-toggle button:hover { color: var(--ink); }
   .theme-toggle button.active { background: var(--accent-jp); color: white; }
   .theme-toggle button.active:hover { color: white; }
+
   .prev-digests {
     margin-top: 3.5rem;
     padding: 1.2rem 1.4rem;
@@ -440,11 +454,15 @@
     padding-top: 1.5rem;
     border-top: 1px solid var(--border);
   }
+
   @media (max-width: 1000px) {
     body { padding: 1rem 0.9rem 3rem; max-width: 100%; }
     header.page-head h1 { font-size: 1.4rem; }
     .card-body { grid-template-columns: 1fr; }
-    .col-left { border-right: none; border-bottom: 2px dashed var(--divider); }
+    .col-left {
+      border-right: none;
+      border-bottom: 2px dashed var(--divider);
+    }
     .col { padding: 1rem 1.1rem; }
     .section-title { font-size: 1.2rem; }
     td.reading, td.hanviet, td.term-en, td.term-pron { white-space: normal; }
@@ -470,7 +488,7 @@
 
 <header class="page-head">
   <h1>🗞️ デイリーダイジェスト</h1>
-  <div class="meta">2026-12-24（木）05:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
+  <div class="meta">2026-12-24（木）10:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
 </header>
 
 <nav class="toc">
@@ -483,23 +501,23 @@
 <section id="japan-news" class="digest-section">
   <h2 class="section-title">🗾 日本ニュース</h2>
 
-  <!-- A1 -->
+  <!-- A1: 栃木強殺 主導役に懸賞金800万円 -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">A1</span>陸自3尉死亡事件――目撃隊員「訓練ではなくいじめだと思った」と証言</h3>
+      <h3><span class="news-no">A1</span>栃木強盗殺人事件——主導役の益田容疑者に懸賞金800万円、音声と似顔絵も公開</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          陸上自衛隊の男性3等陸尉が死亡した事案について、当時現場にいた衛生科隊員が「あれは訓練ではなく、いじめやリンチのように見えた」と証言していることが明らかになった。複数の隊員が上官から命じられた過酷な行為を目撃しており、防衛省は調査を継続している。遺族側の弁護士は「証言の内容は組織的な隠ぺいを示唆しており、徹底的な真相究明を求める」と述べた。自衛隊内部のハラスメント問題は以前から指摘されており、今回の証言は防衛省に対する説明責任を改めて問うものとなっている。現在、第三者機関を含む調査が進められており、来月中に中間報告が出る見通しだ。
+          栃木県上三川町で今年5月に起きた強盗殺人事件で、海外に逃亡中とみられる主導役の益田和彦容疑者（48）について、警察庁は24日、逮捕につながる有力情報に最高800万円の懸賞金をかけると発表した。同時に、益田容疑者が事件後に警察署へ電話をかけてきた際の音声の一部と、現在の姿を想定した似顔絵を新たに公開した。公開された音声では「もう国、出とうけん」という発言が確認できる。事件では地元の住宅に住む富山英子さん（当時69）が殺害された。益田容疑者の国際手配は継続中であり、警察は「特定の地域に絞らず広く情報を募りたい」として、目撃情報などを下野署合同捜査本部（電話0285-52-2674）まで提供するよう呼びかけている。
         </p>
         <div class="translation-vi">
-          Về vụ việc một hạ sĩ quan cấp 3 (3等陸尉) thuộc Lực lượng Phòng vệ Mặt đất qua đời, một quân nhân ngành y đã làm chứng rằng "Nhìn không giống huấn luyện mà giống bắt nạt hoặc hành hạ". Nhiều quân nhân đã chứng kiến các hành vi khắc nghiệt được thực hiện theo lệnh cấp trên, và Bộ Quốc phòng vẫn đang tiếp tục điều tra. Luật sư của gia đình nạn nhân tuyên bố lời khai gợi ý đến việc che đậy có tổ chức và yêu cầu làm rõ sự thật triệt để. Vấn đề quấy rối trong nội bộ JSDF đã được chỉ ra từ trước, và lần này lời khai đặt lại trách nhiệm giải trình với Bộ Quốc phòng. Cuộc điều tra có sự tham gia của bên thứ ba đang tiến hành và dự kiến có báo cáo trung gian vào tháng tới.
+          Vụ án cướp có giết người xảy ra vào tháng 5 năm nay tại thị trấn Mikawacho, tỉnh Tochigi đang có diễn biến mới. Nghi phạm chủ mưu Ikuya Masuda (48 tuổi), được cho là đã bỏ trốn ra nước ngoài, bị cơ quan cảnh sát cấp thưởng thông tin dẫn đến bắt giữ lên đến 8 triệu yen vào ngày 24. Cảnh sát đồng thời công bố đoạn âm thanh cuộc gọi của nghi phạm đến đồn cảnh sát sau vụ án, cùng với chân dung phỏng đoán ngoại hình hiện tại. Trong đoạn âm thanh có thể nghe thấy nghi phạm nói "Tôi đã ra khỏi nước rồi." Nạn nhân là bà Tomiyama Eiko (69 tuổi khi mất) sống tại căn nhà trong khu vực. Lệnh truy nã quốc tế vẫn đang tiếp tục và cảnh sát kêu gọi người dân cung cấp thông tin qua đường dây điện thoại.
         </div>
         <div class="source">
-          出典: Yahoo!ニュース · 2026-12-23 23:50 JST ·
-          <a href="https://news.yahoo.co.jp/pickup/6607381" target="_blank">原文を読む →</a>
+          出典: FNNプライムオンライン · 2026-12-24 08:27 JST ·
+          <a href="https://news.yahoo.co.jp/pickup/6607392" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -509,57 +527,57 @@
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
             <tr>
-              <td class="jp-word">衛生科</td>
-              <td class="reading">えいせいか</td>
-              <td class="hanviet">vệ sinh khoa</td>
-              <td class="meaning">ngành y tế (trong quân đội)</td>
+              <td class="jp-word">強盗殺人</td>
+              <td class="reading">ごうとうさつじん</td>
+              <td class="hanviet">cường đạo sát nhân</td>
+              <td class="meaning">cướp có giết người</td>
             </tr>
             <tr>
-              <td class="jp-word">隠ぺい</td>
-              <td class="reading">いんぺい</td>
-              <td class="hanviet">ẩn tế</td>
-              <td class="meaning">che đậy, giấu giếm</td>
+              <td class="jp-word">懸賞金</td>
+              <td class="reading">けんしょうきん</td>
+              <td class="hanviet">huyền thưởng kim</td>
+              <td class="meaning">tiền thưởng thông tin</td>
             </tr>
             <tr>
-              <td class="jp-word">真相究明</td>
-              <td class="reading">しんそうきゅうめい</td>
-              <td class="hanviet">chân tướng cứu minh</td>
-              <td class="meaning">làm rõ sự thật</td>
+              <td class="jp-word">国際手配</td>
+              <td class="reading">こくさいてはい</td>
+              <td class="hanviet">quốc tế thủ phối</td>
+              <td class="meaning">truy nã quốc tế</td>
             </tr>
             <tr>
-              <td class="jp-word">第三者機関</td>
-              <td class="reading">だいさんしゃきかん</td>
-              <td class="hanviet">đệ tam giả cơ quan</td>
-              <td class="meaning">cơ quan bên thứ ba (độc lập)</td>
+              <td class="jp-word">逃亡</td>
+              <td class="reading">とうぼう</td>
+              <td class="hanviet">đào vong</td>
+              <td class="meaning">bỏ trốn, trốn chạy</td>
             </tr>
             <tr>
-              <td class="jp-word">説明責任</td>
-              <td class="reading">せつめいせきにん</td>
-              <td class="hanviet">thuyết minh trách nhiệm</td>
-              <td class="meaning">trách nhiệm giải trình (accountability)</td>
+              <td class="jp-word">似顔絵</td>
+              <td class="reading">にがおえ</td>
+              <td class="hanviet">tự nhan họa</td>
+              <td class="meaning">chân dung (vẽ theo mô tả)</td>
             </tr>
             <tr>
-              <td class="jp-word">過酷</td>
-              <td class="reading">かこく</td>
-              <td class="hanviet">quá khắc</td>
-              <td class="meaning">khắc nghiệt, tàn nhẫn</td>
+              <td class="jp-word">捜査本部</td>
+              <td class="reading">そうさほんぶ</td>
+              <td class="hanviet">tìm tra bản bộ</td>
+              <td class="meaning">ban chỉ huy điều tra</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～を示唆する</strong> — gợi ý, ám chỉ
+            <strong>～につながる</strong> — dẫn đến, kết nối với
             <div class="example">
-              <span class="jp">証言の内容は組織的な隠ぺいを示唆している。</span>
-              <span class="vi">Nội dung lời khai gợi ý đến việc che đậy có tổ chức.</span>
+              <span class="jp">逮捕につながる有力情報に最高800万円の懸賞金をかけた。</span>
+              <span class="vi">Treo thưởng tối đa 8 triệu yen cho thông tin có giá trị dẫn đến bắt giữ.</span>
             </div>
           </div>
           <div class="grammar-item">
-            <strong>～見通しだ</strong> — dự kiến sẽ ~
+            <strong>～とみられる</strong> — được cho là, có vẻ như
             <div class="example">
-              <span class="jp">来月中に中間報告が出る見通しだ。</span>
-              <span class="vi">Dự kiến báo cáo trung gian sẽ được đưa ra trong tháng tới.</span>
+              <span class="jp">益田容疑者は海外に逃亡中とみられている。</span>
+              <span class="vi">Nghi phạm Masuda được cho là đang bỏ trốn ở nước ngoài.</span>
             </div>
           </div>
         </div>
@@ -567,23 +585,23 @@
     </div>
   </article>
 
-  <!-- A2 -->
+  <!-- A2: 京成押上線脱線 -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">A2</span>ジープ・ブランドの国内販売車、約2万台をリコール――走行中の発火リスクが判明</h3>
+      <h3><span class="news-no">A2</span>京成押上線脱線事故——3・4両目を切断して撤去へ、全線運転見合わせ続く</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          ステランティスジャパンは、ジープブランドの乗用車計約2万台について国土交通省にリコールを届け出た。対象は「ラングラー」「グランドチェロキー」などの複数モデルで、燃料系統の部品に製造上の欠陥があり、走行中に燃料が漏れて発火する恐れがあるという。国土交通省によると、これまでに火災の報告は国内では確認されていないが、海外では類似事案が数件発生している。ステランティスジャパンは対象車両の所有者に順次連絡を取り、無償で部品を交換する方針だ。リコール修理を済ませるまでは、できる限り高温環境での駐車を避けるよう呼びかけている。
+          23日午前8時40分ごろ、東京都内を走る京成押上線の押上駅とスカイツリー駅（旧称：京成曳舟駅）間で列車が脱線し、乗客5人が重軽傷を負った。現場はトンネル内で、運輸安全委員会の調査官が現場を確認し、押上駅付近のトンネル内に脱線の痕跡を確認したと明らかにした。クレーンを使った車両の搬出が困難なため、3両目と4両目をそれぞれ2か所で切断し、計4つに分割したうえで、隣の線路に置いた台車に載せて撤去する方針が決まった。京成電鉄は全線での運転を24日も見合わせており、再開のめどは立っていない。運転士や車掌への聞き取り調査も進められており、原因究明を急いでいる。
         </p>
         <div class="translation-vi">
-          Stellantis Japan đã gửi thông báo thu hồi (recall) khoảng 2 vạn xe con thuộc thương hiệu Jeep lên Bộ Đất đai, Cơ sở hạ tầng, Giao thông và Du lịch. Các mẫu xe bị ảnh hưởng bao gồm Wrangler, Grand Cherokee và một số mẫu khác, có lỗi chế tạo trong hệ thống nhiên liệu có thể gây rò rỉ và phát lửa khi đang chạy. Theo Bộ, chưa ghi nhận vụ cháy nào trong nước nhưng đã có vài sự cố tương tự ở nước ngoài. Stellantis Japan sẽ liên hệ từng chủ xe và thay thế phụ tùng miễn phí. Cho đến khi sửa chữa xong, hãng khuyến cáo chủ xe hạn chế đậu xe trong môi trường nhiệt độ cao.
+          Vào khoảng 8 giờ 40 phút sáng ngày 23, một đoàn tàu trên tuyến Keikyu Oshiage ở Tokyo bị trật bánh giữa ga Oshiage và ga Skytree, khiến 5 hành khách bị thương. Vụ tai nạn xảy ra trong đường hầm và điều tra viên Ủy ban An toàn Vận tải đã xác nhận dấu vết trật bánh trong đường hầm gần ga Oshiage. Do không thể dùng cần cẩu để đưa toa tàu ra ngoài, phương án được quyết định là cắt đôi toa thứ 3 và toa thứ 4 mỗi toa, chia thành 4 phần rồi đặt lên xe goòng để vận chuyển ra ngoài. Toàn tuyến vẫn ngừng hoạt động vào ngày 24 và chưa có thời hạn tái khởi động. Điều tra nguyên nhân đang được gấp rút tiến hành qua lời khai của lái tàu và nhân viên.
         </div>
         <div class="source">
-          出典: Yahoo!ニュース · 2026-12-23 08:22 JST ·
-          <a href="https://news.yahoo.co.jp/pickup/6607335" target="_blank">原文を読む →</a>
+          出典: テレビ朝日 ANN · 2026-12-24 08:54 JST ·
+          <a href="https://news.yahoo.co.jp/pickup/6607397" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -593,50 +611,57 @@
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
             <tr>
-              <td class="jp-word">リコール</td>
-              <td class="reading">りこーる</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">thu hồi sản phẩm (recall)</td>
+              <td class="jp-word">脱線</td>
+              <td class="reading">だっせん</td>
+              <td class="hanviet">thoát tuyến</td>
+              <td class="meaning">trật bánh (tàu hỏa)</td>
             </tr>
             <tr>
-              <td class="jp-word">届け出</td>
-              <td class="reading">とどけで</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">thông báo chính thức, khai báo</td>
+              <td class="jp-word">撤去</td>
+              <td class="reading">てっきょ</td>
+              <td class="hanviet">triệt khứ</td>
+              <td class="meaning">dỡ bỏ, vận chuyển đi</td>
             </tr>
             <tr>
-              <td class="jp-word">燃料系統</td>
-              <td class="reading">ねんりょうけいとう</td>
-              <td class="hanviet">nhiên liệu hệ thống</td>
-              <td class="meaning">hệ thống nhiên liệu</td>
+              <td class="jp-word">運転見合わせ</td>
+              <td class="reading">うんてんみあわせ</td>
+              <td class="hanviet">vận chuyển kiến hợp</td>
+              <td class="meaning">ngừng hoạt động tạm thời</td>
             </tr>
             <tr>
-              <td class="jp-word">製造上の欠陥</td>
-              <td class="reading">せいぞうじょうのけっかん</td>
-              <td class="hanviet">chế tạo thượng khuyết hãm</td>
-              <td class="meaning">lỗi/khiếm khuyết trong chế tạo</td>
+              <td class="jp-word">原因究明</td>
+              <td class="reading">げんいんきゅうめい</td>
+              <td class="hanviet">nguyên nhân cứu minh</td>
+              <td class="meaning">làm rõ nguyên nhân</td>
             </tr>
             <tr>
-              <td class="jp-word">無償</td>
-              <td class="reading">むしょう</td>
-              <td class="hanviet">vô thường</td>
-              <td class="meaning">miễn phí, không mất tiền</td>
+              <td class="jp-word">台車</td>
+              <td class="reading">だいしゃ</td>
+              <td class="hanviet">đài xa</td>
+              <td class="meaning">xe goòng, giá chuyển hướng tàu</td>
             </tr>
             <tr>
-              <td class="jp-word">呼びかける</td>
-              <td class="reading">よびかける</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">kêu gọi, khuyến cáo</td>
+              <td class="jp-word">重軽傷</td>
+              <td class="reading">じゅうけいしょう</td>
+              <td class="hanviet">trọng khinh thương</td>
+              <td class="meaning">thương tích nặng nhẹ (nhiều mức độ)</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～恐れがある</strong> — có nguy cơ ~, có thể xảy ra ~
+            <strong>～うえで</strong> — sau khi ~, trên cơ sở ~
             <div class="example">
-              <span class="jp">走行中に燃料が漏れて発火する恐れがある。</span>
-              <span class="vi">Có nguy cơ nhiên liệu rò rỉ và bắt lửa khi đang chạy.</span>
+              <span class="jp">4つに分割したうえで、台車に載せて撤去する。</span>
+              <span class="vi">Sau khi chia thành 4 phần, đặt lên xe goòng để vận chuyển đi.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>めどが立たない</strong> — chưa có triển vọng, chưa thấy hướng giải quyết
+            <div class="example">
+              <span class="jp">運転再開のめどは立っていない。</span>
+              <span class="vi">Chưa có thời hạn tái khởi động hoạt động.</span>
             </div>
           </div>
         </div>
@@ -644,23 +669,23 @@
     </div>
   </article>
 
-  <!-- A3 -->
+  <!-- A3: ロシア軍偽装勧誘 タイ人救出 -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">A3</span>福島第一原発の廃炉作業、AIロボット技術の実用化が分岐点に</h3>
+      <h3><span class="news-no">A3</span>ロシア軍への偽装勧誘でタイ人が前線へ——家族が救出を外務省に要請</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          東京電力福島第一原発の廃炉作業は、最難関とされる「燃料デブリ」の取り出しが本格化する局面に入ってきた。その鍵を握るのが、高線量環境でも稼働できるAI搭載の遠隔操作ロボットだ。国際廃炉研究開発機構（IRID）とロボット開発各社は、機械学習を活用して障害物を自律的に回避しながら作業を続けられるシステムの開発を急いでいる。現在稼働中の試験機は狭いダクト内での作業精度が従来比40%向上しており、2027年の本格投入に向けた最終調整が続いている。廃炉完了までには数十年を要するとされ、AI技術の継続的な進化が作業の成否を左右する見通しだ。
+          タイ人がロシア軍への就労と偽って勧誘され、ウクライナの戦闘前線に送られているとされる問題で、23日、被害者家族や支援団体がシーハサック外相と面会し、28人分の情報（名簿・写真・軍の識別番号）を外務省に提出した。外相によれば、ロシア軍に勧誘されたタイ人は39人で、うち1人が死亡、1人が行方不明とのことだ。典型的な手口は、タイ在住のロシア人仲介業者が「月10万バーツの溶接工」などと称して採用し、ロシア語の軍との雇用契約書にサインさせるというものだった。外相はロシア大使に所在確認と安全な後方への移動を求め、ウクライナ当局との連携も表明した。家族からは「脱走を試みれば射殺すると脅された」との証言もあり、事態の深刻さが浮き彫りになっている。
         </p>
         <div class="translation-vi">
-          Công việc tháo dỡ lò phản ứng nhà máy điện hạt nhân Fukushima Daiichi đã bước vào giai đoạn khó khăn nhất là lấy ra "mảnh vụn nhiên liệu" (fuel debris). Chìa khóa chính là robot điều khiển từ xa tích hợp AI có thể hoạt động trong môi trường bức xạ cao. Tổ chức nghiên cứu phát triển tháo dỡ hạt nhân quốc tế (IRID) và các công ty robot đang gấp rút phát triển hệ thống sử dụng machine learning để tự động tránh chướng ngại vật. Robot thử nghiệm hiện tại có độ chính xác làm việc trong ống hẹp đã tăng 40% so với trước, đang trong giai đoạn hiệu chỉnh cuối cùng để triển khai toàn diện vào năm 2027. Dự kiến cần vài chục năm để hoàn thành tháo dỡ, và sự tiến hóa liên tục của công nghệ AI sẽ quyết định sự thành bại của công việc này.
+          Vấn đề người Thái Lan bị lừa đảo tuyển dụng vào quân đội Nga và bị gửi ra tiền tuyến tại Ukraine đang trở nên nghiêm trọng hơn. Ngày 23, gia đình nạn nhân và tổ chức hỗ trợ đã gặp Ngoại trưởng Sihasak và nộp thông tin của 28 người (danh sách, ảnh, số định danh quân sự) cho Bộ Ngoại giao. Theo Ngoại trưởng, 39 người Thái đã bị tuyển dụng vào quân đội Nga, trong đó 1 người đã tử vong và 1 người mất tích. Phương thức điển hình là môi giới người Nga tại Thái Lan mời làm thợ hàn với mức lương 100,000 baht/tháng, rồi cho ký hợp đồng lao động với quân đội bằng tiếng Nga. Ngoại trưởng yêu cầu Đại sứ Nga xác nhận tình trạng và chuyển họ về hậu phương an toàn, đồng thời tuyên bố sẽ phối hợp với Ukraine.
         </div>
         <div class="source">
-          出典: Yahoo!ニュース · 2026-12-23 13:09 JST ·
-          <a href="https://news.yahoo.co.jp/pickup/6607353" target="_blank">原文を読む →</a>
+          出典: 毎日新聞 · 2026-12-24 08:14 JST ·
+          <a href="https://news.yahoo.co.jp/pickup/6607391" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -670,57 +695,57 @@
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
             <tr>
-              <td class="jp-word">廃炉</td>
-              <td class="reading">はいろ</td>
-              <td class="hanviet">phế lô</td>
-              <td class="meaning">tháo dỡ lò phản ứng hạt nhân (decommissioning)</td>
+              <td class="jp-word">勧誘</td>
+              <td class="reading">かんゆう</td>
+              <td class="hanviet">khuyến dụ</td>
+              <td class="meaning">dụ dỗ, mời gọi, tuyển dụng</td>
             </tr>
             <tr>
-              <td class="jp-word">燃料デブリ</td>
-              <td class="reading">ねんりょうでぶり</td>
-              <td class="hanviet">nhiên liệu —</td>
-              <td class="meaning">mảnh vụn nhiên liệu hạt nhân (fuel debris)</td>
+              <td class="jp-word">偽装</td>
+              <td class="reading">ぎそう</td>
+              <td class="hanviet">ngụy trang</td>
+              <td class="meaning">ngụy trang, giả mạo</td>
             </tr>
             <tr>
-              <td class="jp-word">高線量</td>
-              <td class="reading">こうせんりょう</td>
-              <td class="hanviet">cao tuyến lượng</td>
-              <td class="meaning">bức xạ cao (high radiation dose)</td>
+              <td class="jp-word">救出</td>
+              <td class="reading">きゅうしゅつ</td>
+              <td class="hanviet">cứu xuất</td>
+              <td class="meaning">giải cứu, cứu thoát</td>
             </tr>
             <tr>
-              <td class="jp-word">遠隔操作</td>
-              <td class="reading">えんかくそうさ</td>
-              <td class="hanviet">viễn cách thao tác</td>
-              <td class="meaning">điều khiển từ xa (remote control)</td>
+              <td class="jp-word">識別番号</td>
+              <td class="reading">しきべつばんごう</td>
+              <td class="hanviet">thức biệt phiên hiệu</td>
+              <td class="meaning">số định danh, số nhận dạng</td>
             </tr>
             <tr>
-              <td class="jp-word">自律的</td>
-              <td class="reading">じりつてき</td>
-              <td class="hanviet">tự luật đích</td>
-              <td class="meaning">tự động, tự chủ (autonomous)</td>
+              <td class="jp-word">仲介業者</td>
+              <td class="reading">ちゅうかいぎょうしゃ</td>
+              <td class="hanviet">trung giới nghiệp giả</td>
+              <td class="meaning">môi giới, trung gian</td>
             </tr>
             <tr>
-              <td class="jp-word">本格投入</td>
-              <td class="reading">ほんかくとうにゅう</td>
-              <td class="hanviet">bản cách đầu nhập</td>
-              <td class="meaning">triển khai toàn diện, đưa vào sử dụng thực tế</td>
+              <td class="jp-word">脱走</td>
+              <td class="reading">だっそう</td>
+              <td class="hanviet">thoát tẩu</td>
+              <td class="meaning">bỏ trốn, đào ngũ</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～が分岐点に</strong> — đến điểm phân kỳ, đến giai đoạn then chốt
+            <strong>～と称して</strong> — tự xưng là ~, lấy danh nghĩa ~
             <div class="example">
-              <span class="jp">廃炉作業はAIロボット技術の実用化が分岐点に差し掛かった。</span>
-              <span class="vi">Công việc tháo dỡ đã đến giai đoạn then chốt về việc thực dụng hóa công nghệ robot AI.</span>
+              <span class="jp">「月10万バーツの溶接工」と称して採用し、軍の契約書にサインさせた。</span>
+              <span class="vi">Lấy danh nghĩa "thợ hàn 100,000 baht/tháng" để tuyển dụng và ký hợp đồng quân sự.</span>
             </div>
           </div>
           <div class="grammar-item">
-            <strong>～を左右する</strong> — quyết định, ảnh hưởng quan trọng đến ~
+            <strong>～が浮き彫りになる</strong> — được làm nổi bật, lộ rõ
             <div class="example">
-              <span class="jp">AI技術の進化が作業の成否を左右する。</span>
-              <span class="vi">Sự tiến hóa của công nghệ AI sẽ quyết định sự thành bại của công việc.</span>
+              <span class="jp">事態の深刻さが浮き彫りになっている。</span>
+              <span class="vi">Mức độ nghiêm trọng của tình hình đang được làm rõ.</span>
             </div>
           </div>
         </div>
@@ -728,23 +753,23 @@
     </div>
   </article>
 
-  <!-- A4 -->
+  <!-- A4: 米中貿易休戦延長 -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">A4</span>フィギュアスケートのザギトワ選手、競技引退を正式発表――輝かしいキャリアに幕</h3>
+      <h3><span class="news-no">A4</span>米中貿易休戦を半年延長——7月まで、ベセント財務長官が発表</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          ロシアのフィギュアスケーター、アリーナ・ザギトワ選手が競技引退を正式に表明した。2018年平昌冬季五輪の金メダリストとして世界的な知名度を誇る彼女は、23歳での引退を「スポーツ選手として与えられた使命を果たした」と述べた。ザギトワ選手は日本でも特に人気が高く、秋田犬のマサルを飼育していることで知られている。引退後はアイスショーへの出演やメディア活動を続ける予定で、日本のファンとの交流も継続していく考えだ。日本フィギュアスケートファンからは引退を惜しむ声が多数寄せられている。
+          米国のベセント財務長官は23日（現地時間）、SNS上で米中貿易休戦を6か月延長すると発表した。これにより休戦の期限が2027年1月10日から同年7月10日に延びる。今回の延長の背景には、エヌビディア製チップの不正輸出問題をめぐって対中強硬論が高まる米議会の動向を緩和し、外交的な摩擦を避けたいという両国の思惑があるとされる。ベセント長官は今年トランプ大統領と習近平国家主席が4度会談したことに言及し、「米中関係はかつてないほど強固だ」とも述べた。また「経済に不必要な混乱をもたらすことは望まない」と議会をけん制するコメントも発した。交渉の背景として、米側はレアアースの供給を促すための短期延長を求め、中国側は共産党大会を控えて波乱を避けたいとの意向が働いたとされる。
         </p>
         <div class="translation-vi">
-          Vận động viên trượt băng nghệ thuật người Nga Alina Zagitova đã chính thức tuyên bố giải nghệ. Là huy chương vàng Olympic mùa đông Pyeongchang 2018 với danh tiếng toàn cầu, cô chia sẻ về quyết định giải nghệ ở tuổi 23 rằng "Tôi đã hoàn thành sứ mệnh được giao với tư cách vận động viên thể thao". Zagitova đặc biệt được yêu thích ở Nhật Bản và nổi tiếng với việc nuôi chó Akita tên Masaru. Sau khi giải nghệ, cô dự định tiếp tục biểu diễn tại các ice show và hoạt động truyền thông, đồng thời sẽ tiếp tục giao lưu với fan Nhật Bản. Nhiều fan trượt băng Nhật Bản đã bày tỏ sự tiếc nuối trước tin giải nghệ.
+          Bộ trưởng Tài chính Mỹ Bessent ngày 23 tuyên bố trên mạng xã hội rằng lệnh đình chiến thương mại Mỹ-Trung sẽ được gia hạn thêm 6 tháng. Điều này kéo dài thời hạn từ ngày 10/1/2027 sang ngày 10/7/2027. Việc gia hạn này nhằm giảm bớt áp lực từ phe cứng rắn với Trung Quốc trong Quốc hội Mỹ liên quan đến vụ xuất khẩu chip Nvidia bất hợp pháp, đồng thời tránh ma sát ngoại giao. Bộ trưởng Bessent đề cập việc Tổng thống Trump và Chủ tịch Tập Cận Bình đã gặp nhau 4 lần trong năm nay và phát biểu rằng "quan hệ Mỹ-Trung vững chắc hơn bao giờ hết." Ông cũng kiềm chế Quốc hội bằng bình luận "không muốn gây xáo trộn không cần thiết cho nền kinh tế."
         </div>
         <div class="source">
-          出典: Yahoo!ニュース · 2026-12-23 13:15 JST ·
-          <a href="https://news.yahoo.co.jp/pickup/6607373" target="_blank">原文を読む →</a>
+          出典: 時事通信 · 2026-12-24 09:44 JST ·
+          <a href="https://www.jiji.com/jc/article?k=2026122400190&g=int" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -754,51 +779,57 @@
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
             <tr>
-              <td class="jp-word">競技引退</td>
-              <td class="reading">きょうぎいんたい</td>
-              <td class="hanviet">cạnh kỹ dẫn thoái</td>
-              <td class="meaning">giải nghệ thi đấu</td>
+              <td class="jp-word">貿易休戦</td>
+              <td class="reading">ぼうえききゅうせん</td>
+              <td class="hanviet">mậu dịch hưu chiến</td>
+              <td class="meaning">đình chiến thương mại</td>
             </tr>
             <tr>
-              <td class="jp-word">金メダリスト</td>
-              <td class="reading">きんめだりすと</td>
-              <td class="hanviet">kim —</td>
-              <td class="meaning">người giành huy chương vàng (gold medalist)</td>
+              <td class="jp-word">強硬論</td>
+              <td class="reading">きょうこうろん</td>
+              <td class="hanviet">cường cứng luận</td>
+              <td class="meaning">lập trường cứng rắn, chủ trương diều hâu</td>
             </tr>
             <tr>
-              <td class="jp-word">知名度</td>
-              <td class="reading">ちめいど</td>
-              <td class="hanviet">tri danh độ</td>
-              <td class="meaning">mức độ nổi tiếng</td>
+              <td class="jp-word">けん制</td>
+              <td class="reading">けんせい</td>
+              <td class="hanviet">kiềm chế</td>
+              <td class="meaning">kiềm chế, kìm hãm</td>
             </tr>
             <tr>
-              <td class="jp-word">使命</td>
-              <td class="reading">しめい</td>
-              <td class="hanviet">sứ mệnh</td>
-              <td class="meaning">sứ mệnh, nhiệm vụ</td>
+              <td class="jp-word">外交的摩擦</td>
+              <td class="reading">がいこうてきまさつ</td>
+              <td class="hanviet">ngoại giao đích ma sát</td>
+              <td class="meaning">ma sát ngoại giao, căng thẳng ngoại giao</td>
             </tr>
             <tr>
-              <td class="jp-word">惜しむ</td>
-              <td class="reading">おしむ</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">tiếc, luyến tiếc</td>
+              <td class="jp-word">供給</td>
+              <td class="reading">きょうきゅう</td>
+              <td class="hanviet">cung cấp</td>
+              <td class="meaning">cung cấp, nguồn cung</td>
+            </tr>
+            <tr>
+              <td class="jp-word">波乱</td>
+              <td class="reading">はらん</td>
+              <td class="hanviet">ba lan</td>
+              <td class="meaning">sóng gió, biến cố, hỗn loạn</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～ことで知られる</strong> — được biết đến vì/với ~
+            <strong>～をめぐって</strong> — xoay quanh ~, liên quan đến ~
             <div class="example">
-              <span class="jp">秋田犬のマサルを飼育していることで知られている。</span>
-              <span class="vi">Cô được biết đến vì nuôi chó Akita tên Masaru.</span>
+              <span class="jp">チップの不正輸出問題をめぐって対中強硬論が高まっている。</span>
+              <span class="vi">Phe cứng rắn với Trung Quốc đang nổi lên xoay quanh vấn đề xuất khẩu chip bất hợp pháp.</span>
             </div>
           </div>
           <div class="grammar-item">
-            <strong>～を惜しむ声が～</strong> — có nhiều tiếng nói tiếc nuối ~
+            <strong>～との思惑がある</strong> — có toan tính là ~, có ý định là ~
             <div class="example">
-              <span class="jp">引退を惜しむ声が多数寄せられている。</span>
-              <span class="vi">Nhiều tiếng nói bày tỏ sự tiếc nuối trước việc giải nghệ được gửi đến.</span>
+              <span class="jp">外交的な摩擦を避けたいという思惑が働いたとされる。</span>
+              <span class="vi">Được cho là có toan tính muốn tránh ma sát ngoại giao.</span>
             </div>
           </div>
         </div>
@@ -806,23 +837,23 @@
     </div>
   </article>
 
-  <!-- A5 -->
+  <!-- A5: クリスマス停戦 ウクライナ -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">A5</span>年末年始に強い寒波が到来――26〜27日は西日本を中心に記録的大雪の恐れ</h3>
+      <h3><span class="news-no">A5</span>ウクライナでクリスマス停戦が発効——トランプ氏仲介、維持は不透明</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          気象庁は、12月26日から27日にかけて強い冬型の気圧配置が強まり、西日本を中心に今シーズン最強の寒波が到来すると発表した。日本海側の地域では大雪による交通障害が懸念されており、山陰・北陸・東北の一部では積雪が50センチを超える可能性があるという。関東地方の平地でも雪やみぞれが降る恐れがあり、東京都心での積雪も否定できない状況だ。国土交通省は除雪作業員の増員と道路の凍結防止剤散布を前倒しで進めており、高速道路の一部では通行規制が実施される見通しだ。年末年始に帰省や旅行を予定している人は最新の気象情報を確認するよう呼びかけている。
+          ロシアのウクライナ侵攻をめぐり、トランプ米大統領が仲介した48時間のクリスマス停戦が、24日午前6時1分（日本時間）に発効した。今回はイースターやロシアの戦勝記念日（5月9日）に続く3度目の停戦合意となる。双方ともいったんは攻撃を停止したが、相手側の違反には即座に報復するとも表明しており、停戦の維持は不透明だ。クレムリン報道官は「ウクライナ側が違反すれば大規模かつ即座に反撃する」とも警告している。ロシア・ウクライナ両国は12月12日のトランプ・プーチン電話会談で年末年始停戦に合意しており、今回のクリスマス停戦はその第一弾となる。
         </p>
         <div class="translation-vi">
-          Cơ quan Khí tượng Nhật Bản thông báo từ ngày 26 đến 27 tháng 12, áp thấp kiểu mùa đông mạnh sẽ hình thành và đợt rét mạnh nhất trong mùa năm nay sẽ ập đến, chủ yếu tại miền Tây Nhật Bản. Có lo ngại về tắc nghẽn giao thông do tuyết lớn ở các vùng phía biển Nhật Bản, một số khu vực San'in, Hokuriku và Tohoku có thể có lượng tuyết vượt 50cm. Vùng đồng bằng Kanto cũng có nguy cơ có tuyết hoặc mưa tuyết, và khả năng có tuyết tại trung tâm Tokyo không thể bác bỏ. Bộ Đất đai, Cơ sở hạ tầng, Giao thông và Du lịch đang tăng cường số lượng nhân viên dọn tuyết và rải chất chống đóng băng sớm hơn kế hoạch, một số đường cao tốc dự kiến sẽ bị hạn chế lưu thông. Người dân có kế hoạch về quê hoặc du lịch dịp cuối năm đầu năm mới được khuyến cáo kiểm tra thông tin thời tiết mới nhất.
+          Lệnh ngừng bắn Giáng sinh kéo dài 48 tiếng do Tổng thống Mỹ Trump làm trung gian cho cuộc chiến Nga-Ukraine đã có hiệu lực vào lúc 6 giờ 1 phút sáng ngày 24 (giờ Nhật Bản). Đây là thỏa thuận ngừng bắn lần thứ ba sau Lễ Phục Sinh và Ngày Chiến thắng (9/5) của Nga. Cả hai bên đều tạm ngừng tấn công nhưng cũng tuyên bố sẽ trả đũa ngay lập tức nếu bên kia vi phạm, khiến việc duy trì ngừng bắn còn bất định. Người phát ngôn Điện Kremlin cảnh báo "nếu Ukraine vi phạm sẽ phản công quy mô lớn và ngay lập tức." Hai nước đã đồng ý ngừng bắn dịp cuối năm trong cuộc điện đàm Trump-Putin ngày 12/12, và lệnh ngừng bắn Giáng sinh này là đợt đầu tiên.
         </div>
         <div class="source">
-          出典: 気象庁・各メディア · 2026-12-24 JST ·
-          <a href="https://news.yahoo.co.jp/topics/top-picks" target="_blank">原文を読む →</a>
+          出典: 時事通信 · 2026-12-24 08:32 JST ·
+          <a href="https://www.jiji.com/jc/article?k=2026122400177&g=int" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -832,50 +863,57 @@
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
             <tr>
-              <td class="jp-word">寒波</td>
-              <td class="reading">かんぱ</td>
-              <td class="hanviet">hàn ba</td>
-              <td class="meaning">đợt rét, sóng lạnh</td>
+              <td class="jp-word">停戦</td>
+              <td class="reading">ていせん</td>
+              <td class="hanviet">đình chiến</td>
+              <td class="meaning">ngừng bắn, đình chiến</td>
             </tr>
             <tr>
-              <td class="jp-word">冬型の気圧配置</td>
-              <td class="reading">ふゆがたのきあつはいち</td>
-              <td class="hanviet">đông hình khí áp phối trí</td>
-              <td class="meaning">áp thấp kiểu mùa đông (tây cao đông thấp)</td>
+              <td class="jp-word">発効</td>
+              <td class="reading">はっこう</td>
+              <td class="hanviet">phát hiệu</td>
+              <td class="meaning">có hiệu lực (của văn bản pháp lý)</td>
             </tr>
             <tr>
-              <td class="jp-word">積雪</td>
-              <td class="reading">せきせつ</td>
-              <td class="hanviet">tích tuyết</td>
-              <td class="meaning">lượng tuyết tích tụ, độ dày tuyết</td>
+              <td class="jp-word">仲介</td>
+              <td class="reading">ちゅうかい</td>
+              <td class="hanviet">trung giới</td>
+              <td class="meaning">làm trung gian, môi giới</td>
             </tr>
             <tr>
-              <td class="jp-word">凍結防止剤</td>
-              <td class="reading">とうけつぼうしざい</td>
-              <td class="hanviet">đông kết phòng chỉ tễ</td>
-              <td class="meaning">chất chống đóng băng (de-icer)</td>
+              <td class="jp-word">報復</td>
+              <td class="reading">ほうふく</td>
+              <td class="hanviet">báo phục</td>
+              <td class="meaning">trả thù, trả đũa</td>
             </tr>
             <tr>
-              <td class="jp-word">通行規制</td>
-              <td class="reading">つうこうきせい</td>
-              <td class="hanviet">thông hành quy chế</td>
-              <td class="meaning">hạn chế lưu thông</td>
+              <td class="jp-word">即座に</td>
+              <td class="reading">そくざに</td>
+              <td class="hanviet">tức tọa</td>
+              <td class="meaning">ngay lập tức, tức thì</td>
             </tr>
             <tr>
-              <td class="jp-word">みぞれ</td>
-              <td class="reading">みぞれ</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">mưa tuyết (sleet)</td>
+              <td class="jp-word">不透明</td>
+              <td class="reading">ふとうめい</td>
+              <td class="hanviet">bất thấu minh</td>
+              <td class="meaning">không rõ ràng, bất định, mờ đục</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～を否定できない</strong> — không thể phủ nhận khả năng ~
+            <strong>～をめぐり</strong> — xung quanh ~, liên quan đến ~
             <div class="example">
-              <span class="jp">東京都心での積雪も否定できない状況だ。</span>
-              <span class="vi">Đây là tình huống mà khả năng tuyết rơi ở trung tâm Tokyo cũng không thể phủ nhận.</span>
+              <span class="jp">ロシアのウクライナ侵攻をめぐり、停戦が発効した。</span>
+              <span class="vi">Lệnh ngừng bắn liên quan đến cuộc xâm lược Ukraine của Nga đã có hiệu lực.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に続く</strong> — tiếp theo sau ~, kế tiếp ~
+            <div class="example">
+              <span class="jp">イースターやロシアの戦勝記念日に続く3度目の停戦合意となった。</span>
+              <span class="vi">Trở thành thỏa thuận ngừng bắn lần thứ ba tiếp theo sau Lễ Phục Sinh và Ngày Chiến thắng của Nga.</span>
             </div>
           </div>
         </div>
@@ -889,23 +927,23 @@
 <section id="japan-tech" class="digest-section">
   <h2 class="section-title">🇯🇵 Tech / AI in Japanese</h2>
 
-  <!-- B1 -->
+  <!-- B1: Claude Code 12 uses -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">B1</span>テスト設計エージェントにフィードバックループを実装――「同じミス」を繰り返さないAIテスト基盤の構築</h3>
+      <h3><span class="news-no">B1</span>Claude Code開発者が「今の私の使い方」12選を公開——「1年前とは大きく変わった」</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          Zennに掲載された技術記事では、AIがテスト設計を行うエージェントに対し、過去に犯したミスを「学習」させるフィードバックループの設計と実装が詳しく解説されている。著者はClaude APIを使ってテストケースを自動生成するエージェントを構築し、その実行結果をベクトルDBに蓄積することで、類似の失敗パターンを事前に検出できる仕組みを実現した。重要なのは、エージェントが毎回同じ観点で同じテストを生成してしまう「認知的固定化」の問題を、ランダム性の注入とコンテキスト・ウィンドウの管理で解消している点だ。このアプローチはCI/CDパイプラインへの統合も念頭に置かれており、GitHubのPR作成をトリガーとした自動検証フローが付録として示されている。QAプロセスへのAIエージェント活用を検討しているチームにとって実践的な参考資料となる。
+          Anthropicで Claude Code の開発を担うボリス・チェルニー氏が23日（現地時間）、X（旧Twitter）に自身の最新の使い方12項目を投稿した。同氏は2026年1月にも同様の内容を発信しており、「今の使い方は1年前とは全く違う」とその変化を強調している。記事によると、チェルニー氏は現在、作業の95％を Claude Code の「Projects」機能内で行っている。Projects は複数の作業セッションを一つの画面で管理でき、エージェント間の調整を人間が担う必要がない点が利点だという。また、ローカルではなくクラウドでエージェントを実行すること、コードのレビューや確認を人間ではなく別のエージェントに任せるパターン、そして「自動モード（auto mode）」でエージェントに自律的な判断をさせることも推奨されている。同氏自身は Claude Code がAnthropicの全社コードの95%以上を書いていることも別の投稿で明らかにしており、ソフトウェア開発の実践が急速に変化していることを示している。
         </p>
         <div class="translation-vi">
-          Một bài viết kỹ thuật trên Zenn giải thích chi tiết về thiết kế và triển khai feedback loop để "dạy" agent thiết kế test học từ những lỗi đã phạm trong quá khứ. Tác giả đã xây dựng agent tự động tạo test case sử dụng Claude API, và tích lũy kết quả thực thi vào vector DB để phát hiện trước các mẫu lỗi tương tự. Điểm quan trọng là vấn đề "nhận thức cứng nhắc" khi agent cứ tạo cùng một test với cùng góc nhìn đã được giải quyết bằng cách bơm tính ngẫu nhiên và quản lý context window. Cách tiếp cận này cũng được thiết kế để tích hợp vào CI/CD pipeline, với luồng xác minh tự động trigger khi tạo PR trên GitHub được đính kèm như phụ lục. Đây là tài liệu tham khảo thực tế cho các team đang cân nhắc ứng dụng AI agent vào quy trình QA.
+          Boris Cherny, kỹ sư phát triển Claude Code tại Anthropic, ngày 23 đã đăng lên X (Twitter) 12 cách sử dụng Claude Code của mình hiện tại. Ông đã từng đăng bài tương tự vào tháng 1 năm 2026 và nhấn mạnh "cách sử dụng hiện tại khác hoàn toàn so với một năm trước." Theo bài viết, hiện tại ông thực hiện 95% công việc trong tính năng "Projects" của Claude Code - một tính năng cho phép quản lý nhiều phiên làm việc trong một màn hình duy nhất mà không cần con người điều phối giữa các agent. Ông cũng khuyến nghị chạy agent trên cloud thay vì local, giao việc review code cho agent khác thay vì con người, và sử dụng "auto mode" để agent tự đưa ra quyết định tự trị. Trong một bài đăng khác, ông tiết lộ rằng Claude Code hiện viết hơn 95% toàn bộ code tại Anthropic.
         </div>
         <div class="source">
-          出典: Zenn · 2026-12-23 12:00 JST · 19 likes ·
-          <a href="https://zenn.dev/edash_tech_blog/articles/pulasqaaa-006" target="_blank">原文を読む →</a>
+          出典: ITmedia AI+ · 2026-12-24 09:40 JST ·
+          <a href="https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -914,142 +952,58 @@
           <h4>📘 語彙 (技術日本語)</h4>
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
-            <tr>
-              <td class="jp-word">フィードバックループ</td>
-              <td class="reading">ふぃーどばっくるーぷ</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">vòng lặp phản hồi (feedback loop)</td>
-            </tr>
-            <tr>
-              <td class="jp-word">蓄積</td>
-              <td class="reading">ちくせき</td>
-              <td class="hanviet">súc tích</td>
-              <td class="meaning">tích lũy, lưu trữ dần dần</td>
-            </tr>
-            <tr>
-              <td class="jp-word">検出</td>
-              <td class="reading">けんしゅつ</td>
-              <td class="hanviet">kiểm xuất</td>
-              <td class="meaning">phát hiện, detect</td>
-            </tr>
-            <tr>
-              <td class="jp-word">認知的固定化</td>
-              <td class="reading">にんちてきこていか</td>
-              <td class="hanviet">nhận tri đích cố định hóa</td>
-              <td class="meaning">nhận thức cứng nhắc (cognitive fixation)</td>
-            </tr>
-            <tr>
-              <td class="jp-word">注入</td>
-              <td class="reading">ちゅうにゅう</td>
-              <td class="hanviet">chú nhập</td>
-              <td class="meaning">bơm vào, inject</td>
-            </tr>
-            <tr>
-              <td class="jp-word">付録</td>
-              <td class="reading">ふろく</td>
-              <td class="hanviet">phụ lục</td>
-              <td class="meaning">phần phụ lục, appendix</td>
-            </tr>
-          </table>
-        </div>
-        <div class="edu-block">
-          <h4>📗 文法</h4>
-          <div class="grammar-item">
-            <strong>～を念頭に置く</strong> — ghi nhớ trong đầu, để ý đến ~
-            <div class="example">
-              <span class="jp">CI/CDパイプラインへの統合も念頭に置かれている。</span>
-              <span class="vi">Việc tích hợp vào CI/CD pipeline cũng được ghi nhớ trong đầu.</span>
-            </div>
-          </div>
-          <div class="grammar-item">
-            <strong>～にとって実践的な参考資料となる</strong> — là tài liệu tham khảo thực tế cho ~
-            <div class="example">
-              <span class="jp">AIエージェント活用を検討しているチームにとって実践的な参考資料となる。</span>
-              <span class="vi">Đây là tài liệu tham khảo thực tế cho các team đang cân nhắc ứng dụng AI agent.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- B2 -->
-  <article class="news-card">
-    <div class="card-header">
-      <h3><span class="news-no">B2</span>脆弱性対応を自律的に行う「Security Factory」——AIエージェントがCVE検出から修正PRまで全自動で処理</h3>
-    </div>
-    <div class="card-body">
-      <div class="col col-left">
-        <div class="col-label">📰 本文 + 和越対訳</div>
-        <p class="content-text lang-ja">
-          医療系テック企業Ubieのエンジニアリングチームが、脆弱性対応を自律的に実行するAIエージェント基盤「Security Factory」の構築事例をZennで公開した。このシステムはCVEデータベースをポーリングして新たな脆弱性を検出すると、影響を受けるコンポーネントを特定し、修正パッチの適用可能性を自動で評価した上で、GitHubへのPRを自動作成する。エージェントオーケストレーションにはClaude Agent SDKを活用しており、各ステップで人間のレビューが必要かどうかをリスクスコアで判定する仕組みだ。記事ではFALSE POSITIVEの排除ロジックや、SLAに基づくエスカレーション設計についても詳しく説明されている。133のいいねを集めた高評価の実践記事で、セキュリティ自動化に取り組む開発チームに特に参考になる内容だ。
-        </p>
-        <div class="translation-vi">
-          Đội ngũ kỹ sư của công ty tech y tế Ubie đã công bố trên Zenn một case study xây dựng nền tảng AI agent "Security Factory" tự động xử lý ứng phó lỗ hổng bảo mật. Hệ thống này polling CVE database để phát hiện lỗ hổng mới, xác định component bị ảnh hưởng, tự động đánh giá khả năng áp dụng patch sửa lỗi, rồi tự động tạo PR trên GitHub. Agent orchestration sử dụng Claude Agent SDK, và có cơ chế xác định bằng risk score xem từng bước có cần review của con người hay không. Bài viết cũng giải thích chi tiết về logic loại trừ FALSE POSITIVE và thiết kế escalation dựa trên SLA. Đây là bài viết thực tế được đánh giá cao với 133 lượt thích, đặc biệt hữu ích cho các team phát triển đang tự động hóa bảo mật.
-        </div>
-        <div class="source">
-          出典: Zenn · 2026-12-21 11:19 JST · 133 likes ·
-          <a href="https://zenn.dev/ubie_dev/articles/38c9bbda6bac75" target="_blank">原文を読む →</a>
-        </div>
-      </div>
-      <div class="col col-right">
-        <div class="col-label">📚 語彙・文法解説</div>
-        <div class="edu-block">
-          <h4>📘 語彙 (技術日本語)</h4>
-          <table class="vocab">
-            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
-            <tr>
-              <td class="jp-word">脆弱性</td>
-              <td class="reading">ぜいじゃくせい</td>
-              <td class="hanviet">tễ nhược tính</td>
-              <td class="meaning">lỗ hổng bảo mật (vulnerability)</td>
-            </tr>
-            <tr>
-              <td class="jp-word">修正パッチ</td>
-              <td class="reading">しゅうせいぱっち</td>
-              <td class="hanviet">tu chính —</td>
-              <td class="meaning">bản vá sửa lỗi (fix patch)</td>
-            </tr>
-            <tr>
-              <td class="jp-word">オーケストレーション</td>
-              <td class="reading">おーけすとれーしょん</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">điều phối (orchestration)</td>
-            </tr>
-            <tr>
-              <td class="jp-word">エスカレーション</td>
-              <td class="reading">えすかれーしょん</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">leo thang, chuyển lên cấp trên (escalation)</td>
-            </tr>
             <tr>
               <td class="jp-word">自律的</td>
               <td class="reading">じりつてき</td>
               <td class="hanviet">tự luật đích</td>
-              <td class="meaning">tự động, tự chủ (autonomous)</td>
+              <td class="meaning">tự trị, tự động, autonomous</td>
             </tr>
             <tr>
-              <td class="jp-word">排除</td>
-              <td class="reading">はいじょ</td>
-              <td class="hanviet">bài trừ</td>
-              <td class="meaning">loại trừ, loại bỏ</td>
+              <td class="jp-word">調整</td>
+              <td class="reading">ちょうせい</td>
+              <td class="hanviet">điều chỉnh</td>
+              <td class="meaning">điều phối, hiệu chỉnh</td>
+            </tr>
+            <tr>
+              <td class="jp-word">実践</td>
+              <td class="reading">じっせん</td>
+              <td class="hanviet">thực tiễn</td>
+              <td class="meaning">thực hành, thực tiễn (practice)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">自動モード</td>
+              <td class="reading">じどうモード</td>
+              <td class="hanviet">tự động —</td>
+              <td class="meaning">auto mode (chế độ tự động)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">エージェント</td>
+              <td class="reading">—</td>
+              <td class="hanviet">—</td>
+              <td class="meaning">agent (AI agent, tác nhân AI)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">急速に</td>
+              <td class="reading">きゅうそくに</td>
+              <td class="hanviet">cấp tốc</td>
+              <td class="meaning">nhanh chóng, với tốc độ cao</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～上で</strong> — sau khi ~, trên cơ sở ~
+            <strong>～に任せる</strong> — giao phó cho ~, để ~ làm
             <div class="example">
-              <span class="jp">修正パッチの適用可能性を自動で評価した上で、PRを自動作成する。</span>
-              <span class="vi">Sau khi tự động đánh giá khả năng áp dụng patch, nó tự động tạo PR.</span>
+              <span class="jp">コードのレビューを別のエージェントに任せるパターンが推奨されている。</span>
+              <span class="vi">Pattern giao việc review code cho agent khác đang được khuyến nghị.</span>
             </div>
           </div>
           <div class="grammar-item">
-            <strong>かどうかを判定する</strong> — xác định xem ~ hay không
+            <strong>～明らかにする</strong> — làm rõ ~, tiết lộ ~
             <div class="example">
-              <span class="jp">人間のレビューが必要かどうかをリスクスコアで判定する。</span>
-              <span class="vi">Xác định bằng risk score xem có cần review của con người hay không.</span>
+              <span class="jp">Claude CodeがAnthropicの全社コードの95%以上を書いていることを明らかにした。</span>
+              <span class="vi">Tiết lộ rằng Claude Code đang viết hơn 95% toàn bộ code của Anthropic.</span>
             </div>
           </div>
         </div>
@@ -1057,23 +1011,23 @@
     </div>
   </article>
 
-  <!-- B3 -->
+  <!-- B2: Cloudflare AI cyber attack -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">B3</span>エージェント時代の新認証仕様「AAuth」を読む——OAuth 2.0の限界を超えたAIエージェント向けプロトコル</h3>
+      <h3><span class="news-no">B2</span>CloudflareがAIサイバー攻撃の急増を警告——12月のインシデント対応依頼が3000%増</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 本文 + 和越対訳</div>
         <p class="content-text lang-ja">
-          Zennに投稿された解説記事では、AIエージェントが他のサービスや資源にアクセスする際に使う新しい認証・認可プロトコル「AAuth」の仕様が丁寧に読み解かれている。従来のOAuth 2.0はユーザーが直接操作することを前提に設計されており、自律的に動くエージェントがlong-runningなタスクを実行する際にはセッション管理や権限委譲の面で課題があった。AAuthはエージェント固有のアイデンティティ管理、コンテキスト継承、スコープのダイナミックな調整などを仕様に盛り込んでいる。著者はPython実装のサンプルコードを交えながら、既存のOAuth環境との互換性や移行コストについても考察している。MCPを通じて複数のサービスを横断して作業するエージェントが普及するにつれ、このような標準化プロトコルの重要性は高まる一方だ。
+          米Cloudflareは12月22日（現地時間）、AIを活用したサイバー攻撃の実態と対策を公式ブログで発表した。同社のインシデント対応チーム「REACT」への依頼件数は、12月1日以降で3000%増加したという。攻撃には、偵察から侵入までをAIエージェントが自動実行する攻撃フレームワーク「ARTEX」が使われており、オープンソースの侵入テストツールが悪用された形だ。開発者は10月8日に公開を取りやめたが、関連リポジトリは既に1万2000件を超えている。狙われやすい標的は開発・テスト用の公開サイトで、本番環境の認証情報が残りがちな点が脆弱性になっている。実際の侵害事例では、読み取り専用トークン1つから約10時間で28GB超のデータが盗まれた。対策として、公開サイトの定期的な棚卸し、社内サービスへの認証強化、トークン単位のアクセス回数制限などが推奨され、自律型WAF「Autonomous WAF」のエンタープライズ向けクローズドβも発表された。
         </p>
         <div class="translation-vi">
-          Một bài giải thích trên Zenn phân tích tỉ mỉ spec của "AAuth" - giao thức xác thực/phân quyền mới dành cho AI agent khi truy cập các dịch vụ và tài nguyên khác. OAuth 2.0 truyền thống được thiết kế giả định người dùng thao tác trực tiếp, và có vấn đề về quản lý session và ủy quyền khi agent hoạt động tự chủ thực hiện long-running task. AAuth tích hợp vào spec quản lý identity riêng cho agent, kế thừa context, điều chỉnh scope động và nhiều tính năng khác. Tác giả cũng xem xét khả năng tương thích với môi trường OAuth hiện có và chi phí migration, kèm theo code mẫu Python. Khi agent làm việc xuyên nhiều dịch vụ qua MCP trở nên phổ biến, tầm quan trọng của các giao thức chuẩn hóa như thế này ngày càng tăng.
+          Cloudflare ngày 22/12 (giờ địa phương) đã công bố báo cáo về thực trạng và biện pháp đối phó với các cuộc tấn công mạng sử dụng AI. Số lượng yêu cầu hỗ trợ ứng phó sự cố gửi đến đội "REACT" của công ty đã tăng 3000% kể từ ngày 1/12. Kẻ tấn công sử dụng framework tấn công "ARTEX" cho phép AI agent tự động thực hiện toàn bộ từ trinh sát đến xâm nhập - đây là sự lợi dụng các công cụ penetration testing mã nguồn mở. Nhà phát triển đã ngừng public từ ngày 8/10 nhưng repository liên quan đã vượt 12,000. Mục tiêu dễ bị tấn công là các site dev/test công khai thường để lại credentials môi trường production. Trong một vụ thực tế, chỉ từ một read-only token, hơn 28GB dữ liệu đã bị đánh cắp trong khoảng 10 giờ.
         </div>
         <div class="source">
-          出典: Zenn · 2026-12-23 06:30 JST · 9 likes ·
-          <a href="https://zenn.dev/manaty226/articles/20261223_aauth" target="_blank">原文を読む →</a>
+          出典: ITmedia NEWS · 2026-12-24 09:23 JST ·
+          <a href="https://www.itmedia.co.jp/news/article/2612/24/2000004362/" target="_blank">原文を読む →</a>
         </div>
       </div>
       <div class="col col-right">
@@ -1083,57 +1037,141 @@
           <table class="vocab">
             <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
             <tr>
-              <td class="jp-word">認証</td>
-              <td class="reading">にんしょう</td>
-              <td class="hanviet">nhận chứng</td>
-              <td class="meaning">xác thực danh tính (authentication)</td>
+              <td class="jp-word">偵察</td>
+              <td class="reading">ていさつ</td>
+              <td class="hanviet">trinh sát</td>
+              <td class="meaning">trinh sát, reconnaissance</td>
             </tr>
             <tr>
-              <td class="jp-word">認可</td>
-              <td class="reading">にんか</td>
-              <td class="hanviet">nhận khả</td>
-              <td class="meaning">phân quyền truy cập (authorization)</td>
+              <td class="jp-word">脆弱性</td>
+              <td class="reading">ぜいじゃくせい</td>
+              <td class="hanviet">tuy nhược tính</td>
+              <td class="meaning">lỗ hổng bảo mật, vulnerability</td>
             </tr>
             <tr>
-              <td class="jp-word">権限委譲</td>
-              <td class="reading">けんげんいじょう</td>
-              <td class="hanviet">quyền hạn ủy nhượng</td>
-              <td class="meaning">ủy quyền, delegation of authority</td>
+              <td class="jp-word">認証情報</td>
+              <td class="reading">にんしょうじょうほう</td>
+              <td class="hanviet">nhận chứng thông tin</td>
+              <td class="meaning">thông tin xác thực, credentials</td>
             </tr>
             <tr>
-              <td class="jp-word">互換性</td>
-              <td class="reading">ごかんせい</td>
-              <td class="hanviet">hỗ hoán tính</td>
-              <td class="meaning">tính tương thích (compatibility)</td>
+              <td class="jp-word">侵害</td>
+              <td class="reading">しんがい</td>
+              <td class="hanviet">xâm hại</td>
+              <td class="meaning">vi phạm, xâm phạm (breach)</td>
             </tr>
             <tr>
-              <td class="jp-word">標準化</td>
-              <td class="reading">ひょうじゅんか</td>
-              <td class="hanviet">tiêu chuẩn hóa</td>
-              <td class="meaning">chuẩn hóa, standardization</td>
+              <td class="jp-word">棚卸し</td>
+              <td class="reading">たなおろし</td>
+              <td class="hanviet">bằng hạ</td>
+              <td class="meaning">kiểm kê, inventory (kiểm tra định kỳ)</td>
             </tr>
             <tr>
-              <td class="jp-word">盛り込む</td>
-              <td class="reading">もりこむ</td>
-              <td class="hanviet">—</td>
-              <td class="meaning">tích hợp vào, đưa vào (spec)</td>
+              <td class="jp-word">自律型</td>
+              <td class="reading">じりつがた</td>
+              <td class="hanviet">tự luật hình</td>
+              <td class="meaning">dạng tự trị, autonomous type</td>
             </tr>
           </table>
         </div>
         <div class="edu-block">
           <h4>📗 文法</h4>
           <div class="grammar-item">
-            <strong>～を前提に設計される</strong> — được thiết kế với giả định ~
+            <strong>～がちな</strong> — hay ~, dễ có xu hướng ~
             <div class="example">
-              <span class="jp">OAuth 2.0はユーザーが直接操作することを前提に設計されている。</span>
-              <span class="vi">OAuth 2.0 được thiết kế với giả định người dùng thao tác trực tiếp.</span>
+              <span class="jp">本番環境の認証情報が残りがちな点が脆弱性になっている。</span>
+              <span class="vi">Điểm hay để lại credentials môi trường production đang trở thành lỗ hổng.</span>
             </div>
           </div>
           <div class="grammar-item">
-            <strong>～につれて</strong> — theo đà ~, khi ~ thì ~
+            <strong>～形だ</strong> — có dạng ~, theo kiểu ~, bản chất là ~
             <div class="example">
-              <span class="jp">エージェントが普及するにつれて、標準化の重要性は高まる。</span>
-              <span class="vi">Khi agent trở nên phổ biến, tầm quan trọng của chuẩn hóa ngày càng tăng.</span>
+              <span class="jp">オープンソースの侵入テストツールが悪用された形だ。</span>
+              <span class="vi">Thực chất là công cụ penetration testing mã nguồn mở đã bị lợi dụng.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B3: 日経225 AIエージェント本番運用18社 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B3</span>日経225企業でAIエージェント本番運用はわずか18社——「チャット活用止まり」の実態</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          「AIエージェントナビ」が発表した「日経225企業のAI活用実態調査2026」によると、日経平均構成225社のうち、AIエージェントを本番環境で運用している企業はわずか18社（全体の約8%）にとどまることが明らかになった。試験中・計画中を含めても50社に過ぎない。一方、生成AIを何らかの形で本番運用している企業は149社（66%）に上り、利用場面は「情報検索・調査」（38%）、「文書作成」（32%）、「データ分析・予測」（20%）の順となっている。本番運用18社の内訳は製造業が9社で最多であり、金融・商社が生成AI導入では先行しているにもかかわらず、AIエージェントでは製造業が先行するという逆転現象が見られた。また、18社のうち12社はTOPIX100非構成企業であり、大企業より中堅・中小企業がAIエージェントの実用化で先行している様子も浮かび上がっている。
+        </p>
+        <div class="translation-vi">
+          Theo khảo sát "Thực trạng ứng dụng AI tại các doanh nghiệp Nikkei 225 năm 2026" do "AI Agent Navi" công bố, chỉ 18 doanh nghiệp (khoảng 8%) trong số 225 công ty cấu thành Nikkei 225 đang vận hành AI agent trong môi trường production thực tế. Kể cả đang thử nghiệm và có kế hoạch cũng chỉ dừng lại ở 50 công ty. Trong khi đó, 149 công ty (66%) đang sử dụng AI tạo sinh theo một hình thức nào đó, chủ yếu cho "tìm kiếm thông tin/nghiên cứu" (38%), "soạn thảo tài liệu" (32%), "phân tích dữ liệu/dự đoán" (20%). Đáng chú ý là trong 18 công ty vận hành AI agent thực tế, ngành chế tạo dẫn đầu với 9 công ty - một hiện tượng đảo ngược so với ngành tài chính và thương mại vốn đi đầu trong triển khai AI tạo sinh.
+        </div>
+        <div class="source">
+          出典: キーマンズネット (ITmedia) · 2026-12-24 07:00 JST ·
+          <a href="https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙 (技術日本語)</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr>
+              <td class="jp-word">本番運用</td>
+              <td class="reading">ほんばんうんよう</td>
+              <td class="hanviet">bản phiên vận dụng</td>
+              <td class="meaning">vận hành production, chạy thực tế</td>
+            </tr>
+            <tr>
+              <td class="jp-word">実態調査</td>
+              <td class="reading">じったいちょうさ</td>
+              <td class="hanviet">thực thái điều tra</td>
+              <td class="meaning">khảo sát thực trạng</td>
+            </tr>
+            <tr>
+              <td class="jp-word">先行</td>
+              <td class="reading">せんこう</td>
+              <td class="hanviet">tiên hành</td>
+              <td class="meaning">đi trước, dẫn đầu</td>
+            </tr>
+            <tr>
+              <td class="jp-word">逆転現象</td>
+              <td class="reading">ぎゃくてんげんしょう</td>
+              <td class="hanviet">nghịch chuyển hiện tượng</td>
+              <td class="meaning">hiện tượng đảo ngược</td>
+            </tr>
+            <tr>
+              <td class="jp-word">中堅企業</td>
+              <td class="reading">ちゅうけんきぎょう</td>
+              <td class="hanviet">trung kiên xí nghiệp</td>
+              <td class="meaning">doanh nghiệp vừa (mid-size company)</td>
+            </tr>
+            <tr>
+              <td class="jp-word">実用化</td>
+              <td class="reading">じつようか</td>
+              <td class="hanviet">thực dụng hóa</td>
+              <td class="meaning">thực dụng hóa, đưa vào ứng dụng thực tế</td>
+            </tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～にとどまる</strong> — chỉ dừng lại ở ~, chỉ có ~
+            <div class="example">
+              <span class="jp">AIエージェントを本番運用している企業はわずか18社にとどまる。</span>
+              <span class="vi">Doanh nghiệp vận hành AI agent thực tế chỉ dừng lại ở con số 18 công ty.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～が浮かび上がる</strong> — nổi lên, hiện ra, trở nên rõ ràng
+            <div class="example">
+              <span class="jp">中堅・中小企業が先行している様子が浮かび上がっている。</span>
+              <span class="vi">Hình ảnh doanh nghiệp vừa và nhỏ đang đi trước đang nổi lên.</span>
             </div>
           </div>
         </div>
@@ -1147,57 +1185,57 @@
 <section id="global-tech" class="digest-section">
   <h2 class="section-title">🌐 Global Tech / AI (English)</h2>
 
-  <!-- C1 -->
+  <!-- C1: Software Singularity - Boris Cherny -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">C1</span>Claude Opus 5.6 and Claude Sonnet 5.6 Now Available in GitHub Copilot</h3>
+      <h3><span class="news-no">C1</span>"We Are Entering the Software Singularity" — Boris Cherny, Creator of Claude Code</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 Article (English)</div>
         <p class="content-text lang-en">
-          GitHub has announced that Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic's latest model releases from December 21 — are now available as model options within GitHub Copilot. Developers using Copilot can select either model from the model picker in VS Code, Visual Studio, JetBrains IDEs, and GitHub.com chat. Claude Opus 5.6 is positioned as the highest-capability option for complex reasoning, multi-file refactors, and architectural planning tasks, while Sonnet 5.6 offers a faster, more cost-efficient path for everyday coding assistance. This follows the broader rollout of multi-model support in Copilot, which already includes GPT-4o, o3, and Gemini 2.5 Pro. The integration means GitHub Copilot subscribers can now leverage Anthropic's most recent models without leaving their IDE. The changelog entry also coincides with the deprecation of several older Copilot models on December 18, pushing users toward the latest offerings.
+          Boris Cherny, the engineer at Anthropic who created Claude Code, published a landmark post arguing that software development has entered a third historical era he calls "the software singularity." The first era was machine code; the second was high-level languages that abstracted away hardware. The third era is prompting AI — where friction between intent and working software has collapsed again. Cherny reports that Claude now writes nearly all of Anthropic's merged production code, and that the output of one engineer today roughly equals what 10 to 100 engineers produced a couple of years ago. Work that previously required hundreds of engineers and years can now be done by a few people in months. The bottleneck in software development has fundamentally shifted: it is no longer coding ability, but the capacity to articulate product problems clearly, make system design decisions, and verify correctness. Long-term roadmaps have given way to short, rapid iteration cycles. He defines the singularity not as machines smarter than humans, but as the point where software is faster to build than to plan — a threshold he believes has already been crossed.
         </p>
         <div class="impact-row">
           <span class="impact-badge high">🔴 HIGH IMPACT</span>
-          <span class="impact-text">Claude Opus/Sonnet 5.6 now directly accessible in GitHub Copilot — no separate API key needed</span>
+          <span class="impact-text">Reframes the role of software engineers from coders to system designers and verifiers</span>
         </div>
         <div class="source">
-          Source: GitHub Changelog · 2026-12-21 · GitHub Engineering ·
-          <a href="https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot" target="_blank">Read original →</a>
+          Source: Boris Cherny's blog (borischerny.com) · 2026-12-21 · Author: Boris Cherny (Anthropic) ·
+          <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html" target="_blank">Read original →</a>
         </div>
       </div>
       <div class="col col-right">
         <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
         <div class="translation-vi">
-          GitHub thông báo rằng Claude Opus 5.6 và Claude Sonnet 5.6 — phiên bản model mới nhất của Anthropic ra mắt ngày 21/12 — đã có mặt dưới dạng tùy chọn model trong GitHub Copilot. Các developer sử dụng Copilot có thể chọn model từ model picker trong VS Code, Visual Studio, JetBrains IDE và GitHub.com chat. Claude Opus 5.6 được định vị là tùy chọn có năng lực cao nhất cho các tác vụ suy luận phức tạp, refactor nhiều file và lập kế hoạch kiến trúc, trong khi Sonnet 5.6 cung cấp con đường nhanh hơn, hiệu quả chi phí hơn cho hỗ trợ coding hàng ngày. Điều này tiếp nối việc triển khai rộng rãi hỗ trợ đa model trong Copilot, vốn đã bao gồm GPT-4o, o3 và Gemini 2.5 Pro. Việc tích hợp có nghĩa là người dùng GitHub Copilot có thể tận dụng các model mới nhất của Anthropic mà không cần rời IDE. Entry changelog này cũng trùng với việc deprecated một số model Copilot cũ hơn vào ngày 18/12, đẩy người dùng về phía các model mới nhất.
+          Boris Cherny, kỹ sư tại Anthropic và là người tạo ra Claude Code, đã công bố một bài viết quan trọng lập luận rằng phát triển phần mềm đã bước vào kỷ nguyên thứ ba mà ông gọi là "kỳ dị phần mềm" (software singularity). Kỷ nguyên đầu là mã máy; kỷ nguyên hai là ngôn ngữ lập trình bậc cao trừu tượng hóa phần cứng. Kỷ nguyên ba là prompting AI — nơi ma sát giữa ý định và phần mềm hoạt động đã sụp đổ một lần nữa. Cherny cho biết Claude hiện viết gần như toàn bộ code production được merge tại Anthropic, và sản lượng của một kỹ sư ngày nay tương đương với 10 đến 100 kỹ sư vài năm trước. Công việc trước đây cần hàng trăm kỹ sư và nhiều năm, giờ chỉ cần vài người trong vài tháng. Nút cổ chai trong phát triển phần mềm đã dịch chuyển căn bản: không còn là khả năng code, mà là khả năng mô tả rõ ràng vấn đề sản phẩm, đưa ra quyết định thiết kế hệ thống và xác minh tính đúng đắn. Ông định nghĩa kỳ dị là điểm mà phần mềm xây nhanh hơn tốc độ lập kế hoạch — một ngưỡng ông tin rằng đã được vượt qua.
         </div>
         <div class="impact-note">
-          Nếu bạn đang dùng GitHub Copilot, hãy kiểm tra model picker ngay — Claude Opus 5.6 có thể phù hợp cho các task refactor phức tạp hơn là dùng mặc định. Không cần API key Anthropic riêng, billing đi qua Copilot subscription.
+          Với SE/Cloud Engineer: vai trò của lập trình viên đang chuyển từ "người viết code" sang "người thiết kế hệ thống và xác minh." Kỹ năng quan trọng nhất tương lai là: articulate requirements rõ ràng, system design, và verification — không còn là tốc độ code.
         </div>
         <div class="edu-block">
           <h4>📖 Thuật ngữ khó</h4>
           <table class="term-table">
             <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
             <tr>
-              <td class="term-en">Model picker</td>
-              <td class="term-pron">/ˈmɒdəl ˈpɪkər/</td>
-              <td class="term-explain">UI cho phép chọn model AI muốn sử dụng trong IDE, thường là dropdown hoặc command palette</td>
+              <td class="term-en">Software Singularity</td>
+              <td class="term-pron">/ˈsɒftweər ˌsɪŋgjʊˈlærɪti/</td>
+              <td class="term-explain">Điểm kỳ dị phần mềm — điểm mà phần mềm có thể được xây dựng nhanh hơn tốc độ lập kế hoạch, tương tự "Singularity" trong AI chỉ AI vượt trí tuệ người.</td>
             </tr>
             <tr>
-              <td class="term-en">Multi-file refactor</td>
-              <td class="term-pron">/ˈmʌltiˌfaɪl ˈriːfæktər/</td>
-              <td class="term-explain">Tái cấu trúc code ảnh hưởng đến nhiều file cùng lúc — đòi hỏi model hiểu toàn bộ codebase, không chỉ file hiện tại</td>
+              <td class="term-en">Friction</td>
+              <td class="term-pron">/ˈfrɪkʃən/</td>
+              <td class="term-explain">Trong ngữ cảnh này: "ma sát" = khoảng cách/khó khăn giữa ý định của developer và sản phẩm hoàn chỉnh. Friction thấp = ý tưởng → code nhanh hơn.</td>
             </tr>
             <tr>
-              <td class="term-en">Deprecation</td>
-              <td class="term-pron">/ˌdeprɪˈkeɪʃn/</td>
-              <td class="term-explain">Quy trình ngừng hỗ trợ một tính năng/API/model, thường có thông báo trước để người dùng di chuyển sang phiên bản mới hơn</td>
+              <td class="term-en">Verification</td>
+              <td class="term-pron">/ˌverɪfɪˈkeɪʃən/</td>
+              <td class="term-explain">Xác minh tính đúng đắn — quá trình kiểm tra code/hệ thống có hoạt động đúng như mong muốn. Cherny cho rằng đây sẽ là kỹ năng quan trọng nhất của SE tương lai.</td>
             </tr>
             <tr>
-              <td class="term-en">Copilot subscriber</td>
-              <td class="term-pron">/ˈsʌbskraɪbər/</td>
-              <td class="term-explain">Người dùng có subscription GitHub Copilot — Individual ($10/tháng), Business ($19/user/tháng), hoặc Enterprise</td>
+              <td class="term-en">Bottleneck</td>
+              <td class="term-pron">/ˈbɒtəlnek/</td>
+              <td class="term-explain">Nút cổ chai — điểm hạn chế throughput của toàn hệ thống. Trước: coding. Sau kỷ nguyên AI: articulating requirements và verification.</td>
             </tr>
           </table>
         </div>
@@ -1205,57 +1243,57 @@
     </div>
   </article>
 
-  <!-- C2 -->
+  <!-- C2: Firecracker vs gVisor -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">C2</span>Simon Willison Releases llm-anthropic 0.32 — Full Support for Claude 5.6 Models with Extended Thinking and PDF Vision</h3>
+      <h3><span class="news-no">C2</span>Firecracker vs. gVisor for AI Agent Sandboxes — When to Use Each Runtime</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 Article (English)</div>
         <p class="content-text lang-en">
-          Simon Willison, maintainer of the popular <code>llm</code> CLI tool, released version 0.32 of the <code>llm-anthropic</code> plugin, which adds complete support for the newly released Claude Opus 5.6 and Sonnet 5.6 models. The update includes several notable additions beyond just model aliases: extended thinking mode is now accessible via a <code>--option thinking_budget_tokens N</code> flag, allowing users to allocate up to 32,000 tokens of internal reasoning time before the model generates its response. PDF vision input was also added, enabling direct file attachment of PDFs for analysis without first converting to images. Willison notes in his blog post that these models represent the first time Anthropic has shipped models with full 3D spatial reasoning — a capability useful for analyzing architectural diagrams, circuit board layouts, and geographic maps. The <code>llm</code> ecosystem, which now supports over 40 model providers through plugins, makes this accessible to any Python developer or CLI user who wants to experiment with the latest models without writing API boilerplate code.
+          E2B, the developer sandbox infrastructure company, published a detailed comparison of Firecracker and gVisor — the two dominant isolation technologies for running AI agent code securely. Firecracker is a Rust-based virtual machine monitor (VMM) that uses KVM to give each sandbox its own Linux kernel, providing strong isolation suited for agents that need Docker, Docker Compose, or arbitrary kernel features. gVisor is a user-space kernel written in Go that intercepts system calls without spawning a full VM, making it lighter but limited to supported syscalls. E2B recommends Firecracker for AI agents with dynamic toolchains, since it handles changing software stacks cleanly. gVisor is better for fixed and tested toolchains, Kubernetes RuntimeClass deployments, cloud VMs without KVM support, and production NVIDIA GPU workloads via nvproxy. The article covers security models, 2026 vulnerability disclosures for both runtimes, and startup and memory measurement differences. Both technologies are increasingly central to production AI agent infrastructure as enterprises deploy long-running autonomous agents at scale.
         </p>
         <div class="impact-row">
-          <span class="impact-badge medium">🟠 MEDIUM</span>
-          <span class="impact-text">llm CLI users get Claude 5.6 with extended thinking and PDF vision — useful for scripting complex analysis pipelines</span>
+          <span class="impact-badge medium">🟠 MEDIUM IMPACT</span>
+          <span class="impact-text">Essential reading for teams deploying AI agents in production — directly affects sandbox selection</span>
         </div>
         <div class="source">
-          Source: Simon Willison's Weblog · 2026-12-22 · Author: Simon Willison ·
-          <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" target="_blank">Read original →</a>
+          Source: E2B blog (e2b.dev) · 2026-12-17 · Author: E2B Engineering ·
+          <a href="https://e2b.dev/blog/firecracker-vs-gvisor-for-ai-agent-sandboxes" target="_blank">Read original →</a>
         </div>
       </div>
       <div class="col col-right">
         <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
         <div class="translation-vi">
-          Simon Willison, người duy trì CLI tool phổ biến <code>llm</code>, đã phát hành phiên bản 0.32 của plugin <code>llm-anthropic</code>, bổ sung hỗ trợ đầy đủ cho các model Claude Opus 5.6 và Sonnet 5.6 vừa được ra mắt. Bản cập nhật bao gồm một số tính năng đáng chú ý ngoài việc chỉ thêm model alias: extended thinking mode giờ có thể truy cập qua flag <code>--option thinking_budget_tokens N</code>, cho phép phân bổ tối đa 32,000 token thời gian suy luận nội bộ trước khi model tạo ra phản hồi. Input PDF vision cũng được thêm vào, cho phép đính kèm trực tiếp file PDF để phân tích mà không cần chuyển đổi sang ảnh trước. Willison ghi chú trong blog rằng đây là lần đầu tiên Anthropic ra mắt model với khả năng suy luận không gian 3D đầy đủ — một khả năng hữu ích để phân tích sơ đồ kiến trúc, layout bảng mạch và bản đồ địa lý. Hệ sinh thái <code>llm</code>, hiện hỗ trợ hơn 40 provider model qua plugin, giúp bất kỳ Python developer hay CLI user nào có thể thử nghiệm các model mới nhất mà không cần viết boilerplate code API.
+          E2B, công ty hạ tầng sandbox cho developer, đã công bố so sánh chi tiết giữa Firecracker và gVisor — hai công nghệ cô lập hàng đầu để chạy code AI agent một cách bảo mật. Firecracker là VMM (Virtual Machine Monitor) viết bằng Rust, dùng KVM để cấp cho mỗi sandbox một Linux kernel riêng — cô lập mạnh, phù hợp cho agent cần Docker, Docker Compose, hoặc các tính năng kernel đặc biệt. gVisor là user-space kernel viết bằng Go, chặn system call mà không cần VM đầy đủ — nhẹ hơn nhưng bị giới hạn bởi các syscall được hỗ trợ. E2B khuyên dùng Firecracker cho agent AI có toolchain động (thay đổi thường xuyên), còn gVisor phù hợp cho toolchain cố định và đã kiểm thử, Kubernetes RuntimeClass, VM cloud không có KVM, và GPU workload NVIDIA production qua nvproxy. Bài viết cũng đề cập các lỗ hổng bảo mật được tiết lộ năm 2026 cho cả hai runtime và sự khác biệt trong đo lường startup time và memory.
         </div>
         <div class="impact-note">
-          Nếu bạn hay script analysis pipeline với <code>llm</code> CLI, nâng cấp lên 0.32 để thử extended thinking cho các prompt phức tạp. PDF vision đặc biệt hữu ích cho việc phân tích tài liệu kỹ thuật dạng PDF mà không qua bước convert.
+          Với team xây dựng AI agent infrastructure: lựa chọn Firecracker vs gVisor ảnh hưởng trực tiếp đến security model, startup latency, và khả năng hỗ trợ GPU. Nếu agent cần chạy code tùy ý → Firecracker. Nếu toolchain đã cố định và cần chạy trên K8s → gVisor.
         </div>
         <div class="edu-block">
           <h4>📖 Thuật ngữ khó</h4>
           <table class="term-table">
             <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
             <tr>
-              <td class="term-en">Extended thinking</td>
-              <td class="term-pron">/ɪkˈstendɪd ˈθɪŋkɪŋ/</td>
-              <td class="term-explain">Chế độ cho phép model suy luận nội bộ ("thinking") trước khi trả lời — tăng chất lượng cho bài toán phức tạp nhưng tốn thêm token</td>
+              <td class="term-en">VMM (Virtual Machine Monitor)</td>
+              <td class="term-pron">/ˌvɜːtʃuəl məˈʃiːn ˈmɒnɪtər/</td>
+              <td class="term-explain">Hypervisor — phần mềm quản lý và tạo VM. Firecracker là micro-VMM tối giản, chỉ tạo VM nhỏ gọn cho workload serverless/agent.</td>
             </tr>
             <tr>
-              <td class="term-en">Token budget</td>
-              <td class="term-pron">/ˈtoʊkən ˈbʌdʒɪt/</td>
-              <td class="term-explain">Giới hạn số token được phân bổ cho một tác vụ cụ thể — ở đây là giới hạn token dùng cho giai đoạn suy luận nội bộ của model</td>
+              <td class="term-en">KVM (Kernel-based Virtual Machine)</td>
+              <td class="term-pron">/keɪ viː em/</td>
+              <td class="term-explain">Công nghệ ảo hóa built-in trong Linux kernel. Firecracker dựa vào KVM để cô lập mỗi sandbox với kernel riêng.</td>
             </tr>
             <tr>
-              <td class="term-en">PDF vision</td>
-              <td class="term-pron">/ˌpiːdiːˈef ˈvɪʒən/</td>
-              <td class="term-explain">Khả năng model đọc và phân tích file PDF trực tiếp như dữ liệu hình ảnh, không cần chuyển đổi sang format khác trước</td>
+              <td class="term-en">syscall interception</td>
+              <td class="term-pron">/ˈsɪsˌkɔːl ˌɪntəˈsepʃən/</td>
+              <td class="term-explain">Kỹ thuật gVisor dùng: thay vì cho process gọi thẳng kernel host, gVisor đứng giữa và xử lý/kiểm tra từng system call — nhẹ hơn VM nhưng bảo mật hạn chế hơn.</td>
             </tr>
             <tr>
-              <td class="term-en">Plugin ecosystem</td>
-              <td class="term-pron">/ˈplʌɡɪn ˈiːkəʊˌsɪstəm/</td>
-              <td class="term-explain">Hệ sinh thái các plugin mở rộng tính năng của core tool — ở đây là các provider model có thể cài thêm cho llm CLI</td>
+              <td class="term-en">RuntimeClass</td>
+              <td class="term-pron">/ˈrʌntaɪm klɑːs/</td>
+              <td class="term-explain">Tính năng Kubernetes cho phép chỉ định container runtime (Docker, containerd, gVisor...) theo từng Pod. Cho phép mix Firecracker và gVisor trong cùng cluster.</td>
             </tr>
           </table>
         </div>
@@ -1263,62 +1301,57 @@
     </div>
   </article>
 
-  <!-- C3 -->
+  <!-- C3: Inference Engineering for Decision Models -->
   <article class="news-card">
     <div class="card-header">
-      <h3><span class="news-no">C3</span>Inferrax: Open-Source Rust + Metal LLM Engine Runs 95B MoE Model in Just 23 GiB RAM</h3>
+      <h3><span class="news-no">C3</span>Inference Engineering for Decision Models — Sub-100ms LLMs for Agent Routing</h3>
     </div>
     <div class="card-body">
       <div class="col col-left">
         <div class="col-label">📰 Article (English)</div>
         <p class="content-text lang-en">
-          A new open-source LLM inference engine called Inferrax has gained significant attention on Hacker News (263 points), claiming to run a 95-billion parameter Mixture-of-Experts model in only 23 GiB of unified memory on Apple Silicon Macs using Rust and Apple's Metal 4.1 compute shaders. The project, authored by Erfan Zare, achieves this memory efficiency through several techniques: aggressive sparse activation (only 10-15% of MoE expert weights are loaded at inference time), custom Metal compute kernels that bypass Apple's standard MLX framework overhead, and a novel block-sparse attention implementation that reduces the KV cache footprint by approximately 60% for long-context inputs. Benchmarks shared in the README show 48 tokens/second on an M4 Max MacBook Pro — competitive with cloud inference endpoints for many use cases. The significance extends beyond the raw numbers: running frontier-scale MoE models on consumer hardware democratizes local inference for researchers and developers who cannot or do not want to pay cloud inference costs. The project is currently in early alpha but has drawn contributions from several Apple ML engineers.
+          Baseten's Base Labs published a technical deep-dive into "decision models" — a new class of small LLMs designed specifically for agentic workflows. Unlike standard LLMs that generate text token-by-token, decision models take a state (text or image) plus a set of multiple-choice questions and return a probability distribution over choices in a single prefill pass with no decode phase. This makes latency targets of 30–100ms achievable. Use cases include model routing (deciding which LLM to call), web navigation (choosing which link to click), and high-volume data labeling. The architectures mix bidirectional attention blocks with causal attention layers, enabling the model to consider full context before answering. Because the state is processed once regardless of how many questions are batched, sending multiple questions in one request is significantly cheaper. However, bidirectional attention prevents KV cache reuse across requests. Baseten open-sourced five decision models ranging from 2B to 31B parameters, with single-H100 inference and practical autoscaling due to fast cold starts.
         </p>
         <div class="impact-row">
-          <span class="impact-badge medium">🟠 MEDIUM</span>
-          <span class="impact-text">95B MoE on Apple Silicon at 48 tok/s — local frontier-scale inference becomes practical for Mac users</span>
+          <span class="impact-badge medium">🟠 MEDIUM IMPACT</span>
+          <span class="impact-text">New model class for agent routing and navigation — sub-100ms inference opens new agentic patterns</span>
         </div>
         <div class="source">
-          Source: Hacker News / GitHub · 2026-12-23 · Author: Erfan Zare ·
-          <a href="https://github.com/erfanzar/inferrex" target="_blank">Read original →</a>
+          Source: Baseten blog (baseten.co) · 2026-12-23 · Author: Baseten Base Labs ·
+          <a href="https://baseten.co/blog/inference-engineering-for-decision-models" target="_blank">Read original →</a>
         </div>
       </div>
       <div class="col col-right">
         <div class="col-label">🇻🇳 Bản dịch + 📖 Giải thích thuật ngữ</div>
         <div class="translation-vi">
-          Một inference engine LLM open-source mới có tên Inferrax đã thu hút sự chú ý đáng kể trên Hacker News (263 điểm), tuyên bố chạy model Mixture-of-Experts 95 tỷ tham số trong chỉ 23 GiB bộ nhớ thống nhất trên Mac Apple Silicon sử dụng Rust và compute shader Metal 4.1 của Apple. Dự án, được tác giả Erfan Zare viết, đạt hiệu quả bộ nhớ này thông qua một số kỹ thuật: sparse activation tích cực (chỉ 10-15% trọng số expert MoE được nạp vào thời điểm inference), custom Metal compute kernel bỏ qua overhead của framework MLX chuẩn của Apple, và một triển khai block-sparse attention mới giúp giảm footprint KV cache khoảng 60% cho input context dài. Benchmark trong README cho thấy 48 token/giây trên M4 Max MacBook Pro — cạnh tranh được với cloud inference endpoint cho nhiều use case. Ý nghĩa vượt ra ngoài con số thuần túy: chạy model MoE tầm frontier trên phần cứng consumer làm cho local inference trở nên dân chủ hơn cho các researcher và developer không thể hoặc không muốn trả tiền cloud inference. Dự án hiện đang ở early alpha nhưng đã nhận được đóng góp từ một số kỹ sư ML của Apple.
+          Base Labs của Baseten công bố phân tích kỹ thuật chuyên sâu về "decision models" — một lớp LLM nhỏ được thiết kế đặc biệt cho agentic workflow. Không giống LLM thông thường sinh text từng token, decision model nhận state (text hoặc ảnh) cùng tập câu hỏi trắc nghiệm và trả về phân phối xác suất qua một lần prefill duy nhất mà không có decode phase. Điều này làm cho latency mục tiêu 30–100ms trở nên khả thi. Các use case bao gồm: model routing (quyết định gọi LLM nào), điều hướng web (chọn link nào để click), và gắn nhãn dữ liệu khối lượng lớn. Kiến trúc kết hợp các bidirectional attention block với causal attention layer, giúp model xem xét toàn bộ context trước khi trả lời. Vì state chỉ được xử lý một lần bất kể bao nhiêu câu hỏi được batch, việc gửi nhiều câu hỏi trong một request tiết kiệm chi phí đáng kể. Baseten đã open-source 5 decision model từ 2B đến 31B tham số.
         </div>
         <div class="impact-note">
-          Nếu bạn đang dùng Mac Apple Silicon và muốn chạy LLM lớn locally để giảm chi phí API, Inferrax đáng theo dõi. Dù còn alpha, 48 tok/s cho 95B MoE là một cột mốc đáng kể — đủ thực dụng cho coding assistant cá nhân hoặc batch inference nhỏ.
+          Với AI engineer xây dựng multi-agent system: decision models mở ra khả năng routing cực nhanh (&lt;100ms) giữa các agent/model mà không tốn kém. Đặc biệt hữu ích cho web navigation agent và model router trong pipeline phức tạp.
         </div>
         <div class="edu-block">
           <h4>📖 Thuật ngữ khó</h4>
           <table class="term-table">
             <tr><th>Thuật ngữ</th><th>Phiên âm</th><th>Giải thích</th></tr>
             <tr>
-              <td class="term-en">Mixture-of-Experts (MoE)</td>
-              <td class="term-pron">/ˈmɪkstʃər əv ˈekspɜːts/</td>
-              <td class="term-explain">Kiến trúc LLM sử dụng nhiều "expert" networks nhỏ, chỉ kích hoạt một phần tại mỗi token — cho phép model có tổng số tham số lớn nhưng compute thực tế nhỏ hơn</td>
+              <td class="term-en">Decision Model</td>
+              <td class="term-pron">/dɪˈsɪʒən ˈmɒdəl/</td>
+              <td class="term-explain">LLM nhỏ chuyên trả lời câu hỏi lựa chọn (multiple choice) với latency cực thấp, không sinh văn bản tự do. Dùng cho routing và điều hướng trong agent.</td>
             </tr>
             <tr>
-              <td class="term-en">Sparse activation</td>
-              <td class="term-pron">/spɑːrs ˌæktɪˈveɪʃn/</td>
-              <td class="term-explain">Kỹ thuật chỉ kích hoạt một tập con nhỏ các neuron/expert khi xử lý mỗi token thay vì toàn bộ network — giảm đáng kể memory và compute</td>
+              <td class="term-en">Prefill pass</td>
+              <td class="term-pron">/ˈpriːfɪl pɑːs/</td>
+              <td class="term-explain">Giai đoạn xử lý toàn bộ input prompt trong LLM. Decision model chỉ cần prefill (không cần decode) → nhanh hơn nhiều so với text generation.</td>
+            </tr>
+            <tr>
+              <td class="term-en">Bidirectional attention</td>
+              <td class="term-pron">/baɪdɪˈrekʃənəl əˈtenʃən/</td>
+              <td class="term-explain">Cơ chế attention cho phép token "nhìn" cả về trước lẫn sau trong sequence (như BERT). Khác với causal attention của GPT chỉ nhìn về trước. Cho phép model hiểu context đầy đủ hơn.</td>
             </tr>
             <tr>
               <td class="term-en">KV cache</td>
-              <td class="term-pron">/ˌkeɪˈviː kæʃ/</td>
-              <td class="term-explain">Key-Value cache lưu trữ kết quả tính toán attention từ các token trước đó để tái sử dụng — chiếm phần lớn VRAM khi context dài</td>
-            </tr>
-            <tr>
-              <td class="term-en">Unified memory</td>
-              <td class="term-pron">/ˈjuːnɪfaɪd ˈmeməri/</td>
-              <td class="term-explain">Kiến trúc bộ nhớ của Apple Silicon nơi CPU và GPU dùng chung một pool RAM — giúp truyền dữ liệu giữa CPU và GPU không cần copy, quan trọng cho LLM inference</td>
-            </tr>
-            <tr>
-              <td class="term-en">Metal compute shaders</td>
-              <td class="term-pron">/ˈmetl kəmˈpjuːt ˈʃeɪdərz/</td>
-              <td class="term-explain">GPU kernels viết bằng Metal API của Apple để thực hiện các phép tính song song trực tiếp trên GPU — tương đương CUDA kernels nhưng cho Apple GPU</td>
+              <td class="term-pron">/keɪ viː kæʃ/</td>
+              <td class="term-explain">Key-Value cache — lưu trữ kết quả tính toán attention để tái sử dụng giữa các request. Decision model không dùng được do bidirectional attention — mỗi request phải tính lại từ đầu.</td>
             </tr>
           </table>
         </div>
@@ -1331,6 +1364,7 @@
 <section class="prev-digests" aria-label="Bản tin gần đây">
   <h3>📅 Bản tin trước đó</h3>
   <ul class="prev-digests-list">
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-24_0500.html">2026-12-24 05:00</a></li>
     <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-24_0000.html">2026-12-24 00:00</a></li>
     <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-23_2000.html">2026-12-23 20:00</a></li>
     <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-23_1500.html">2026-12-23 15:00</a></li>
@@ -1340,12 +1374,11 @@
     <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-22_2000.html">2026-12-22 20:00</a></li>
     <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-22_1500.html">2026-12-22 15:00</a></li>
     <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-22_1000.html">2026-12-22 10:00</a></li>
-    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-22_0500.html">2026-12-22 05:00</a></li>
   </ul>
 </section>
 
 <footer>
-  <p>📚 デイリーダイジェスト | 2026-12-24 05:00 JST | 11 articles · JLPT N2+ · For SE/Cloud Engineer</p>
+  <p>📚 デイリーダイジェスト | 2026-12-24 10:00 JST | 11 articles · JLPT N2+ · For SE/Cloud Engineer</p>
   <p>Auto-generated by Claude Code Routine</p>
 </footer>
 

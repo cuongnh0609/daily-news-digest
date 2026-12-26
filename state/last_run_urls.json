@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-26T15:00:00+09:00",
+  "last_run_at": "2026-12-26T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-26T20:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6607680",
+        "https://www.jiji.com/jc/article?k=2026122600188&g=soc&m=rss",
+        "https://news.yahoo.co.jp/pickup/6607692",
+        "https://www.jiji.com/jc/article?k=2026122500897&g=pol&m=rss",
+        "https://news.yahoo.co.jp/pickup/6607679",
+        "https://zenn.dev/gemcook/articles/claude-projects-intro",
+        "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+        "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+        "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
+      ],
+      "titles": [
+        "JAL・ANA合計117便欠航 大雪影響・新千歳で到着便一時制限",
+        "ドンキのポイント不正取得か 商品詐取容疑など中国籍9人逮捕 1800万円分使用",
+        "動物殺し実刑判決 識者「画期的」",
+        "小泉氏への批判拡大必至 特別防衛監察が初動問題視 自衛隊私的訓練",
+        "揺れるいのちの党 離党届ラッシュ",
+        "Claude Projectがアップデートされたので、改めて入門してみた",
+        "社内でローカルLLMを構築して使ってみた話",
+        "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+        "Anthropic Pilots a 14-Day Speed Limit on AI Self-Improvement",
+        "LangChain: Everything You Need to Take an Agent to Production",
+        "Evil Attractor States in LLMs"
+      ]
+    },
     {
       "run_at": "2026-12-26T15:00:00+09:00",
       "urls": [
@@ -173,93 +202,6 @@
         "Moonshot AI Releases Kimi K3.2 Flash — 1M-Token Context, Multimodal, $0.30/MTok Input",
         "Devin Measures What Benchmarks Can't Tell You: Neon vs. Opus in Real Agent Sessions",
         "Neutrino-2: Frontier 26B Reasoning Model Compressed to 4.8 GB — 102 tok/s on a MacBook Air"
-      ]
-    },
-    {
-      "run_at": "2026-12-24T15:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
-        "https://news.web.nhk.newsweb/na/nd-20261224de96761",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
-        "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
-        "https://zenn.dev/moshjp/articles/95942e48e245bf",
-        "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-        "https://www.anthropic.com/news/updating-claudes-constitution",
-        "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-      ],
-      "titles": [
-        "ドスパラに不正アクセス——26年間分・727万人超の顧客情報漏えいか、銀行口座情報も含む",
-        "競輪の基幹システムに不正アクセス——24日の全レース中止、会員情報流出の可能性",
-        "日産がホンダ・トヨタから相次いで資本提携の打診——三社再編に向けた動き加速か",
-        "サム・アルトマン、フロンティアAIの「賢さ」に上限を設ける連邦機関の新設を議会に提案",
-        "SpaceXがウクライナでのStarlink利用制限を認める——契約外の軍事ドローン活用を防ぐため",
-        "JetBrainsが既存IDE後継「JetBrains Focus」発表——全言語対応・基本無料・AIエージェント標準搭載",
-        "メルカリ、MetaのAIエージェント「Muse」連携でURL出品・価格変更が可能に",
-        "「Chief of Staffエージェント」を置いたら並列タスク管理が楽になった——マネージャー兼エンジニアの実践報告",
-        "GPT-Ada Enters Private Preview in GitHub Copilot — OpenAI Voyager Program's First Frontier Model",
-        "Anthropic Updates Claude's Constitution — New Rules for Multi-Agent Trust and Whistleblowing",
-        "OpenAI Publishes \"A Sonnet for Another Machine\" — Surprising Agent Behavior in EIM-1 Research"
-      ]
-    },
-    {
-      "run_at": "2026-12-24T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607392",
-        "https://news.yahoo.co.jp/pickup/6607397",
-        "https://news.yahoo.co.jp/pickup/6607391",
-        "https://www.jiji.com/jc/article?k=2026122400190&g=int",
-        "https://www.jiji.com/jc/article?k=2026122400177&g=int",
-        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-        "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-        "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-        "https://e2b.dev/blog/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "https://baseten.co/blog/inference-engineering-for-decision-models"
-      ],
-      "titles": [
-        "栃木強盗殺人事件——主導役の益田容疑者に懸賞金800万円、音声と似顔絵も公開",
-        "京成押上線脱線事故——3・4両目を切断して撤去へ、全線運転見合わせ続く",
-        "ロシア軍への偽装勧誘でタイ人が前線へ——家族が救出を外務省に要請",
-        "米中貿易休戦を半年延長——7月まで、ベセント財務長官が発表",
-        "ウクライナでクリスマス停戦が発効——トランプ氏仲介、維持は不透明",
-        "Claude Code開発者が「今の私の使い方」12選を公開——「1年前とは大きく変わった」",
-        "CloudflareがAIサイバー攻撃の急増を警告——12月のインシデント対応依頼が3000%増",
-        "日経225企業でAIエージェント本番運用はわずか18社——「チャット活用止まり」の実態",
-        "We Are Entering the Software Singularity — Boris Cherny, Creator of Claude Code",
-        "Firecracker vs. gVisor for AI Agent Sandboxes — When to Use Each Runtime",
-        "Inference Engineering for Decision Models — Sub-100ms LLMs for Agent Routing"
-      ]
-    },
-    {
-      "run_at": "2026-12-24T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607381",
-        "https://news.yahoo.co.jp/pickup/6607335",
-        "https://news.yahoo.co.jp/pickup/6607353",
-        "https://news.yahoo.co.jp/pickup/6607373",
-        "https://news.yahoo.co.jp/topics/top-picks",
-        "https://zenn.dev/edash_tech_blog/articles/pulasqaaa-006",
-        "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-        "https://zenn.dev/manaty226/articles/20261223_aauth",
-        "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-        "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-        "https://github.com/erfanzar/inferrex"
-      ],
-      "titles": [
-        "「訓練」目撃隊員 いじめと思った——陸自3尉死亡事件の目撃証言",
-        "ジープ約2万台リコール 発火恐れ——ステランティスジャパンが届け出",
-        "福島廃炉 カギはAIロボットの開発——燃料デブリ取り出しで実用化加速",
-        "フィギュア・ザギトワが競技引退——平昌五輪金メダリストが23歳で幕",
-        "年末年始に強い寒波到来——26〜27日は西日本で記録的大雪の恐れ",
-        "テスト設計エージェントにフィードバックループを実装——同じミスを繰り返さないAIテスト基盤",
-        "脆弱性対応を自律的に行うSecurity Factoryを構築する——CVE検出からPR自動作成まで",
-        "エージェント時代の認証認可プロトコル仕様AAuthを読んでみた——OAuth 2.0の限界を超えたAIエージェント向けプロトコル",
-        "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-        "Simon Willison releases llm-anthropic 0.32 — Full Support for Claude 5.6 Models",
-        "Inferrax: Rust and Metal 4.1 LLM Engine Running 95B MoE in 23 GiB RAM"
       ]
     }
   ]

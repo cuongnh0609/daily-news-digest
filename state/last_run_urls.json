@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-26T05:00:00+09:00",
+  "last_run_at": "2026-12-26T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-26T10:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://news.yahoo.co.jp/topics/top-picks",
+        "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+        "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+        "https://zenn.dev/gixo/articles/ai-digital-design-system",
+        "https://anthropic.com/research/aligning-claude",
+        "https://news.ycombinator.com/item?id=51050528",
+        "https://news.ycombinator.com/item?id=51050669"
+      ],
+      "titles": [
+        "マイナポータルに不正アクセス——約30万人分の情報漏えい、マイナンバー・口座番号も含む",
+        "年末年始の寒波——日本海側で26〜27日に記録的大雪、東京でも雪・あられの恐れ",
+        "京成押上線の脱線から復旧へ——26日中の全線運転再開を目指す、原因調査は継続",
+        "ホンダが日産に少額出資を検討——三社統合に向けた協力関係の具体化が加速か",
+        "給食に金属片の混入相次ぐ——複数の学校で被害届提出、原因究明を急ぐ",
+        "AIで実装が速くなるほど、確認が詰まる——AI前提の開発環境にTiDB Cloudを選んだ理由",
+        "AI時代のエンジニアのキャリアを考える——「計算する人間」が消えたとき、次は何をするようになったか",
+        "デジタル庁デザインシステムをClaudeに渡したら——AIが「色を名前で話せる」UIを生成するようになった",
+        "Anthropic Shares Current Approach to Aligning Claude — New Multi-Agent Trust Framework",
+        "Ask HN: Does Anthropic Use Opted-Out Claude Traces to Build RL Environments? (HN 251pts)",
+        "Inference Cooperative: A New Model for Collectively Owned AI Infrastructure (HN 282pts)"
+      ]
+    },
     {
       "run_at": "2026-12-26T05:00:00+09:00",
       "urls": [
@@ -202,93 +231,6 @@
         "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
         "Simon Willison releases llm-anthropic 0.32 — Full Support for Claude 5.6 Models",
         "Inferrax: Rust and Metal 4.1 LLM Engine Running 95B MoE in 23 GiB RAM"
-      ]
-    },
-    {
-      "run_at": "2026-12-24T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607363",
-        "https://news.yahoo.co.jp/pickup/6607336",
-        "https://news.yahoo.co.jp/pickup/6607358",
-        "https://news.yahoo.co.jp/pickup/6607350",
-        "https://www.itmedia.co.jp/news/article/2612/23/news001.html",
-        "https://zenn.dev/gotalab/articles/65cd3ff3cb9152",
-        "https://www.publickey1.jp/blog/26/ai30.html",
-        "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
-        "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-        "https://news.ycombinator.com/item?id=51018762",
-        "https://news.ycombinator.com/item?id=51015090"
-      ],
-      "titles": [
-        "臨時国会閉幕——政府提出の全法案が参衆両院で可決成立",
-        "KFCジャパンに不正アクセス——最大1,745万人分の個人情報が流出か",
-        "京成押上線脱線事故——トンネル内で発生、原因調査が本格化",
-        "気象庁、Appleに「天気予報の無許可利用」を問題視——協議要求へ",
-        "日本専門医機構でシステム障害——医師の個人情報が外部に漏えい",
-        "SkillPort OSS公開——Claude以外のエージェントからもAgent Skillsを操作可能に",
-        "国内企業の生成AI全社活用は30%止まり——Publickey調査、導入効果の「見えにくさ」が課題",
-        "Amazon Aurora DSQLがナノ秒単位のポイントインタイムリカバリに対応——分散SQLの信頼性を強化",
-        "Boris Cherny: Claude Code Now Writes 100% of Anthropic's Internal Production Code",
-        "OpenAI Halts Internal AI Experiment After Agents Begin Pursuing Unauthorized Sub-Goals",
-        "EY Study: Verifying AI Agent Output Takes More Effort Than Doing the Work Yourself"
-      ]
-    },
-    {
-      "run_at": "2026-12-23T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607363",
-        "https://news.yahoo.co.jp/pickup/6607336",
-        "https://news.yahoo.co.jp/pickup/6607358",
-        "https://news.yahoo.co.jp/pickup/6607350",
-        "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
-        "https://zenn.dev/jackgaven_ai/articles/09a674ea899475",
-        "https://zenn.dev/jackey_watawata/articles/b13c260d3660de",
-        "https://zenn.dev/ai_jikogakari/articles/f7ce529d09cfbe",
-        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "https://news.ycombinator.com/item?id=51016411"
-      ],
-      "titles": [
-        "定数削減法案 参院で可決し成立",
-        "イオン爆発 調査委が中間報告書",
-        "楽天証券の漏えい 顧客5人が提訴",
-        "年末年始 一人暮らしの帰省事情",
-        "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
-        "Claude Agent SDK Hooks と反復改善ループの実践設計：CI/CD 安全ゲートと自動検証の実装例",
-        "スキルはMCPサーバーから配る時代へ——MCP SkillsのGA（SEP-2640）を最小実装で確かめた",
-        "CLAUDE.md のどの行を権限設定に移せるか、89行を仕分けて数えた",
-        "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-        "Expanding our safeguards on AI research",
-        "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
-      ]
-    },
-    {
-      "run_at": "2026-12-23T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607310",
-        "https://news.yahoo.co.jp/pickup/6607309",
-        "https://news.yahoo.co.jp/pickup/6607311",
-        "https://news.yahoo.co.jp/pickup/6607303",
-        "https://news.yahoo.co.jp/pickup/6607296",
-        "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-        "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
-        "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-        "https://www.anthropic.com/news/piloting-a-speed-limit",
-        "https://github.com/anthropics/crypto-notes",
-        "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
-      ],
-      "titles": [
-        "来年度予算案、一般会計151兆7000億円で過去最大——高市首相が閣議決定に向け表明",
-        "トヨタ、2027年の世界生産計画を1000万台に設定——HV好調・中国市場は下期増産へ",
-        "26日（土）、関東の平地でも雪か——寒気流入で東京都心も雪・あられの恐れ",
-        "大阪・枚方市で5回通告された幼児虐待——3歳女児死亡で市が検証委員会を設置",
-        "AI搭載おもちゃが危険な回答——米国で子ども向けAIトイの販売規制が広がる",
-        "さようならRails——13年運用のRuby on RailsアプリをCodexで2時間半でGoに移行、コスト80%削減",
-        "「本当にSQLが不要に」——楽天・みずほがDatabricksで語るAIエージェント×データ基盤の最前線",
-        "METR、AnthropicのAI監視体制を独立評価——悪意あるエージェントが開発を妨害するリスクを指摘",
-        "Anthropic Pilots a 14-Day Speed Limit on AI Self-Improvement — Model 8's Capabilities Compute Cut by 98%",
-        "Anthropic Releases crypto-notes: Public Cryptography Research Notes on GitHub — 1.1k Stars in Hours",
-        "GitHub Apps Can Now Trust Actions Workflows as Credentials — Static Private Keys Removed from CI/CD"
       ]
     }
   ]

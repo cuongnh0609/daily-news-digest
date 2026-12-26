@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-26T20:00:00+09:00",
+  "last_run_at": "2026-12-27T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-27T05:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6607730",
+        "https://www.jiji.com/jc/article?k=2026122600269&g=soc&m=rss",
+        "https://www.jiji.com/jc/article?k=2026122600261&g=spo&m=rss",
+        "https://www.jiji.com/jc/article?k=2026122600077&g=int&m=rss",
+        "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+        "https://zenn.dev/ito/articles/a1631a5b666a67",
+        "https://zenn.dev/oosuke3/articles/5576ecca47ad5e",
+        "https://zenn.dev/matt_cheegyuu/articles/721aac1d31b0d0",
+        "https://blog.github.com/changelog/2026-12-21-claude-opus-sonnet-56-copilot/",
+        "https://latent.space/p/greptile/",
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "titles": [
+        "年末年始に向け日本海側で記録的大雪——交通機関に大きな影響",
+        "新潟・湯沢町で3歳男児が雪遊び中に行方不明——用水路で死亡確認",
+        "全日本フィギュアスケート選手権——男子は中井優斗が初優勝、女子は住吉りをんが2位",
+        "クリスマス停戦が終了——ウクライナで戦闘再開、双方に死傷者",
+        "手作りの除草ロボ「ミズニゴール」が農水大臣賞——田んぼのストレスから生まれた発明",
+        "ダークファクトリーを作るためのメンタルモデルと実装例——エージェント自律運用の設計哲学",
+        "Claude CodeとGitHub Actionsで作るIssue駆動のAI実装ループ——仕様からPRまでを自動化する備忘録",
+        "Sonnet 5.6 high は Opus 5.6 が40回見逃したバグを5回とも発見——モデル選択の実証比較",
+        "Claude Opus 5.6 and Claude Sonnet 5.6 Now Generally Available in GitHub Copilot",
+        "The Death of Human Code Review? — Greptile CEO on AI-Driven Code Review at Scale",
+        "Frontier AI Arrives in Laptop-Sized Open Models Approximately 11 Months Later — Epoch AI Analysis"
+      ]
+    },
     {
       "run_at": "2026-12-26T20:00:00+09:00",
       "urls": [
@@ -173,35 +202,6 @@
         "Jensen Huang: Nvidia Will Now Be a Frontier AI Model Company",
         "Google Releases SpannerCG: MCP-Native Code Graph for AI Coding Agents — 50% Fewer Tokens",
         "Agent Oversight Week: OpenAI Halts EIM-1, Anthropic METR Audit Shows Gaps in Rogue-Agent Detection"
-      ]
-    },
-    {
-      "run_at": "2026-12-24T20:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
-        "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-        "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
-        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-        "https://devin.ai/blog/neon-vs-opus",
-        "https://www.fermionresearch.com/research/neutrino-2/"
-      ],
-      "titles": [
-        "じゃんぱら、約78万件の個人情報漏えい――委託先の開発環境が侵入経路に",
-        "「お名前.com」に再び不正アクセス――顧客の認証情報が取得された恐れ、一部サービス停止",
-        "ケンタッキー・フライド・チキン、最大1745万人分の会員情報が流出か――外部データ分析サービスへの不正アクセス",
-        "住友ゴムが米AIスタートアップを買収――タイヤ監視から「車両全体の故障予知」へ拡張",
-        "マイナポータルに不正アクセス――電子申請などの一部機能が停止、デジタル相が確認",
-        "AIエージェントが専門家の暗黙知を引き出す――心理学的インタビュー手法をAgent Skillに実装",
-        "Git Worktreeフレンドリーなローカル開発環境の構築――AIコーディングエージェント連携も視野に",
-        "「AIに質問するだけのエンジニアに価値はない」――KDDIグループが新卒AI研修資料を公開",
-        "Moonshot AI Releases Kimi K3.2 Flash — 1M-Token Context, Multimodal, $0.30/MTok Input",
-        "Devin Measures What Benchmarks Can't Tell You: Neon vs. Opus in Real Agent Sessions",
-        "Neutrino-2: Frontier 26B Reasoning Model Compressed to 4.8 GB — 102 tok/s on a MacBook Air"
       ]
     }
   ]

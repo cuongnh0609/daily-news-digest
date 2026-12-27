@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-27T15:00:00+09:00",
+  "last_run_at": "2026-12-27T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-27T20:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6607818",
+        "https://news.yahoo.co.jp/pickup/6607817",
+        "https://news.yahoo.co.jp/pickup/6607820",
+        "https://news.yahoo.co.jp/pickup/6607816",
+        "https://news.yahoo.co.jp/pickup/6607809",
+        "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+        "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
+        "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+        "https://www.nippon.com/en/articles/-/58275",
+        "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+        "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+      ],
+      "titles": [
+        "大雪の影響で新千歳空港に旅客約3,900人が一夜明かす",
+        "年越しは荒天の恐れ——正月にかけて強い寒波が予想される",
+        "新聞販売店火災で3人目の遺体が発見——死者計3名に",
+        "熊本地震から5カ月——仮設住宅退去に迫られる被災者も",
+        "紀平梨花、シングル種目への再挑戦を表明——全日本選手権に向けて意欲",
+        "AIエージェントの「逐次承認」がROIを下げる——高ROI企業の5つの実践",
+        "2027年に向けてエンジニアが押さえるべきGoogle Cloudの4技術領域",
+        "Claude APIの「課金4倍トリック」——同じ単価なのに請求額が変わるカラクリ",
+        "Japan's Word of the Year Is \"Gyurareru\" — Losing Your Job to AI",
+        "GitHub Secret Scanning Now Detects Anthropic OAuth Tokens — Push Protection Enabled by Default",
+        "Boris Cherny (Anthropic): \"Claude Now Writes Nearly All Code Merged at Anthropic\""
+      ]
+    },
     {
       "run_at": "2026-12-27T15:00:00+09:00",
       "urls": [
@@ -202,64 +231,6 @@
         "GitHub Copilot Workspace: Spec Files Now Auto-Generate from Issues — Spec-Driven Development Goes Mainstream",
         "Simon Willison: Things We Learned About LLMs in 2026 — The Year Agents Became Real",
         "Cloudflare Workers AI Now Supports MCP Server Hosting — Deploy MCP Servers at the Edge in Minutes"
-      ]
-    },
-    {
-      "run_at": "2026-12-25T05:00:00+09:00",
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
-        "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
-        "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
-        "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-        "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-        "https://thinkingmachines.ai/news/inkling-interaction/",
-        "https://www.anthropic.com/news/introducing-claude-conjectures",
-        "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-      ],
-      "titles": [
-        "損保ジャパン、顧客情報など最大2757万件漏えいか——同じ委託先で2度目の不正アクセス",
-        "ユナイテッドアローズ、約542万人の個人情報漏えい——ECの管理・分析システムに不正アクセス",
-        "「ミリシタ」開発環境に不正アクセス——最大約50万アカウントの情報漏えい",
-        "3メガ銀行、「iOS 18未満」のサポート終了へ——スマホ不正送金対策が加速",
-        "NTT、次世代暗号への移行を支援——高性能AIがセキュリティに与える影響を受けた動き",
-        "「業務改善くん」を作った——Claude Code×Codexとの壁打ちで業務フローを図化し改善案を生成するAIエージェントCLI",
-        "開発パイプラインと内製コーディングエージェントの現在——仕様→設計→実装→PR を自動化する3ヶ月の進捗",
-        "OpenAI、限定公開の最先端モデル「Ada」を発表——「Voyager」プログラムでチップ設計・映像制作まで対応",
-        "Thinking Machines Releases Inkling Interaction — Real-Time Multimodal Agent with Fork-Based Parallel Execution",
-        "Anthropic Introduces Claude Conjectures — Up to $100M in Grants for AI Math and Reasoning Research",
-        "Open-Source AI Backers Are Organizing for a Washington Fight — Pushing Back Against Frontier Lab Influence"
-      ]
-    },
-    {
-      "run_at": "2026-12-25T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/articles/55ee23053e5e06658b36dc379b04c7d525fbf46b",
-        "https://www.nippon.com/en/news/yjj2026090300885/",
-        "https://news.yahoo.co.jp/pickup/6607489",
-        "https://www.jiji.com/jc/article?k=2026122400876",
-        "https://www.jiji.com/jc/article?k=2026122400658",
-        "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-        "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-        "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
-        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-        "https://latent.space/p/ainews-agent-oversight/"
-      ],
-      "titles": [
-        "民主改革グループが解散——14名が離党届、参院でも「命の党」が解散",
-        "彦根城、ユネスコ世界遺産へ閣議決定——2028年夏の登録を目指す",
-        "防衛点検の初期報告、25日に公表——小泉防衛相が対応方針を示す",
-        "AI関連株が東京市場で時価総額トップに——クリスマスに「AIバブル」の節目",
-        "子ども性暴力防止法が施行——被害者支援と加害者処遇に新たな枠組み",
-        "MetaのAIエージェント「Muse」、日本でfreeeなど7社と連携——確定申告からEC出品まで自動化",
-        "「State of JavaScript 2026」発表——AIコーディング時代にフレームワーク選択の意味が変わる",
-        "Bun 1.5、JavaScriptをマシンコードにコンパイルするAOTコンパイラを搭載——起動速度を劇的改善",
-        "Jensen Huang: Nvidia Will Now Be a Frontier AI Model Company",
-        "Google Releases SpannerCG: MCP-Native Code Graph for AI Coding Agents — 50% Fewer Tokens",
-        "Agent Oversight Week: OpenAI Halts EIM-1, Anthropic METR Audit Shows Gaps in Rogue-Agent Detection"
       ]
     }
   ]

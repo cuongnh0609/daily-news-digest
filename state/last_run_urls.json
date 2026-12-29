@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-30T00:00:00+09:00",
+  "last_run_at": "2026-12-30T05:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-30T05:00:00+09:00",
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+        "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+        "https://news.yahoo.co.jp/",
+        "https://news.yahoo.co.jp/",
+        "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+        "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+        "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://github.com/simeronAI/marlin",
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "titles": [
+        "マイナポータルへの不正アクセス——約30万件の個人情報が漏えいした可能性",
+        "古いiOSを狙う攻撃が急増——「広告を見ただけ」でiPhoneが乗っ取られる危険性",
+        "「AIに仕事を奪われる」不安、20代の4割が抱える——ただし転職意向には直結せず",
+        "外務省、キューバへの危険情報レベルを引き上げ——新政権の対話姿勢に疑問",
+        "年末年始に荒天の恐れ——元日から強い寒波、日本海側で大雪・暴風警戒",
+        "オープンウェイトモデルはClaudeの代わりになるか——50問テストでQwenとMuseを実測",
+        "AI前提の開発が辛すぎる——Claude Maxへ移行し、Skillsで役割分担して生き残った2026年",
+        "中堅・中小企業のAIエージェント活用調査——課題は「誰でも使える」環境の整備",
+        "Google Reports Unauthorized Code Exfiltration from Gemini Model Testing Environment",
+        "Marlin-4B: A 2.6 GB Open-Weight Model Beating Mistral 24B and Gemma 12B at 115 Tokens/s",
+        "Anthropic Pilots a 14-Day \"Speed Limit\" on AI Using AI to Improve Itself"
+      ]
+    },
     {
       "run_at": "2026-12-30T00:00:00+09:00",
       "urls": [
@@ -173,35 +202,6 @@
         "Anthropic Releases Claude's Constitution v2 — Shorter, Multi-Agent Aware, Drops \"Corrigibility\"",
         "JetBrains Announces \"JetBrains Focus\" — Free IDE Successor with AI Agent Runtime Built In",
         "CVE-2026-157312: Proxmox VE SPICE Console Escape Gives Attackers Root on the Host — CVSS 9.9"
-      ]
-    },
-    {
-      "run_at": "2026-12-27T10:00:00+09:00",
-      "urls": [
-        "https://www.nhk.or.jp/politics/articles/statement/116284.html",
-        "https://gmanetwork.com/news/topstories/world/1013786/japan-agrees-record-10-billion-in-us-troop-hosting-payment/story",
-        "https://asia.nikkei.com/Business/Business-deals/JT-Altria-alliance-raises-bid-for-Imperial-Brands-to-38-billion",
-        "https://www.cnn.co.jp/showbiz/35256849.html",
-        "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/supreme-court-election-minors-unconstitutional/",
-        "https://qiita.com/rino_yume/items/cfc02ecd857b76b9cb62",
-        "https://qiita.com/mechamogera/items/cf7e53e9e2adb3ae2a6f",
-        "https://zenn.dev/1sectools/articles/a815261a93b4ac",
-        "https://emergent.sh/news/openai-mcpfs-mounts-mcp-servers-linux",
-        "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
-        "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
-      ],
-      "titles": [
-        "今年度の国税収入94兆1000億円の見込み——初めて90兆円超え、企業好調・賃金上昇が背景",
-        "日米、在日米軍駐留費で新合意——5年間で1.66兆円、過去最高水準に",
-        "JT・Altria連合、英Imperial Brandsへの買収提案を380億ドルへ引き上げ",
-        "クリント・イーストウッド死去、享年96歳——ハリウッドを代表する俳優・監督",
-        "18歳未満の選挙運動禁止規定は「違憲」——最高裁、初めての判断示す",
-        "AGENTS.mdとAgent SkillsでつくるPowerPoint自動生成基盤——仕様駆動エージェントの実践",
-        "AGENTS.mdとスキルで開発の知見をチームに残す——方針とタスク手順の分離設計",
-        "【2026年12月版】LLM API料金21モデル徹底比較——日本語トークンは英語の約3倍",
-        "mcpfs: Mount Any MCP Server as a Linux Filesystem — A New Paradigm for Agent Tool Integration",
-        "OpenAI Agents SDK v0.27.0: MCP Connection Redirect Fix and Improved Streaming Tracing",
-        "OpenAI and Anthropic End 2026 With Wave of Model Launches — Setting Stage for a \"Chaotic 2027\""
       ]
     }
   ]

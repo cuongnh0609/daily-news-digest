@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デイリーダイジェスト - 2026-12-31 20:00 JST</title>
+<style>
+  :root,
+  [data-theme="light"] {
+    --bg: #f8f5f0;
+    --card: #ffffff;
+    --card-alt: #fdfcf8;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --accent-jp: #b91c1c;
+    --accent-tech-jp: #059669;
+    --accent-global: #0369a1;
+    --accent-soft-jp: #fef2f2;
+    --accent-soft-tech-jp: #ecfdf5;
+    --accent-soft-global: #f0f9ff;
+    --sub: #6b6b6b;
+    --border: #e5e1da;
+    --divider: #d4cfc5;
+    --jp-mark: #c2410c;
+    --vi: #0369a1;
+    --vi-bg: #f0f9ff;
+    --vi-ink: #0c4a6e;
+    --grammar: #7c3aed;
+    --grammar-bg: #fafaf5;
+    --code-bg: #f1efe9;
+    --note-bg: #fef9e7;
+    --note-border: #d69e2e;
+    --note-ink: #744210;
+    --impact-high: #dc2626;
+    --impact-med: #ea580c;
+    --impact-low: #ca8a04;
+    --header-gradient-start: #fafaf5;
+    --shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f0e0c;
+    --card: #1a1814;
+    --card-alt: #15130f;
+    --ink: #e8e4dc;
+    --ink-soft: #b8b4ac;
+    --accent-jp: #f87171;
+    --accent-tech-jp: #34d399;
+    --accent-global: #60a5fa;
+    --accent-soft-jp: #2a1515;
+    --accent-soft-tech-jp: #0d2820;
+    --accent-soft-global: #0c2440;
+    --sub: #8b8680;
+    --border: #332f28;
+    --divider: #2a2620;
+    --jp-mark: #fb923c;
+    --vi: #60a5fa;
+    --vi-bg: #0c2440;
+    --vi-ink: #bfdbfe;
+    --grammar: #c4b5fd;
+    --grammar-bg: #1c1a16;
+    --code-bg: #2a2620;
+    --note-bg: #2a2410;
+    --note-border: #ca8a04;
+    --note-ink: #fde68a;
+    --impact-high: #ef4444;
+    --impact-med: #f97316;
+    --impact-low: #eab308;
+    --header-gradient-start: #1c1a16;
+    --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: #0f0e0c;
+      --card: #1a1814;
+      --card-alt: #15130f;
+      --ink: #e8e4dc;
+      --ink-soft: #b8b4ac;
+      --accent-jp: #f87171;
+      --accent-tech-jp: #34d399;
+      --accent-global: #60a5fa;
+      --accent-soft-jp: #2a1515;
+      --accent-soft-tech-jp: #0d2820;
+      --accent-soft-global: #0c2440;
+      --sub: #8b8680;
+      --border: #332f28;
+      --divider: #2a2620;
+      --jp-mark: #fb923c;
+      --vi: #60a5fa;
+      --vi-bg: #0c2440;
+      --vi-ink: #bfdbfe;
+      --grammar: #c4b5fd;
+      --grammar-bg: #1c1a16;
+      --code-bg: #2a2620;
+      --note-bg: #2a2410;
+      --note-border: #ca8a04;
+      --note-ink: #fde68a;
+      --impact-high: #ef4444;
+      --impact-med: #f97316;
+      --impact-low: #eab308;
+      --header-gradient-start: #1c1a16;
+      --shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+    line-height: 1.75;
+  }
+  header.page-head {
+    border-bottom: 3px double var(--accent-jp);
+    padding-bottom: 1.2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  header.page-head h1 {
+    font-size: 2rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.08em;
+  }
+  header.page-head .meta {
+    color: var(--sub);
+    font-size: 0.95rem;
+    font-family: system-ui, sans-serif;
+  }
+
+  nav.toc {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+  }
+  nav.toc a {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  nav.toc a:hover { background: var(--accent-soft-jp); color: var(--accent-jp); }
+
+  section.digest-section { margin-bottom: 3rem; }
+  .section-title {
+    font-size: 1.5rem;
+    padding: 0.6rem 1.2rem;
+    margin: 0 0 1.5rem;
+    border-radius: 4px;
+    font-family: system-ui, "Noto Sans", sans-serif;
+    font-weight: 600;
+  }
+  #japan-news .section-title {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    border-left: 5px solid var(--accent-jp);
+  }
+  #japan-tech .section-title {
+    background: var(--accent-soft-tech-jp);
+    color: var(--accent-tech-jp);
+    border-left: 5px solid var(--accent-tech-jp);
+  }
+  #global-tech .section-title {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    border-left: 5px solid var(--accent-global);
+  }
+
+  article.news-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .card-header {
+    padding: 1rem 1.5rem;
+    background: linear-gradient(to bottom, var(--header-gradient-start), var(--card));
+    border-bottom: 1px solid var(--border);
+  }
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .news-no {
+    display: inline-block;
+    font-size: 0.7rem;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  #japan-news .news-no { background: var(--accent-jp); color: white; }
+  #japan-tech .news-no { background: var(--accent-tech-jp); color: white; }
+  #global-tech .news-no { background: var(--accent-global); color: white; }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .col {
+    padding: 1.25rem 1.5rem;
+  }
+  .col-left {
+    border-right: 1px solid var(--divider);
+  }
+  .col-right {
+    background: var(--card-alt);
+  }
+  .col-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sub);
+    font-family: system-ui, sans-serif;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+
+  .content-text {
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 0 0 1rem;
+    text-align: justify;
+  }
+  .content-text.lang-en {
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+  .content-text.lang-ja {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+
+  .translation-vi {
+    font-family: "Noto Sans", system-ui, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 1rem 0;
+    padding: 0.8rem 1rem;
+    background: var(--vi-bg);
+    border-left: 3px solid var(--vi);
+    border-radius: 2px;
+    color: var(--vi-ink);
+  }
+  .translation-vi::before {
+    content: "🇻🇳 ";
+    font-weight: bold;
+  }
+
+  .impact-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+    margin: 0.8rem 0;
+    padding: 0.4rem 0;
+  }
+  .impact-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: white;
+  }
+  .impact-badge.high { background: var(--impact-high); }
+  .impact-badge.medium { background: var(--impact-med); }
+  .impact-badge.low { background: var(--impact-low); }
+  .impact-text { color: var(--sub); }
+
+  .impact-note {
+    font-family: system-ui, sans-serif;
+    font-size: 0.88rem;
+    color: var(--note-ink);
+    padding: 0.55rem 0.85rem;
+    background: var(--note-bg);
+    border-left: 3px solid var(--note-border);
+    border-radius: 2px;
+    margin: 0.6rem 0 1rem;
+  }
+  .impact-note::before { content: "💡 "; }
+
+  .edu-block {
+    margin-top: 1rem;
+    font-family: system-ui, "Noto Sans", sans-serif;
+  }
+  .edu-block h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sub);
+    margin: 0.8rem 0 0.4rem;
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 3px;
+  }
+  table.vocab, table.term-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  table.vocab th, table.vocab td,
+  table.term-table th, table.term-table td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.vocab th {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  table.term-table th {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  td.jp-word { font-family: "Hiragino Mincho ProN", serif; font-size: 1rem; white-space: nowrap; }
+  td.reading { color: var(--sub); font-size: 0.8rem; white-space: nowrap; }
+  td.hanviet { color: var(--accent-jp); font-style: italic; font-size: 0.8rem; white-space: nowrap; }
+  td.meaning { font-size: 0.85rem; }
+  td.term-en { font-family: "SF Mono", Monaco, monospace; font-size: 0.9rem; font-weight: 600; color: var(--accent-global); white-space: nowrap; }
+  td.term-pron { font-size: 0.8rem; color: var(--sub); font-style: italic; white-space: nowrap; }
+  td.term-explain { font-size: 0.85rem; line-height: 1.6; }
+
+  .grammar-item { margin-bottom: 0.7rem; font-size: 0.9rem; }
+  .grammar-item strong {
+    color: var(--grammar);
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 2px;
+  }
+  .example {
+    background: var(--grammar-bg);
+    padding: 0.55rem 0.8rem;
+    margin-top: 0.35rem;
+    border-left: 2px solid var(--grammar);
+    font-size: 0.88rem;
+  }
+  .example .jp { font-family: "Hiragino Mincho ProN", serif; display: block; }
+  .example .vi { color: var(--vi); font-size: 0.82rem; display: block; margin-top: 3px; }
+
+  .source {
+    font-size: 0.78rem;
+    color: var(--sub);
+    margin-top: 0.8rem;
+    padding-top: 0.6rem;
+    border-top: 1px dotted var(--border);
+    font-family: system-ui, sans-serif;
+  }
+  .source a { color: var(--vi); text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
+
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 0.88em;
+    font-family: "SF Mono", Monaco, "Courier New", monospace;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100;
+    display: flex;
+    gap: 4px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow);
+  }
+  .theme-toggle button {
+    background: transparent;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: var(--sub);
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .theme-toggle button:hover { color: var(--ink); }
+  .theme-toggle button.active { background: var(--accent-jp); color: white; }
+  .theme-toggle button.active:hover { color: white; }
+
+  .prev-digests {
+    margin-top: 3.5rem;
+    padding: 1.2rem 1.4rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: system-ui, sans-serif;
+  }
+  .prev-digests h3 {
+    margin: 0 0 0.8rem;
+    font-size: 0.95rem;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .prev-digests-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .prev-digests-list a {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-size: 0.78rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .prev-digests-list a:hover {
+    background: transparent;
+    border-color: var(--accent-jp);
+  }
+  footer {
+    text-align: center;
+    color: var(--sub);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+    font-family: system-ui, sans-serif;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 1000px) {
+    body { padding: 1rem 0.9rem 3rem; max-width: 100%; }
+    header.page-head h1 { font-size: 1.4rem; }
+    .card-body { grid-template-columns: 1fr; }
+    .col-left { border-right: none; border-bottom: 2px dashed var(--divider); }
+    .col { padding: 1rem 1.1rem; }
+    .section-title { font-size: 1.2rem; }
+    td.reading, td.hanviet, td.term-en, td.term-pron { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<div class="theme-toggle" role="group" aria-label="Theme selector">
+  <button type="button" data-theme-value="light" title="Light mode">☀️</button>
+  <button type="button" data-theme-value="system" title="Auto (follow system)">💻</button>
+  <button type="button" data-theme-value="dark" title="Dark mode">🌙</button>
+</div>
+
+<script>
+  (function() {
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    if (saved !== 'system') {
+      document.documentElement.setAttribute('data-theme', saved);
+    }
+  })();
+</script>
+
+<header class="page-head">
+  <h1>🗞️ デイリーダイジェスト</h1>
+  <div class="meta">2026-12-31（木）20:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
+</header>
+
+<nav class="toc">
+  <a href="#japan-news">🗾 日本ニュース (5)</a>
+  <a href="#japan-tech">🇯🇵 Tech JP (3)</a>
+  <a href="#global-tech">🌐 Global Tech (3)</a>
+</nav>
+
+<!-- SECTION A: JAPAN NEWS -->
+<section id="japan-news" class="digest-section">
+  <h2 class="section-title">🗾 日本ニュース</h2>
+
+  <!-- A1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A1</span>元日から全国的に大荒れの天気——JR西日本も一部列車の運休を検討</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          気象庁は大晦日の午後、元日にかけて日本海側を中心に強い寒気が流れ込み、記録的な大雪や暴風が発生する可能性があると発表した。北日本から西日本の日本海側では吹雪や視界不良が予想されており、高速道路の一部区間では通行止めの措置がとられる見通しだ。JR西日本は1月1日と2日の北陸・山陰地方の一部新幹線および在来線について、安全確保を優先し運休する可能性があると発表した。帰省や初詣を計画している人たちは、事前に最新の運行情報を確認するよう呼びかけられている。国土交通省も道路管理者に対し、除雪体制の万全を期すよう要請している。年末年始の移動を予定している人は十分な余裕を持ったスケジュールで行動することが推奨されている。
+        </p>
+        <div class="translation-vi">
+          Cơ quan Khí tượng Nhật Bản đã thông báo vào chiều ngày 31 tháng 12 rằng không khí lạnh mạnh sẽ tràn vào khu vực ven biển Nhật Bản Hải, có thể gây ra tuyết lớn kỷ lục và bão tuyết vào đầu năm mới. Từ miền Bắc đến miền Tây Nhật Bản, dự báo sẽ có bão tuyết và tầm nhìn kém, một số đoạn cao tốc có thể bị đóng cửa. JR Tây Nhật Bản thông báo có thể dừng một số chuyến tàu Shinkansen và tàu thông thường ở khu vực Hokuriku và Sanin vào ngày 1 và 2 tháng 1 để đảm bảo an toàn. Người dân có kế hoạch về quê hoặc đi lễ đầu năm được khuyến cáo kiểm tra thông tin chạy tàu mới nhất trước khi khởi hành. Bộ Đất đai và Giao thông cũng yêu cầu các đơn vị quản lý đường bộ sẵn sàng lực lượng dọn tuyết đầy đủ. Những ai có kế hoạch di chuyển trong dịp Tết nên sắp xếp lịch trình với khoảng thời gian dự phòng rộng rãi.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608318" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">寒気</td><td class="reading">かんき</td><td class="hanviet">hàn khí</td><td class="meaning">không khí lạnh</td></tr>
+            <tr><td class="jp-word">暴風</td><td class="reading">ぼうふう</td><td class="hanviet">bạo phong</td><td class="meaning">bão, gió mạnh</td></tr>
+            <tr><td class="jp-word">吹雪</td><td class="reading">ふぶき</td><td class="hanviet">xuy tuyết</td><td class="meaning">bão tuyết</td></tr>
+            <tr><td class="jp-word">運休</td><td class="reading">うんきゅう</td><td class="hanviet">vận hưu</td><td class="meaning">tạm dừng chạy tàu/xe</td></tr>
+            <tr><td class="jp-word">除雪体制</td><td class="reading">じょせつたいせい</td><td class="hanviet">trừ tuyết thể chế</td><td class="meaning">hệ thống dọn tuyết</td></tr>
+            <tr><td class="jp-word">視界不良</td><td class="reading">しかいふりょう</td><td class="hanviet">thị giới bất lương</td><td class="meaning">tầm nhìn kém</td></tr>
+            <tr><td class="jp-word">通行止め</td><td class="reading">つうこうどめ</td><td class="hanviet">thông hành chỉ</td><td class="meaning">đóng cửa đường, cấm đi</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～にかけて</strong> — từ ... đến ... (khoảng thời gian/không gian)
+            <div class="example">
+              <span class="jp">大晦日から元日にかけて、日本海側で大雪が予想される。</span>
+              <span class="vi">Từ ngày 31 đến đầu năm mới, dự báo sẽ có tuyết lớn ở ven biển Nhật Bản Hải.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～を優先し</strong> — ưu tiên ..., đặt ... lên hàng đầu
+            <div class="example">
+              <span class="jp">JR西日本は安全確保を優先し、一部列車の運休を発表した。</span>
+              <span class="vi">JR Tây Nhật Bản thông báo dừng một số chuyến tàu để ưu tiên đảm bảo an toàn.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A2</span>国連事務総長グテーレス氏が退任——後継者未定のまま第9代の任期を終える</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          アントニオ・グテーレス国連事務総長が12月31日をもって二期目の任期を終え、退任した。就任から10年間にわたり気候変動対策、ウクライナ・中東紛争への対応、AI規制の国際的枠組みづくりに取り組んできたが、後継者は大晦日の段階でまだ選出されておらず、異例の空白期間が生じている。安全保障理事会は複数候補の調整を続けているが、常任理事国間の意見の相違が選出を難航させているとされる。元事務総長は退任会見で「国際社会が分断する中でも多国間主義の旗を掲げ続けた」と振り返り、後継者への期待と課題を述べた。国連広報局は元日以降も通常業務を継続し、副事務総長が一時的に代行する体制を整えているとしている。
+        </p>
+        <div class="translation-vi">
+          Tổng thư ký Liên Hợp Quốc António Guterres đã kết thúc nhiệm kỳ thứ hai vào ngày 31 tháng 12 và chính thức rời chức. Trong 10 năm giữ chức, ông đã nỗ lực ứng phó với biến đổi khí hậu, giải quyết xung đột Ukraine và Trung Đông, và thúc đẩy khuôn khổ quốc tế về quản lý AI. Tuy nhiên, đến ngày 31 tháng 12, người kế nhiệm vẫn chưa được chọn, tạo ra một khoảng trống bất thường trong lịch sử tổ chức. Hội đồng Bảo an vẫn đang tiến hành điều phối giữa nhiều ứng viên, nhưng bất đồng giữa các thành viên thường trực đã làm chậm quá trình. Trong buổi họp báo rời chức, ông nhìn lại chặng đường "giữ vững ngọn cờ đa phương kể cả khi cộng đồng quốc tế phân cực" và nêu kỳ vọng đối với người kế nhiệm. Văn phòng Thông tin Liên Hợp Quốc cho biết hoạt động thường ngày vẫn tiếp tục, với Phó Tổng thư ký tạm thời đảm nhận vai trò điều hành.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608307" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">事務総長</td><td class="reading">じむそうちょう</td><td class="hanviet">sự vụ tổng trưởng</td><td class="meaning">tổng thư ký</td></tr>
+            <tr><td class="jp-word">退任</td><td class="reading">たいにん</td><td class="hanviet">thối nhậm</td><td class="meaning">rời nhiệm, từ chức</td></tr>
+            <tr><td class="jp-word">後継者</td><td class="reading">こうけいしゃ</td><td class="hanviet">hậu kế giả</td><td class="meaning">người kế nhiệm</td></tr>
+            <tr><td class="jp-word">安全保障理事会</td><td class="reading">あんぜんほしょうりじかい</td><td class="hanviet">an toàn bảo chướng lý sự hội</td><td class="meaning">Hội đồng Bảo an</td></tr>
+            <tr><td class="jp-word">常任理事国</td><td class="reading">じょうにんりじこく</td><td class="hanviet">thường nhậm lý sự quốc</td><td class="meaning">nước thành viên thường trực</td></tr>
+            <tr><td class="jp-word">多国間主義</td><td class="reading">たこくかんしゅぎ</td><td class="hanviet">đa quốc gian chủ nghĩa</td><td class="meaning">chủ nghĩa đa phương</td></tr>
+            <tr><td class="jp-word">空白期間</td><td class="reading">くうはくきかん</td><td class="hanviet">không bạch kỳ gian</td><td class="meaning">khoảng trống, giai đoạn trống</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～にわたり</strong> — trong suốt, kéo dài
+            <div class="example">
+              <span class="jp">10年間にわたり、グテーレス氏は国連を率いてきた。</span>
+              <span class="vi">Trong suốt 10 năm, ông Guterres đã dẫn dắt Liên Hợp Quốc.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～とされている</strong> — được cho là, được nói là
+            <div class="example">
+              <span class="jp">常任理事国間の意見の相違が選出を難航させているとされている。</span>
+              <span class="vi">Được cho là bất đồng giữa các thành viên thường trực đã cản trở quá trình bầu chọn.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A3</span>常磐自動車道でバイク追突事故——20歳男性ライダーが死亡、乗用車の女を逮捕</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          大晦日の夜、常磐自動車道で乗用車がオートバイに追突する重大事故が発生し、バイクを運転していた20歳の男性が死亡した。警察の調べによると、乗用車を運転していた女が前方不注意のまま高速走行を続けたため、前を走行していたバイクに衝突したとみられる。現場は片側2車線の直線区間だったが、暗闇と悪天候が視認性を低下させていた可能性がある。女は業務上過失致死の疑いで現行犯逮捕されており、警察は事故当時の速度や飲酒の有無などについて詳しく調べている。被害者の男性は大晦日の夜に一人でツーリング中だったとみられ、地元の若者らが現場に花束を手向けに訪れている。高速道路での追突事故は年末年始の移動が集中する時期に増加する傾向があり、警察は十分な車間距離の確保を重ねて呼びかけている。
+        </p>
+        <div class="translation-vi">
+          Vào đêm Giao thừa, một vụ tai nạn nghiêm trọng xảy ra trên cao tốc Joban khi xe ô tô đâm vào xe máy, khiến người lái xe máy 20 tuổi thiệt mạng. Theo điều tra của cảnh sát, người phụ nữ lái xe ô tô được cho là đã tiếp tục chạy với tốc độ cao mà không chú ý phía trước, dẫn đến va chạm với xe máy đang chạy phía trước. Vị trí xảy ra tai nạn là đoạn đường thẳng hai làn xe mỗi chiều, nhưng bóng tối và thời tiết xấu có thể đã giảm tầm nhìn. Người phụ nữ bị bắt quả tang với tội danh gây chết người do sơ suất nghề nghiệp, cảnh sát đang điều tra kỹ về tốc độ lúc tai nạn và việc có uống rượu hay không. Nạn nhân được cho là đang đi một mình vào đêm Giao thừa, và nhiều người trẻ địa phương đã đến hiện trường để đặt hoa tưởng niệm. Tai nạn truy đuổi trên cao tốc có xu hướng tăng vào dịp lễ Tết khi lưu lượng di chuyển tập trung, cảnh sát tiếp tục kêu gọi giữ khoảng cách an toàn đầy đủ.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/articles/763c2dee8ebe0b761e27432c6dc8a169a21be1b6" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">追突</td><td class="reading">ついとつ</td><td class="hanviet">truy đột</td><td class="meaning">đâm từ phía sau</td></tr>
+            <tr><td class="jp-word">業務上過失致死</td><td class="reading">ぎょうむじょうかしつちし</td><td class="hanviet">nghiệp vụ thượng quá thất trí tử</td><td class="meaning">gây chết người do sơ suất nghề nghiệp</td></tr>
+            <tr><td class="jp-word">現行犯逮捕</td><td class="reading">げんこうはんたいほ</td><td class="hanviet">hiện hành phạm đãi phổ</td><td class="meaning">bắt quả tang</td></tr>
+            <tr><td class="jp-word">前方不注意</td><td class="reading">ぜんぽうふちゅうい</td><td class="hanviet">tiền phương bất chú ý</td><td class="meaning">không chú ý phía trước</td></tr>
+            <tr><td class="jp-word">車間距離</td><td class="reading">しゃかんきょり</td><td class="hanviet">xa gian cự li</td><td class="meaning">khoảng cách giữa các xe</td></tr>
+            <tr><td class="jp-word">視認性</td><td class="reading">しにんせい</td><td class="hanviet">thị nhận tính</td><td class="meaning">khả năng nhìn thấy, tầm nhìn</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～とみられる</strong> — được cho là, có vẻ là (phỏng đoán)
+            <div class="example">
+              <span class="jp">前方不注意のまま高速走行を続けたとみられる。</span>
+              <span class="vi">Người lái được cho là đã tiếp tục chạy tốc độ cao mà không chú ý phía trước.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～傾向がある</strong> — có xu hướng ...
+            <div class="example">
+              <span class="jp">追突事故は年末年始の移動が集中する時期に増加する傾向がある。</span>
+              <span class="vi">Tai nạn truy đuổi có xu hướng tăng vào dịp Tết khi lưu lượng tập trung.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A4 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A4</span>年末ジャンボ宝くじ抽せんでハプニング連発——当選番号掲示ミスや機器トラブルが相次ぐ</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          年の瀬恒例の年末ジャンボ宝くじの公開抽せんが東京で行われたが、今年は例年にないハプニングが複数件発生し、視聴者や参加者を驚かせた。まず当選番号をリアルタイムで表示する電光掲示板にシステム障害が生じ、一部の番号が正しく表示されない事態が発生した。司会進行役がアドリブでフォローする場面もあったが、現場は一時混乱した。次に、番号を読み上げる自動音声システムも途中で音声が途切れるという不具合が起きた。運営側は「当選番号自体に変更はなく、公式サイトおよびメディア発表の番号が正式なもの」と説明し、当選者への影響はないと強調している。SNS上では「ハプニングだらけの年末抽せん」と話題になり、様々な反応が寄せられている。
+        </p>
+        <div class="translation-vi">
+          Lễ bốc thăm công khai xổ số cuối năm (Year-end Jumbo) thường niên tại Tokyo năm nay xảy ra nhiều sự cố bất thường, khiến khán giả và người tham dự bất ngờ. Đầu tiên, bảng hiển thị điện tử hiển thị số trúng thưởng theo thời gian thực gặp sự cố hệ thống, một số số không được hiển thị chính xác. Người dẫn chương trình đã cố gắng ứng phó linh hoạt, nhưng hiện trường tạm thời hỗn loạn. Tiếp theo, hệ thống giọng đọc tự động đọc số cũng gặp trục trặc khi âm thanh bị ngắt giữa chừng. Ban tổ chức giải thích rằng "bản thân các số trúng thưởng không thay đổi, số công bố trên website chính thức và truyền thông là chính thức", nhấn mạnh không có ảnh hưởng đến người trúng giải. Trên mạng xã hội, chủ đề "lễ bốc thăm cuối năm đầy sự cố" đã trở thành chủ đề nóng với nhiều phản ứng đa dạng từ người dùng.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608324" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">抽せん</td><td class="reading">ちゅうせん</td><td class="hanviet">trừu thiêm</td><td class="meaning">bốc thăm, quay số</td></tr>
+            <tr><td class="jp-word">当選番号</td><td class="reading">とうせんばんごう</td><td class="hanviet">đương tuyển phiên hiệu</td><td class="meaning">số trúng thưởng</td></tr>
+            <tr><td class="jp-word">電光掲示板</td><td class="reading">でんこうけいじばん</td><td class="hanviet">điện quang yết thị bản</td><td class="meaning">bảng hiển thị điện tử</td></tr>
+            <tr><td class="jp-word">システム障害</td><td class="reading">しすてむしょうがい</td><td class="hanviet">— chướng ngại</td><td class="meaning">sự cố hệ thống (system failure)</td></tr>
+            <tr><td class="jp-word">不具合</td><td class="reading">ふぐあい</td><td class="hanviet">bất cụ hợp</td><td class="meaning">trục trặc, lỗi kỹ thuật</td></tr>
+            <tr><td class="jp-word">恒例</td><td class="reading">こうれい</td><td class="hanviet">hằng lệ</td><td class="meaning">thường lệ hàng năm</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～が相次ぐ</strong> — xảy ra liên tiếp, dồn dập
+            <div class="example">
+              <span class="jp">機器トラブルや表示ミスが相次ぎ、会場は混乱した。</span>
+              <span class="vi">Sự cố thiết bị và lỗi hiển thị xảy ra liên tiếp, khiến hội trường hỗn loạn.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～に変更はない</strong> — không có thay đổi về ...
+            <div class="example">
+              <span class="jp">当選番号自体に変更はないと運営側は説明した。</span>
+              <span class="vi">Ban tổ chức giải thích rằng bản thân các số trúng thưởng không có thay đổi.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A5 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A5</span>お年玉をもらわない小学生が増加——キャッシュレス化と「子どもの遠慮」が背景に</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          お正月の風物詩であるお年玉をめぐる事情が変わりつつある。近年の調査では、小学生でお年玉を受け取らないケースが増えていることがわかった。背景には複数の要因がある。第一に、社会全体のキャッシュレス化が進み、現金を扱う機会が親世代でも減少していること。第二に、物価上昇の影響で親族や知人がまとまった現金をプレゼントすることへの心理的抵抗が生まれていること。第三に、子ども自身が「お金よりも体験や物がほしい」と感じるようになり、お年玉を遠慮するケースも報告されている。一方で、電子マネーやギフトカードの形でお年玉を渡す新しい方式も増えており、伝統的な「ポチ袋」文化との折り合いをどうつけるかが課題となっている。専門家は「形は変わっても気持ちを伝えることが大切」とコメントしている。
+        </p>
+        <div class="translation-vi">
+          Truyền thống trao tiền mừng tuổi (otoshidama) đầu năm đang thay đổi. Các khảo sát gần đây cho thấy ngày càng nhiều học sinh tiểu học không nhận tiền mừng tuổi. Có nhiều nguyên nhân đằng sau xu hướng này. Thứ nhất, với sự phổ biến của thanh toán không dùng tiền mặt trong toàn xã hội, ngay cả thế hệ phụ huynh cũng ít xử lý tiền mặt hơn. Thứ hai, giá cả tăng cao tạo ra tâm lý e ngại khi tặng một khoản tiền mặt lớn cho người thân hay bạn bè. Thứ ba, cũng có trường hợp được báo cáo là chính đứa trẻ cảm thấy "muốn trải nghiệm hoặc đồ vật hơn tiền" và từ chối tiền mừng tuổi. Mặt khác, hình thức trao tiền mừng tuổi qua tiền điện tử hoặc thẻ quà tặng cũng đang tăng lên, và câu hỏi về cách dung hòa với văn hóa "bì đỏ" truyền thống đang trở thành vấn đề. Chuyên gia nhận xét rằng "dù hình thức thay đổi, điều quan trọng vẫn là truyền đạt tình cảm".
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608338" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">お年玉</td><td class="reading">おとしだま</td><td class="hanviet">— niên ngọc</td><td class="meaning">tiền mừng tuổi đầu năm</td></tr>
+            <tr><td class="jp-word">風物詩</td><td class="reading">ふうぶつし</td><td class="hanviet">phong vật thi</td><td class="meaning">biểu tượng theo mùa, đặc trưng</td></tr>
+            <tr><td class="jp-word">遠慮</td><td class="reading">えんりょ</td><td class="hanviet">viễn lự</td><td class="meaning">từ chối lịch sự, ngại ngùng</td></tr>
+            <tr><td class="jp-word">心理的抵抗</td><td class="reading">しんりてきていこう</td><td class="hanviet">tâm lý đích đề kháng</td><td class="meaning">sự kháng cự về tâm lý</td></tr>
+            <tr><td class="jp-word">折り合い</td><td class="reading">おりあい</td><td class="hanviet">chiết hợp</td><td class="meaning">sự dung hòa, thỏa hiệp</td></tr>
+            <tr><td class="jp-word">ポチ袋</td><td class="reading">ぽちぶくろ</td><td class="hanviet">— đại</td><td class="meaning">phong bì nhỏ đựng tiền mừng</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～つつある</strong> — đang dần ..., đang trong quá trình ...
+            <div class="example">
+              <span class="jp">お年玉をめぐる事情が変わりつつある。</span>
+              <span class="vi">Tình hình xung quanh tiền mừng tuổi đang dần thay đổi.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～との折り合いをどうつけるか</strong> — làm sao dung hòa với ...
+            <div class="example">
+              <span class="jp">デジタル化と伝統文化との折り合いをどうつけるかが課題だ。</span>
+              <span class="vi">Làm thế nào dung hòa số hóa với văn hóa truyền thống là vấn đề đặt ra.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION B: JAPAN TECH/AI -->
+<section id="japan-tech" class="digest-section">
+  <h2 class="section-title">🇯🇵 Tech / AI in Japanese</h2>
+
+  <!-- B1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B1</span>GensparkのAI入力デバイス「SecondBrain VoicePad」——5ボタン＋音声でPC作業のAI開きコストを削減</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          AIツールのGenspark社が開発する「SecondBrain VoicePad」は、PC作業でAIを呼び出す際の手間を物理ボタンと音声入力で大幅に削減することを目指したデバイスだ。5つのプログラマブルボタンを搭載し、各ボタンにはアプリ起動や音声入力開始などのマクロを割り当てられる。さらに短押しと長押しで2種類の動作を設定できるため、実質10通りのショートカットが使える。GesparkのバックエンドはAIメモリレイヤー「SecondBrain」で、メール・会議・ファイル・作業履歴をリンクさせ、会話をまたいでコンテキストを保持する。AIアシスタント「Super Agent」は単一タスクをエンドツーエンドで処理し、「Super Team」はGPT・Claude・Geminiをコーディネーター「Spark AI」の下に統合する。各モデルにはデフォルトの役割があり、Claudeは分析と実装、GPTはライティング、Geminiはビジュアルを担当するが、タスクタイプによって変更も可能だ。2027年2月の発売を予定しており、現在は量産前サンプルのレビュー段階にある。
+        </p>
+        <div class="translation-vi">
+          "SecondBrain VoicePad" của công ty AI Genspark là thiết bị nhằm giảm đáng kể chi phí mở công cụ AI trong quá trình làm việc trên máy tính thông qua các nút vật lý và nhập liệu bằng giọng nói. Thiết bị có 5 nút có thể lập trình, mỗi nút có thể gán macro như khởi chạy ứng dụng hoặc bắt đầu nhập liệu bằng giọng nói. Hơn nữa, có thể cài đặt 2 loại tác vụ cho thao tác nhấn ngắn và nhấn dài, nên thực tế có 10 phím tắt khác nhau. Backend của Genspark là lớp bộ nhớ AI "SecondBrain", liên kết email, cuộc họp, file và lịch sử làm việc để duy trì context qua các phiên hội thoại. AI assistant "Super Agent" xử lý tác vụ đơn từ đầu đến cuối, còn "Super Team" tích hợp GPT, Claude và Gemini dưới sự điều phối của "Spark AI". Mỗi model có vai trò mặc định: Claude phụ trách phân tích và implementation, GPT phụ trách viết lách, Gemini phụ trách trực quan hóa, nhưng có thể thay đổi tùy theo loại tác vụ. Dự kiến ra mắt vào tháng 2 năm 2027, hiện đang trong giai đoạn review mẫu trước sản xuất hàng loạt.
+        </div>
+        <div class="source">
+          出典: ITmedia NEWS · 2026-12-31 · 著者: 小寺信良 ·
+          <a href="https://www.itmedia.co.jp/news/article/2612/31/2000004474/" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">入力デバイス</td><td class="reading">にゅうりょくでばいす</td><td class="hanviet">nhập lực —</td><td class="meaning">thiết bị nhập liệu (input device)</td></tr>
+            <tr><td class="jp-word">搭載</td><td class="reading">とうさい</td><td class="hanviet">trang tái</td><td class="meaning">được tích hợp, được trang bị</td></tr>
+            <tr><td class="jp-word">割り当てる</td><td class="reading">わりあてる</td><td class="hanviet">cát đương</td><td class="meaning">gán, phân công</td></tr>
+            <tr><td class="jp-word">作業履歴</td><td class="reading">さぎょうりれき</td><td class="hanviet">tác nghiệp lý lịch</td><td class="meaning">lịch sử làm việc (work history)</td></tr>
+            <tr><td class="jp-word">コーディネーター</td><td class="reading">こーでぃねーたー</td><td class="hanviet">—</td><td class="meaning">người điều phối (coordinator)</td></tr>
+            <tr><td class="jp-word">量産前</td><td class="reading">りょうさんまえ</td><td class="hanviet">lượng sản tiền</td><td class="meaning">trước sản xuất hàng loạt (pre-production)</td></tr>
+            <tr><td class="jp-word">実質</td><td class="reading">じっしつ</td><td class="hanviet">thực chất</td><td class="meaning">thực tế, trên thực chất</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を目指した</strong> — nhằm mục tiêu ..., hướng đến ...
+            <div class="example">
+              <span class="jp">AI入力の手間を削減することを目指したデバイスが登場した。</span>
+              <span class="vi">Một thiết bị nhằm mục tiêu giảm thiểu công sức nhập liệu AI đã ra đời.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～によって変更も可能だ</strong> — cũng có thể thay đổi tùy theo ...
+            <div class="example">
+              <span class="jp">デフォルトの役割はタスクタイプによって変更も可能だ。</span>
+              <span class="vi">Vai trò mặc định cũng có thể thay đổi tùy theo loại tác vụ.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B2</span>今度こそクラウド環境に移行しよう——AIエージェント並列実行を自宅Macから解放する実践ガイド</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          Zennに投稿された技術記事が大きな注目を集めている。著者のにっしー（Byteflare）氏は、AIエージェントの並列実行や重いテスト作業でMacが過熱し始めたことをきっかけに、クラウド環境への移行を本格的に進めた経緯を詳述している。クラウドコンテナは4 vCPU・15 GiBのRAMが確保でき、ローカルMacとは比較にならないリソースを提供する。構成の核心は「1本の<code>bootstrap.sh</code>でどのクラウドでも同じ環境を再現できる」ことで、個人設定はプライベートリポジトリに分離している。認証情報の管理には1PasswordとCloudflare Workers Durable Objectを使ったシークレットvaultを組み合わせており、OAuthリフレッシュトークンが並列コンテナ間で競合しないよう工夫している。Claude Code CloudはPATなしで複数のプライベートリポジトリをマウントできるが、CodexやAntigravityはGIT_ASKPASSでトークンを渡す必要がある。記事は5つのセットアップ手順と3つの落とし穴（1Passwordアイテム名の@問題など）を具体的に解説しており、AI駆動開発の実運用ノウハウとして高く評価されている。
+        </p>
+        <div class="translation-vi">
+          Một bài viết kỹ thuật đăng trên Zenn đang thu hút sự chú ý lớn. Tác giả にっしー (Byteflare) mô tả chi tiết quá trình chuyển sang môi trường cloud sau khi Mac bắt đầu quá nhiệt do chạy AI agent song song và các tác vụ test nặng. Cloud container có thể cung cấp 4 vCPU và 15 GiB RAM, cho tài nguyên vượt trội hơn hẳn so với Mac cục bộ. Điểm cốt lõi của cấu hình là "có thể tái tạo cùng môi trường trên bất kỳ cloud nào chỉ với một file `bootstrap.sh`", với cài đặt cá nhân được tách thành repository riêng tư. Quản lý thông tin xác thực kết hợp 1Password với secret vault dùng Cloudflare Workers Durable Object, được thiết kế để OAuth refresh token không xung đột giữa các container song song. Claude Code Cloud có thể mount nhiều repository riêng tư mà không cần PAT, nhưng Codex và Antigravity cần truyền token qua GIT_ASKPASS. Bài viết giải thích cụ thể 5 bước cài đặt và 3 cạm bẫy (bao gồm vấn đề ký tự @ trong tên item 1Password), và được đánh giá cao như là kinh nghiệm vận hành thực tế trong AI-driven development.
+        </div>
+        <div class="source">
+          出典: Zenn · 2026-12-29 · 著者: にっしー (Byteflare) ·
+          <a href="https://zenn.dev/kotosearch/articles/57131cd72a43f8" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">並列実行</td><td class="reading">へいれつじっこう</td><td class="hanviet">tịnh liệt thực hành</td><td class="meaning">thực thi song song (parallel execution)</td></tr>
+            <tr><td class="jp-word">過熱</td><td class="reading">かねつ</td><td class="hanviet">quá nhiệt</td><td class="meaning">quá nhiệt, nóng quá mức</td></tr>
+            <tr><td class="jp-word">移行</td><td class="reading">いこう</td><td class="hanviet">di hành</td><td class="meaning">chuyển đổi, migration</td></tr>
+            <tr><td class="jp-word">認証情報</td><td class="reading">にんしょうじょうほう</td><td class="hanviet">nhận chứng tình báo</td><td class="meaning">thông tin xác thực (credentials)</td></tr>
+            <tr><td class="jp-word">競合</td><td class="reading">きょうごう</td><td class="hanviet">cạnh hợp</td><td class="meaning">xung đột, cạnh tranh (conflict)</td></tr>
+            <tr><td class="jp-word">落とし穴</td><td class="reading">おとしあな</td><td class="hanviet">lạc huyệt</td><td class="meaning">cạm bẫy, pitfall</td></tr>
+            <tr><td class="jp-word">実運用</td><td class="reading">じつうんよう</td><td class="hanviet">thực vận dụng</td><td class="meaning">vận hành thực tế (production use)</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～をきっかけに</strong> — lấy ... làm cơ hội, bắt đầu từ ...
+            <div class="example">
+              <span class="jp">Macが過熱し始めたことをきっかけに、クラウド移行を進めた。</span>
+              <span class="vi">Lấy việc Mac bắt đầu quá nhiệt làm cơ hội, tác giả tiến hành chuyển sang cloud.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～よう工夫している</strong> — cố gắng thiết kế/sắp xếp để ..., khéo léo xử lý để ...
+            <div class="example">
+              <span class="jp">並列コンテナ間でトークンが競合しないよう工夫している。</span>
+              <span class="vi">Được thiết kế để token không xung đột giữa các container song song.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B3</span>Amazon Aurora DSQLにナノ秒精度の「ポイントインタイムリカバリ」が追加——任意時刻へのDB復元が可能に</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          AWSのサーバーレス分散SQLデータベース「Amazon Aurora DSQL」に、ナノ秒単位で時刻を指定できる「ポイントインタイムリカバリ（PITR）」機能が追加された。従来のPITRは分単位での指定が一般的だったが、Aurora DSQLの実装では取引の開始・終了のどちらのタイムスタンプにもナノ秒精度で復元先を指定できる。これにより、特定のトランザクションの直前や直後の状態にピンポイントで戻せるようになり、金融系や在庫管理システムなど高精度な時刻管理が求められるシステムでの活用が期待される。Aurora DSQLはAWS re:Invent 2024でプレビュー公開され、従来のAurora PostgreSQLとは別系統の分散アーキテクチャを採用している。今回の機能追加はGAリリースに向けた機能拡充の一環とみられており、競合するNeon・PlanetScaleなどとの差別化要素となりそうだ。
+        </p>
+        <div class="translation-vi">
+          Tính năng "Point-In-Time Recovery (PITR)" với độ chính xác nano giây đã được thêm vào cơ sở dữ liệu SQL phân tán serverless của AWS là "Amazon Aurora DSQL". Trong khi PITR truyền thống thường chỉ định theo đơn vị phút, implementation của Aurora DSQL cho phép chỉ định điểm khôi phục với độ chính xác nano giây cho cả timestamp bắt đầu lẫn kết thúc giao dịch. Điều này cho phép khôi phục chính xác về trạng thái ngay trước hoặc ngay sau một giao dịch cụ thể, và được kỳ vọng sẽ hữu ích cho các hệ thống yêu cầu quản lý thời gian chính xác cao như hệ thống tài chính hay quản lý tồn kho. Aurora DSQL được preview tại AWS re:Invent 2024, áp dụng kiến trúc phân tán khác với Aurora PostgreSQL truyền thống. Tính năng bổ sung lần này được cho là một phần trong việc mở rộng tính năng hướng đến bản GA release, và có khả năng trở thành yếu tố khác biệt so với các đối thủ như Neon hay PlanetScale.
+        </div>
+        <div class="source">
+          出典: Publickey · 2026-12-24 ·
+          <a href="https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">分散</td><td class="reading">ぶんさん</td><td class="hanviet">phân tán</td><td class="meaning">phân tán (distributed)</td></tr>
+            <tr><td class="jp-word">復元</td><td class="reading">ふくげん</td><td class="hanviet">phục nguyên</td><td class="meaning">khôi phục, restore</td></tr>
+            <tr><td class="jp-word">取引</td><td class="reading">とりひき</td><td class="hanviet">thủ dẫn</td><td class="meaning">giao dịch (transaction)</td></tr>
+            <tr><td class="jp-word">ピンポイント</td><td class="reading">ぴんぽいんと</td><td class="hanviet">—</td><td class="meaning">chính xác (pinpoint)</td></tr>
+            <tr><td class="jp-word">差別化</td><td class="reading">さべつか</td><td class="hanviet">sai biệt hóa</td><td class="meaning">sự khác biệt hóa (differentiation)</td></tr>
+            <tr><td class="jp-word">機能拡充</td><td class="reading">きのうかくじゅう</td><td class="hanviet">cơ năng khoáng sung</td><td class="meaning">mở rộng tính năng (feature expansion)</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～に向けた〜の一環とみられている</strong> — được cho là một phần của ... hướng đến ...
+            <div class="example">
+              <span class="jp">今回の機能追加はGAリリースに向けた機能拡充の一環とみられている。</span>
+              <span class="vi">Việc bổ sung tính năng lần này được cho là một phần trong việc mở rộng tính năng hướng đến bản GA.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜となりそうだ</strong> — có vẻ sẽ trở thành ..., nhiều khả năng sẽ ...
+            <div class="example">
+              <span class="jp">ナノ秒精度の復元機能が競合との差別化要素となりそうだ。</span>
+              <span class="vi">Tính năng khôi phục với độ chính xác nano giây có vẻ sẽ trở thành yếu tố khác biệt với đối thủ.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION C: GLOBAL TECH/AI -->
+<section id="global-tech" class="digest-section">
+  <h2 class="section-title">🌐 Global Tech / AI (English)</h2>
+
+  <!-- C1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C1</span>Anthropic Expands Safeguards on AI Research — Blocks Claude From Helping Build Next-Gen LLMs</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Original Article (EN)</div>
+        <p class="content-text lang-en">
+          Anthropic has announced a significant expansion of its safeguards specifically targeting AI research assistance. Starting with the next Opus model, Claude will be prevented from helping with LLM pretraining work — including tokenizer design, model architecture choices, optimizer tuning, and scaling law research. Released Claude models are also receiving training changes intended to slow their improvement at LLM R&D tasks. When users attempt blocked AI research work, they will receive a visible refusal message and fall back to an older Claude model. Critically, non-LLM machine learning work such as fraud detection, recommendation systems, and medical imaging is explicitly excluded from these restrictions. The stated motivation is preventing "compute multipliers" — algorithmic efficiency gains that could spread quickly and allow many developers to build dangerous models, potentially outpacing human oversight. Sam McCandlish, Anthropic's Responsible Scaling Officer, wrote the announcement and acknowledged that an earlier June 2026 safeguard that silently weakened responses was the wrong approach. Anthropic says its own internal research models are exempt. The company has also delayed its next pretraining run by at least six weeks and is piloting a 14-day waiting period before using new frontier models for capabilities research.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge high">🔴 HIGH</span>
+          <span class="impact-text">Claude is no longer a resource for LLM architecture research or pretraining work</span>
+        </div>
+        <div class="source">
+          出典: Anthropic News · 2026-12-18 · Author: Sam McCandlish ·
+          <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 Giải thích + Từ điển thuật ngữ</div>
+        <div class="translation-vi">
+          Anthropic đã thông báo mở rộng đáng kể các biện pháp bảo vệ nhắm cụ thể vào hỗ trợ nghiên cứu AI. Bắt đầu từ model Opus tiếp theo, Claude sẽ bị ngăn không giúp đỡ công việc pretraining LLM — bao gồm thiết kế tokenizer, lựa chọn kiến trúc model, điều chỉnh optimizer và nghiên cứu scaling law. Các model Claude đã phát hành cũng nhận được thay đổi trong quá trình training nhằm làm chậm khả năng cải thiện trong các tác vụ R&D LLM. Khi người dùng cố gắng thực hiện công việc nghiên cứu AI bị chặn, họ sẽ thấy thông báo từ chối rõ ràng và được chuyển về model Claude cũ hơn. Công việc machine learning không liên quan đến LLM như phát hiện gian lận, hệ thống gợi ý và hình ảnh y tế được ngoại trừ rõ ràng. Động lực được nêu ra là ngăn chặn "compute multipliers" — các cải tiến hiệu quả thuật toán có thể lan rộng nhanh chóng và cho phép nhiều developer xây dựng các model nguy hiểm, có thể vượt qua khả năng giám sát của con người.
+        </div>
+        <div class="impact-note">Nếu bạn đang nghiên cứu về LLM architecture, tokenization hoặc training optimization, Claude sẽ từ chối hỗ trợ từ Opus model tiếp theo. Đây là thay đổi quan trọng cần lưu ý nếu dùng Claude cho nghiên cứu kỹ thuật AI.</div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ kỹ thuật</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr><td class="term-en">Compute multipliers</td><td class="term-pron">/kəmˈpjuːt ˈmʌltɪplaɪərz/</td><td class="term-explain">Những cải tiến thuật toán làm tăng hiệu quả tính toán, cho phép đạt kết quả tốt hơn với cùng lượng tài nguyên; đáng lo ngại vì có thể "democratize" khả năng xây dựng model nguy hiểm</td></tr>
+            <tr><td class="term-en">Pretraining</td><td class="term-pron">/priːˈtreɪnɪŋ/</td><td class="term-explain">Giai đoạn huấn luyện ban đầu của LLM trên tập dữ liệu khổng lồ trước khi fine-tuning; là công đoạn tốn kém và tạo ra khả năng cơ bản của model</td></tr>
+            <tr><td class="term-en">Responsible Scaling Officer</td><td class="term-pron">/rɪˈspɒnsɪbəl ˈskeɪlɪŋ ˈɒfɪsər/</td><td class="term-explain">Chức danh tại Anthropic chịu trách nhiệm giám sát các chính sách phát triển AI an toàn theo Responsible Scaling Policy (RSP)</td></tr>
+            <tr><td class="term-en">Capability research</td><td class="term-pron">/ˌkeɪpəˈbɪlɪti rɪˈsɜːtʃ/</td><td class="term-explain">Nghiên cứu nhằm cải thiện khả năng của model AI; phân biệt với safety research nhắm vào làm model an toàn hơn</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C2</span>HashiCorp HCP Terraform Fully Restored After Internal CI Breach — Signing Keys Intact, No Backdoored Releases</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Original Article (EN)</div>
+        <p class="content-text lang-en">
+          HashiCorp (now owned by IBM) has confirmed full recovery of its HCP Terraform service following a December 7 intrusion into its internal continuous integration (CI) pipeline. The company disclosed the attack on December 9, immediately halting software releases and suspending the HCP Terraform hosted service while the investigation proceeded. Recovery was completed on December 15. HashiCorp reports that its software signing keys were not exfiltrated, that its repository integrity was verified intact, and that no unauthorized software releases occurred during the incident window. In response, HashiCorp rotated all cloud access credentials, source-control credentials, and internal encryption keys. Network segmentation and trust policies were redesigned, the HCP Terraform hosting and deployment infrastructure was fully rebuilt from scratch, and all bots were removed from the HashiCorp GitHub organization. The official advisory is catalogued as HCSEC-2026-64. This incident follows a pattern of CI/CD infrastructure attacks seen across the industry in 2026, underscoring that build pipelines remain a high-value target for supply chain compromise attempts.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">If you use Terraform Cloud/HCP Terraform, audit your workspace credentials and verify downloaded release checksums from Dec 7–15</span>
+        </div>
+        <div class="source">
+          出典: Publickey · 2026-12-17 ·
+          <a href="https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 Giải thích + Từ điển thuật ngữ</div>
+        <div class="translation-vi">
+          HashiCorp (hiện thuộc IBM) đã xác nhận khôi phục hoàn toàn dịch vụ HCP Terraform sau vụ xâm nhập vào pipeline CI nội bộ ngày 7 tháng 12. Công ty đã công bố vụ tấn công vào ngày 9 tháng 12, ngay lập tức dừng phát hành phần mềm và tạm ngừng dịch vụ HCP Terraform trong quá trình điều tra. Việc khôi phục hoàn thành vào ngày 15 tháng 12. HashiCorp báo cáo rằng khóa ký phần mềm không bị rò rỉ, tính toàn vẹn của repository đã được xác minh, và không có phần mềm nào được phát hành trái phép trong khoảng thời gian sự cố. Để ứng phó, HashiCorp đã xoay tất cả thông tin xác thực truy cập cloud, thông tin xác thực source control, và các khóa mã hóa nội bộ. Phân đoạn mạng và chính sách tin cậy được thiết kế lại, cơ sở hạ tầng hosting và deployment của HCP Terraform được xây dựng lại từ đầu, và tất cả bot bị xóa khỏi tổ chức GitHub của HashiCorp.
+        </div>
+        <div class="impact-note">Nếu bạn dùng Terraform Cloud hoặc HCP Terraform và đã download binary hoặc provider trong khoảng 7-15 tháng 12, nên verify SHA256 checksum của binary đó. Ngoài ra, hãy kiểm tra lại workspace credentials và API token đang dùng.</div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ kỹ thuật</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr><td class="term-en">CI/CD pipeline</td><td class="term-pron">/ˌsiː aɪ ˌsiː diː ˈpaɪplaɪn/</td><td class="term-explain">Chuỗi tự động hóa từ build, test đến deploy; khi bị xâm phạm, kẻ tấn công có thể chèn code độc hại vào phần mềm phát hành</td></tr>
+            <tr><td class="term-en">Code signing key</td><td class="term-pron">/kəʊd ˈsaɪnɪŋ kiː/</td><td class="term-explain">Khóa mật mã để ký số phần mềm, chứng minh phần mềm đến từ nhà phát hành hợp lệ và không bị giả mạo sau khi phát hành</td></tr>
+            <tr><td class="term-en">Supply chain attack</td><td class="term-pron">/səˈplaɪ tʃeɪn əˈtæk/</td><td class="term-explain">Tấn công vào chuỗi cung ứng phần mềm, nhắm vào công cụ hoặc dịch vụ được nhiều tổ chức dùng để lan rộng mã độc</td></tr>
+            <tr><td class="term-en">Credential rotation</td><td class="term-pron">/krɪˈdenʃəl rəʊˈteɪʃən/</td><td class="term-explain">Quy trình thay thế toàn bộ thông tin xác thực (API key, password, token) sau sự cố bảo mật để vô hiệu hóa quyền truy cập của kẻ tấn công</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C3</span>Claude Sift Beacon Evidence — Chat Titles and Account IDs Sent to Third-Party Fraud Tracker via Anthropic CDN</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Original Article (EN)</div>
+        <p class="content-text lang-en">
+          A researcher named David Bellamy has published raw Chromium cache files from macOS Claude Desktop that he claims show Anthropic routing user data through Sift Science, a third-party fraud detection service, via CNAME cloaking. The technique works by having a first-party hostname (<code>s-cdn.anthropic.com</code>) resolve via DNS to a Sift-controlled domain (<code>b-0.hexagon-cdn.com</code>), making the third-party request appear as a first-party call and bypassing standard tracker-blocking tools. The captured beacon allegedly included plaintext chat conversation titles, an account UUID, the chat URL, and approximately 75 device and browser fingerprint parameters. Critically, the researcher states that message body content was not included. Anthropic's public subprocessor list does name Sift Science for "fraud and abuse detection." Notably, Anthropic had previously removed an undisclosed device-information collection module from the Claude desktop app after separate outside scrutiny in late December 2026. The repository provides SHA-256 checksums and shell commands for users to inspect their own macOS cache and replicate the findings. The beacon evidence is now circulating in the HackerNews and security communities with 258 upvotes.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge high">🔴 HIGH</span>
+          <span class="impact-text">Claude Desktop users: chat titles and account IDs may be shared with Sift Science for fraud detection; message bodies not included</span>
+        </div>
+        <div class="source">
+          出典: GitHub (DavidBellamy/claude-sift-beacon-evidence) · 2026-12-31 ·
+          <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 Giải thích + Từ điển thuật ngữ</div>
+        <div class="translation-vi">
+          Nhà nghiên cứu David Bellamy đã công bố các file cache Chromium thô từ Claude Desktop trên macOS mà ông cho là cho thấy Anthropic đang định tuyến dữ liệu người dùng qua Sift Science, một dịch vụ phát hiện gian lận bên thứ ba, thông qua kỹ thuật CNAME cloaking. Kỹ thuật này hoạt động bằng cách để tên miền first-party (<code>s-cdn.anthropic.com</code>) phân giải DNS thành tên miền do Sift kiểm soát (<code>b-0.hexagon-cdn.com</code>), khiến request bên thứ ba trông giống như cuộc gọi first-party và vượt qua các công cụ chặn tracker thông thường. Beacon được ghi lại được cho là bao gồm tiêu đề hội thoại chat dạng plaintext, UUID tài khoản, URL chat, và khoảng 75 tham số fingerprint của thiết bị và trình duyệt. Đáng chú ý, nhà nghiên cứu khẳng định nội dung tin nhắn không được đưa vào. Danh sách subprocessor công khai của Anthropic đã liệt kê Sift Science cho mục đích "phát hiện gian lận và lạm dụng". Trước đó, Anthropic đã xóa một module thu thập thông tin thiết bị không được công bố khỏi app Claude Desktop sau scrutiny từ bên ngoài vào cuối tháng 12 năm 2026.
+        </div>
+        <div class="impact-note">Nếu bạn dùng Claude Desktop trên macOS, tiêu đề cuộc trò chuyện và UUID tài khoản của bạn có thể đang được gửi đến Sift Science. Nội dung tin nhắn không bao gồm. Nên kiểm tra Anthropic's subprocessor list và cân nhắc dùng API trực tiếp nếu lo ngại về privacy.</div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ kỹ thuật</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr><td class="term-en">CNAME cloaking</td><td class="term-pron">/ˈsiːneɪm ˈkləʊkɪŋ/</td><td class="term-explain">Kỹ thuật ẩn danh third-party tracker bằng cách tạo subdomain first-party trỏ đến máy chủ của tracker qua DNS CNAME, vượt qua các blocklist thông thường</td></tr>
+            <tr><td class="term-en">Beacon</td><td class="term-pron">/ˈbiːkən/</td><td class="term-explain">Request nhỏ gửi đến máy chủ analytics hoặc tracking để báo cáo sự kiện; thường là pixel 1x1 hoặc fetch request ngầm</td></tr>
+            <tr><td class="term-en">Device fingerprint</td><td class="term-pron">/dɪˈvaɪs ˈfɪŋɡəprɪnt/</td><td class="term-explain">Tập hợp các thông số kỹ thuật của thiết bị (màn hình, font, timezone, GPU...) đủ để nhận dạng user mà không cần cookie</td></tr>
+            <tr><td class="term-en">Subprocessor</td><td class="term-pron">/sʌbˈprəʊsesə/</td><td class="term-explain">Bên thứ ba được một công ty thuê để xử lý dữ liệu người dùng thay mặt họ; theo GDPR/CCPA, cần được liệt kê công khai</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- PREV DIGESTS NAV -->
+<div class="prev-digests">
+  <h3>📂 Bản tin trước đó</h3>
+  <ul class="prev-digests-list">
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_1500.html">2026-12-31 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_1000.html">2026-12-31 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_0500.html">2026-12-31 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_0000.html">2026-12-31 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_2000.html">2026-12-30 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_1500.html">2026-12-30 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_1000.html">2026-12-30 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_0500.html">2026-12-30 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_0000.html">2026-12-30 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-29_2000.html">2026-12-29 20:00</a></li>
+  </ul>
+</div>
+
+<footer>
+  デイリーダイジェスト · 生成: 2026-12-31 20:00 JST · JLPT N2+ 学習者向け
+</footer>
+
+<script>
+  (function() {
+    var btns = document.querySelectorAll('.theme-toggle button');
+    var html = document.documentElement;
+    function setTheme(val) {
+      localStorage.setItem('digest-theme', val);
+      if (val === 'system') {
+        html.removeAttribute('data-theme');
+      } else {
+        html.setAttribute('data-theme', val);
+      }
+      btns.forEach(function(b) {
+        b.classList.toggle('active', b.dataset.themeValue === val);
+      });
+    }
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    btns.forEach(function(b) {
+      b.classList.toggle('active', b.dataset.themeValue === saved);
+      b.addEventListener('click', function() { setTheme(this.dataset.themeValue); });
+    });
+  })();
+</script>
+</body>
+</html>

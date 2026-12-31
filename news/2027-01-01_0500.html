@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デイリーダイジェスト - 2027-01-01 05:00 JST</title>
+<style>
+  :root,
+  [data-theme="light"] {
+    --bg: #f8f5f0;
+    --card: #ffffff;
+    --card-alt: #fdfcf8;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --accent-jp: #b91c1c;
+    --accent-tech-jp: #059669;
+    --accent-global: #0369a1;
+    --accent-soft-jp: #fef2f2;
+    --accent-soft-tech-jp: #ecfdf5;
+    --accent-soft-global: #f0f9ff;
+    --sub: #6b6b6b;
+    --border: #e5e1da;
+    --divider: #d4cfc5;
+    --jp-mark: #c2410c;
+    --vi: #0369a1;
+    --vi-bg: #f0f9ff;
+    --vi-ink: #0c4a6e;
+    --grammar: #7c3aed;
+    --grammar-bg: #fafaf5;
+    --code-bg: #f1efe9;
+    --note-bg: #fef9e7;
+    --note-border: #d69e2e;
+    --note-ink: #744210;
+    --impact-high: #dc2626;
+    --impact-med: #ea580c;
+    --impact-low: #ca8a04;
+    --header-gradient-start: #fafaf5;
+    --shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f0e0c;
+    --card: #1a1814;
+    --card-alt: #15130f;
+    --ink: #e8e4dc;
+    --ink-soft: #b8b4ac;
+    --accent-jp: #f87171;
+    --accent-tech-jp: #34d399;
+    --accent-global: #60a5fa;
+    --accent-soft-jp: #2a1515;
+    --accent-soft-tech-jp: #0d2820;
+    --accent-soft-global: #0c2440;
+    --sub: #8b8680;
+    --border: #332f28;
+    --divider: #2a2620;
+    --jp-mark: #fb923c;
+    --vi: #60a5fa;
+    --vi-bg: #0c2440;
+    --vi-ink: #bfdbfe;
+    --grammar: #c4b5fd;
+    --grammar-bg: #1c1a16;
+    --code-bg: #2a2620;
+    --note-bg: #2a2410;
+    --note-border: #ca8a04;
+    --note-ink: #fde68a;
+    --impact-high: #ef4444;
+    --impact-med: #f97316;
+    --impact-low: #eab308;
+    --header-gradient-start: #1c1a16;
+    --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: #0f0e0c;
+      --card: #1a1814;
+      --card-alt: #15130f;
+      --ink: #e8e4dc;
+      --ink-soft: #b8b4ac;
+      --accent-jp: #f87171;
+      --accent-tech-jp: #34d399;
+      --accent-global: #60a5fa;
+      --accent-soft-jp: #2a1515;
+      --accent-soft-tech-jp: #0d2820;
+      --accent-soft-global: #0c2440;
+      --sub: #8b8680;
+      --border: #332f28;
+      --divider: #2a2620;
+      --jp-mark: #fb923c;
+      --vi: #60a5fa;
+      --vi-bg: #0c2440;
+      --vi-ink: #bfdbfe;
+      --grammar: #c4b5fd;
+      --grammar-bg: #1c1a16;
+      --code-bg: #2a2620;
+      --note-bg: #2a2410;
+      --note-border: #ca8a04;
+      --note-ink: #fde68a;
+      --impact-high: #ef4444;
+      --impact-med: #f97316;
+      --impact-low: #eab308;
+      --header-gradient-start: #1c1a16;
+      --shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+    line-height: 1.75;
+  }
+  header.page-head {
+    border-bottom: 3px double var(--accent-jp);
+    padding-bottom: 1.2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  header.page-head h1 {
+    font-size: 2rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.08em;
+  }
+  header.page-head .meta {
+    color: var(--sub);
+    font-size: 0.95rem;
+    font-family: system-ui, sans-serif;
+  }
+
+  nav.toc {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+  }
+  nav.toc a {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  nav.toc a:hover { background: var(--accent-soft-jp); color: var(--accent-jp); }
+
+  section.digest-section { margin-bottom: 3rem; }
+  .section-title {
+    font-size: 1.5rem;
+    padding: 0.6rem 1.2rem;
+    margin: 0 0 1.5rem;
+    border-radius: 4px;
+    font-family: system-ui, "Noto Sans", sans-serif;
+    font-weight: 600;
+  }
+  #japan-news .section-title {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    border-left: 5px solid var(--accent-jp);
+  }
+  #japan-tech .section-title {
+    background: var(--accent-soft-tech-jp);
+    color: var(--accent-tech-jp);
+    border-left: 5px solid var(--accent-tech-jp);
+  }
+  #global-tech .section-title {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    border-left: 5px solid var(--accent-global);
+  }
+
+  article.news-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .card-header {
+    padding: 1rem 1.5rem;
+    background: linear-gradient(to bottom, var(--header-gradient-start), var(--card));
+    border-bottom: 1px solid var(--border);
+  }
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .news-no {
+    display: inline-block;
+    font-size: 0.7rem;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  #japan-news .news-no { background: var(--accent-jp); color: white; }
+  #japan-tech .news-no { background: var(--accent-tech-jp); color: white; }
+  #global-tech .news-no { background: var(--accent-global); color: white; }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .col {
+    padding: 1.25rem 1.5rem;
+  }
+  .col-left {
+    border-right: 1px solid var(--divider);
+  }
+  .col-right {
+    background: var(--card-alt);
+  }
+  .col-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sub);
+    font-family: system-ui, sans-serif;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+
+  .content-text {
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 0 0 1rem;
+    text-align: justify;
+  }
+  .content-text.lang-en {
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+  .content-text.lang-ja {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+
+  .translation-vi {
+    font-family: "Noto Sans", system-ui, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 1rem 0;
+    padding: 0.8rem 1rem;
+    background: var(--vi-bg);
+    border-left: 3px solid var(--vi);
+    border-radius: 2px;
+    color: var(--vi-ink);
+  }
+  .translation-vi::before {
+    content: "🇻🇳 ";
+    font-weight: bold;
+  }
+
+  .impact-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+    margin: 0.8rem 0;
+    padding: 0.4rem 0;
+  }
+  .impact-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: white;
+  }
+  .impact-badge.high { background: var(--impact-high); }
+  .impact-badge.medium { background: var(--impact-med); }
+  .impact-badge.low { background: var(--impact-low); }
+  .impact-text { color: var(--sub); }
+
+  .impact-note {
+    font-family: system-ui, sans-serif;
+    font-size: 0.88rem;
+    color: var(--note-ink);
+    padding: 0.55rem 0.85rem;
+    background: var(--note-bg);
+    border-left: 3px solid var(--note-border);
+    border-radius: 2px;
+    margin: 0.6rem 0 1rem;
+  }
+  .impact-note::before { content: "💡 "; }
+
+  .edu-block {
+    margin-top: 1rem;
+    font-family: system-ui, "Noto Sans", sans-serif;
+  }
+  .edu-block h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sub);
+    margin: 0.8rem 0 0.4rem;
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 3px;
+  }
+  table.vocab, table.term-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  table.vocab th, table.vocab td,
+  table.term-table th, table.term-table td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.vocab th {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  table.term-table th {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  td.jp-word { font-family: "Hiragino Mincho ProN", serif; font-size: 1rem; white-space: nowrap; }
+  td.reading { color: var(--sub); font-size: 0.8rem; white-space: nowrap; }
+  td.hanviet { color: var(--accent-jp); font-style: italic; font-size: 0.8rem; white-space: nowrap; }
+  td.meaning { font-size: 0.85rem; }
+  td.term-en { font-family: "SF Mono", Monaco, monospace; font-size: 0.9rem; font-weight: 600; color: var(--accent-global); white-space: nowrap; }
+  td.term-pron { font-size: 0.8rem; color: var(--sub); font-style: italic; white-space: nowrap; }
+  td.term-explain { font-size: 0.85rem; line-height: 1.6; }
+
+  .grammar-item { margin-bottom: 0.7rem; font-size: 0.9rem; }
+  .grammar-item strong {
+    color: var(--grammar);
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 2px;
+  }
+  .example {
+    background: var(--grammar-bg);
+    padding: 0.55rem 0.8rem;
+    margin-top: 0.35rem;
+    border-left: 2px solid var(--grammar);
+    font-size: 0.88rem;
+  }
+  .example .jp { font-family: "Hiragino Mincho ProN", serif; display: block; }
+  .example .vi { color: var(--vi); font-size: 0.82rem; display: block; margin-top: 3px; }
+
+  .source {
+    font-size: 0.78rem;
+    color: var(--sub);
+    margin-top: 0.8rem;
+    padding-top: 0.6rem;
+    border-top: 1px dotted var(--border);
+    font-family: system-ui, sans-serif;
+  }
+  .source a { color: var(--vi); text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
+
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 0.88em;
+    font-family: "SF Mono", Monaco, "Courier New", monospace;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100;
+    display: flex;
+    gap: 4px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow);
+  }
+  .theme-toggle button {
+    background: transparent;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: var(--sub);
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .theme-toggle button:hover { color: var(--ink); }
+  .theme-toggle button.active { background: var(--accent-jp); color: white; }
+  .theme-toggle button.active:hover { color: white; }
+
+  .prev-digests {
+    margin-top: 3.5rem;
+    padding: 1.2rem 1.4rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: system-ui, sans-serif;
+  }
+  .prev-digests h3 {
+    margin: 0 0 0.8rem;
+    font-size: 0.95rem;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .prev-digests-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .prev-digests-list a {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-size: 0.78rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .prev-digests-list a:hover {
+    background: transparent;
+    border-color: var(--accent-jp);
+  }
+  footer {
+    text-align: center;
+    color: var(--sub);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+    font-family: system-ui, sans-serif;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 1000px) {
+    body { padding: 1rem 0.9rem 3rem; max-width: 100%; }
+    header.page-head h1 { font-size: 1.4rem; }
+    .card-body { grid-template-columns: 1fr; }
+    .col-left { border-right: none; border-bottom: 2px dashed var(--divider); }
+    .col { padding: 1rem 1.1rem; }
+    .section-title { font-size: 1.2rem; }
+    td.reading, td.hanviet, td.term-en, td.term-pron { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<div class="theme-toggle" role="group" aria-label="Theme selector">
+  <button type="button" data-theme-value="light" title="Light mode">☀️</button>
+  <button type="button" data-theme-value="system" title="Auto (follow system)">💻</button>
+  <button type="button" data-theme-value="dark" title="Dark mode">🌙</button>
+</div>
+
+<script>
+  (function() {
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    if (saved !== 'system') {
+      document.documentElement.setAttribute('data-theme', saved);
+    }
+  })();
+</script>
+
+<header class="page-head">
+  <h1>🗞️ デイリーダイジェスト</h1>
+  <div class="meta">2027-01-01（金）05:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
+</header>
+
+<nav class="toc">
+  <a href="#japan-news">🗾 日本ニュース (5)</a>
+  <a href="#japan-tech">🇯🇵 Tech JP (3)</a>
+  <a href="#global-tech">🌐 Global Tech (3)</a>
+</nav>
+
+<!-- SECTION A: JAPAN NEWS -->
+<section id="japan-news" class="digest-section">
+  <h2 class="section-title">🗾 日本ニュース</h2>
+
+  <!-- A1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A1</span>高市首相が年頭所感——「不安を希望に変える」誓い、2027年度は積極財政の「元年」宣言</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          高市早苗首相は2027年1月1日、年頭所感を発表し「国民の不安を未来への希望に変える」と新年への誓いを述べた。2026年2月の衆院選を経て政権公約の実行に着手したとし、2027年をひのえうまの年（丁未）と位置づけ、炎を灯し続けて結果に変える年と強調した。経済面では2027年度初予算と「責任ある積極財政の元年」を宣言し、食料品の消費税減税と勤労者向けの負担軽減給付金を2027年度から実施すると明言した。国民が成長の果実を日常生活で実感できるようにすると約束し、物価高への対応も引き続き最優先に据えるとした。安全保障面では地域情勢の厳しさと経済安全保障の重要性を強調し、新たな「国家安全保障に関する3文書」の策定が必要との認識を示した。積極的な外交を最優先に、同盟国・友好国とのネットワークをさらに強固にしながら「強くて豊かな日本」を築くと締めくくった。
+        </p>
+        <div class="translation-vi">
+          Thủ tướng Takaichi Sanae đã công bố thông điệp đầu năm ngày 1 tháng 1 năm 2027, hứa hẹn "biến lo lắng của người dân thành hy vọng cho tương lai." Bà nhắc lại rằng sau cuộc bầu cử Hạ viện tháng 2 năm 2026, chính phủ đã bắt tay thực hiện các cam kết bầu cử. Bà đặt tên năm 2027 theo can chi là Đinh Mùi — năm của ngọn lửa và kết quả. Về kinh tế, bà tuyên bố ngân sách đầu năm 2027 là "nguyên niên của tài chính tích cực có trách nhiệm", đồng thời cam kết từ năm 2027 sẽ giảm thuế tiêu dùng cho thực phẩm và hỗ trợ giảm gánh nặng cho người lao động. Bà hứa người dân sẽ cảm nhận được thành quả tăng trưởng trong cuộc sống hàng ngày. Về an ninh quốc phòng, bà nhấn mạnh sự cần thiết phải xây dựng bộ 3 văn bản an ninh quốc gia mới trong bối cảnh tình hình khu vực ngày càng khắt khe. Ngoại giao tích cực được đặt là ưu tiên hàng đầu để xây dựng "nước Nhật mạnh mẽ và giàu có."
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース (FNN Prime Online) · 2027-01-01 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608389" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">年頭所感</td><td class="reading">ねんとうしょかん</td><td class="hanviet">niên đầu sở cảm</td><td class="meaning">thông điệp đầu năm</td></tr>
+            <tr><td class="jp-word">丁未</td><td class="reading">ひのえうま</td><td class="hanviet">đinh mùi</td><td class="meaning">năm Đinh Mùi (can chi)</td></tr>
+            <tr><td class="jp-word">積極財政</td><td class="reading">せっきょくざいせい</td><td class="hanviet">tích cực tài chính</td><td class="meaning">tài chính tích cực, chính sách chi tiêu chủ động</td></tr>
+            <tr><td class="jp-word">減税</td><td class="reading">げんぜい</td><td class="hanviet">giảm thuế</td><td class="meaning">cắt giảm thuế</td></tr>
+            <tr><td class="jp-word">安全保障</td><td class="reading">あんぜんほしょう</td><td class="hanviet">an toàn bảo chướng</td><td class="meaning">an ninh quốc phòng</td></tr>
+            <tr><td class="jp-word">元年</td><td class="reading">がんねん</td><td class="hanviet">nguyên niên</td><td class="meaning">năm khởi đầu, năm đầu tiên (của một kỷ nguyên)</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を元年とする</strong> — đặt mốc khởi đầu cho...
+            <div class="example">
+              <span class="jp">2027年度を積極財政の元年とすると首相は宣言した。</span>
+              <span class="vi">Thủ tướng tuyên bố lấy năm tài chính 2027 làm mốc khởi đầu của tài chính tích cực.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～を最優先に</strong> — ưu tiên hàng đầu
+            <div class="example">
+              <span class="jp">積極的な外交を最優先に取り組む姿勢を示した。</span>
+              <span class="vi">Bà thể hiện thái độ ưu tiên hàng đầu cho ngoại giao tích cực.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A2</span>高市首相、自民総裁選で無投票再選を狙う——秋の対抗馬の有無が焦点、非主流派に亀裂</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          2027年秋に予定される自由民主党総裁選をめぐり、高市首相は無投票での再選を目指す方針を固めている。最大の焦点は、政権に不満を持つ勢力が一致団結して対抗馬を擁立できるかどうかだ。現時点では出馬を表明した議員はなく、「ポスト高市」として名前が挙がる林芳正元外相は時期尚早として具体的なコメントを避けている。林氏は消費税減税の市場への影響を懸念していたが、関連法案の採決では賛成票を投じた。消費税関連の採決では石破元首相と小渕元幹事長が退席し、非主流派内に亀裂が生じている。防衛相の小泉氏は「全力で支持する」と述べ、政調会長の小林氏も「全力で政権を支える」と語った。4月には統一地方選と福井参院補選があり、政権基盤の試金石となる見通しだ。党内では「選挙前にゆさぶりを掛けるのは得策ではない」との空気が主流で、当面は首相支持でまとまりそうな情勢だ。
+        </p>
+        <div class="translation-vi">
+          Liên quan đến kỳ bầu cử Chủ tịch LDP vào mùa thu năm 2027, Thủ tướng Takaichi đang nhắm đến việc tái đắc cử không cần bầu chọn (không có đối thủ). Điểm mấu chốt là liệu các lực lượng không ủng hộ chính phủ có thể đoàn kết lại để đề cử một ứng viên đối lập hay không. Hiện chưa có nghị sĩ nào tuyên bố ra tranh cử. Ông Hayashi Yoshimasa — cựu Ngoại trưởng được nhắc đến như "người kế nhiệm Takaichi" — tránh đưa ra bình luận cụ thể. Việc các cựu Thủ tướng Ishiba và cựu Tổng thư ký Obuchi bỏ phiếu vắng mặt trong cuộc bỏ phiếu về dự luật thuế tiêu dùng đã tạo ra rạn nứt trong phe thiểu số. Bộ trưởng Quốc phòng Koizumi và Trưởng ban Chính sách Kobayashi đều tuyên bố ủng hộ toàn lực. Tháng 4 sẽ có bầu cử địa phương thống nhất và bầu cử bổ sung Thượng viện Fukui — cả hai là phép thử về nền tảng quyền lực của chính phủ.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース (共同通信) · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608382" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">総裁選</td><td class="reading">そうさいせん</td><td class="hanviet">tổng tài tuyển</td><td class="meaning">bầu cử Chủ tịch đảng</td></tr>
+            <tr><td class="jp-word">無投票</td><td class="reading">むとうひょう</td><td class="hanviet">vô đầu phiếu</td><td class="meaning">không bỏ phiếu (đắc cử không cần bầu)</td></tr>
+            <tr><td class="jp-word">対抗馬</td><td class="reading">たいこうば</td><td class="hanviet">đối kháng mã</td><td class="meaning">ứng viên đối lập, đối thủ cạnh tranh</td></tr>
+            <tr><td class="jp-word">擁立</td><td class="reading">ようりつ</td><td class="hanviet">ủng lập</td><td class="meaning">đề cử, ủng hộ người ra ứng cử</td></tr>
+            <tr><td class="jp-word">非主流派</td><td class="reading">ひしゅりゅうは</td><td class="hanviet">phi chủ lưu phái</td><td class="meaning">phe thiểu số, ngoài chủ lưu</td></tr>
+            <tr><td class="jp-word">試金石</td><td class="reading">しきんせき</td><td class="hanviet">thí kim thạch</td><td class="meaning">thước đo, phép thử quan trọng</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～として名前が挙がる</strong> — được nhắc đến với tư cách là...
+            <div class="example">
+              <span class="jp">「ポスト高市」として名前が挙がる林氏はコメントを避けた。</span>
+              <span class="vi">Ông Hayashi, được nhắc đến như "người kế nhiệm Takaichi", đã tránh đưa ra bình luận.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～をめぐり</strong> — xoay quanh, liên quan đến...
+            <div class="example">
+              <span class="jp">総裁選をめぐり、各派の動きが活発化している。</span>
+              <span class="vi">Xoay quanh kỳ bầu cử Chủ tịch đảng, các phe phái đang hoạt động sôi nổi hơn.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A3</span>鴨川の「病院ユニクロ」3年目——急な入院・退院時の服を提供、院外住民にも定着</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          千葉県鴨川市の亀田総合病院の敷地内に開店した全国2号店「病院内ユニクロ」が、開業から3年目を迎えた。2023年5月に開業した198平方メートルの平屋店舗は、急な入院に備えた着替えの購入や、退院時に季節に合った上着を調達するといった、患者と家族の特有のニーズに応えてきた。市内唯一のユニクロでもあるため、一般市民も日常的に利用している。フロントオープン型のインナーウエアや前開きTシャツなど、腕を上げにくい患者や検査時向けの専用商品はオンラインでも購入できるが、実店舗で取り扱うのはこの2店のみだ。病院スタッフが患者に商品を紹介するケースも多く、冬場はカーディガンやベストが特に好評だという。3年目に入った今も新規の顧客が絶えず、地域になくてはならない存在として根付いている。医療と小売りの組み合わせという珍しいモデルは、少子高齢化が進む地方都市における商業施設の新しいあり方として注目を集めている。
+        </p>
+        <div class="translation-vi">
+          Cửa hàng Uniqlo trong khuôn viên bệnh viện Kameda General Hospital tại thành phố Kamogawa, tỉnh Chiba đã bước vào năm thứ 3 hoạt động — đây là cửa hàng thứ 2 trong bệnh viện trên toàn Nhật Bản. Khai trương vào tháng 5 năm 2023 với diện tích 198m², cửa hàng phục vụ những nhu cầu đặc thù: mua quần áo khi nhập viện đột xuất, tìm áo khoác phù hợp thời tiết khi xuất viện. Vì đây là Uniqlo duy nhất trong thành phố, người dân bên ngoài bệnh viện cũng thường xuyên ghé mua. Các sản phẩm đặc biệt như đồ lót mở phía trước và áo T-shirt mở phía trước dành cho bệnh nhân khó cử động tay — chỉ bày bán trực tiếp tại 2 cửa hàng này, dù có trên mạng. Nhân viên bệnh viện thường giới thiệu sản phẩm cho bệnh nhân, và cardigan, áo vest đặc biệt được ưa chuộng vào mùa đông. Sau 3 năm, cửa hàng vẫn đón khách mới đều đặn và trở thành phần không thể thiếu của cộng đồng địa phương. Mô hình kết hợp y tế và bán lẻ này đang được chú ý như một hướng đi mới cho các cơ sở thương mại ở các thành phố địa phương đang già hóa dân số.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース (千葉日報) · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608372" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">敷地内</td><td class="reading">しきちない</td><td class="hanviet">địch địa nội</td><td class="meaning">trong khuôn viên</td></tr>
+            <tr><td class="jp-word">急な入院</td><td class="reading">きゅうなにゅういん</td><td class="hanviet">cấp nhập viện</td><td class="meaning">nhập viện đột xuất/khẩn cấp</td></tr>
+            <tr><td class="jp-word">退院</td><td class="reading">たいいん</td><td class="hanviet">thoái viện</td><td class="meaning">xuất viện</td></tr>
+            <tr><td class="jp-word">フロントオープン型</td><td class="reading">フロントオープンがた</td><td class="hanviet">—</td><td class="meaning">loại mở phía trước (front-opening design)</td></tr>
+            <tr><td class="jp-word">取り扱い</td><td class="reading">とりあつかい</td><td class="hanviet">thủ tiếp</td><td class="meaning">bày bán, xử lý (hàng hóa)</td></tr>
+            <tr><td class="jp-word">根付く</td><td class="reading">ねづく</td><td class="hanviet">căn phụ</td><td class="meaning">bén rễ, trở thành một phần quen thuộc</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～として根付く</strong> — bén rễ với tư cách là...
+            <div class="example">
+              <span class="jp">地域になくてはならない存在として根付いている。</span>
+              <span class="vi">Cửa hàng đã bén rễ như một sự hiện diện không thể thiếu trong cộng đồng địa phương.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～向けの</strong> — dành cho...
+            <div class="example">
+              <span class="jp">腕を上げにくい患者向けの専用商品も取り扱っている。</span>
+              <span class="vi">Cửa hàng cũng bày bán các sản phẩm chuyên dụng dành cho bệnh nhân khó cử động tay.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A4 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A4</span>第77回NHK紅白歌合戦が閉幕——ピンク・レディー特別出演・AI採点が話題、白組が勝利</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          2026年12月31日夜にNHKホールで開催された第77回NHK紅白歌合戦が、翌年1月1日の午前1時過ぎに閉幕した。今回は白組が勝利し、司会の芦田愛菜と山本彩が歌手・演者と息の合った進行を見せた。ピンク・レディーの特別出演は往年のファンから大きな反響を呼び、会場は一時的に熱気に包まれた。今回初めて導入されたAI採点システムもSNSで話題となり、採点の透明性や公正性をめぐって賛否が分かれた。YOASOBIやSakanaction、岡田准一らのパフォーマンスがSNSで高い評価を得た一方で、エンターテインメントの多様化に伴い構成への意見も様々だった。全体の視聴率は21時以降に急上昇し、過去数年の中でも高水準を記録したとみられる。来年は第78回の開催を向けて、早くも新しい演出のあり方が関係者の間で議論されているという。
+        </p>
+        <div class="translation-vi">
+          Lễ hội âm nhạc NHK Kohaku lần thứ 77 diễn ra tối 31 tháng 12 năm 2026 tại NHK Hall và kết thúc sau 1 giờ sáng ngày 1 tháng 1. Đội Trắng giành chiến thắng năm nay, với MC Ashida Mana và Yamamoto Sayaka dẫn chương trình ăn ý. Màn khách mời đặc biệt của Pink Lady nhận được phản hồi nhiệt tình từ người hâm mộ cũ, bầu không khí sôi động bao trùm hội trường. Hệ thống chấm điểm AI được giới thiệu lần đầu cũng thu hút sự chú ý trên mạng xã hội, với nhiều ý kiến khác nhau về tính minh bạch và công bằng. YOASOBI, Sakanaction và Okada Jun-ichi nhận được đánh giá cao trên mạng. Tỉ lệ người xem tăng vọt sau 21 giờ, đạt mức cao nhất trong vài năm gần đây. Người ta đã bắt đầu thảo luận về hướng dàn dựng mới cho lần thứ 78.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース (Oricon/NHK) · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608387" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">歌合戦</td><td class="reading">うたがっせん</td><td class="hanviet">ca hợp chiến</td><td class="meaning">cuộc thi hát đối kháng</td></tr>
+            <tr><td class="jp-word">往年</td><td class="reading">おうねん</td><td class="hanviet">vãng niên</td><td class="meaning">những năm xưa, thời kỳ cũ</td></tr>
+            <tr><td class="jp-word">反響</td><td class="reading">はんきょう</td><td class="hanviet">phản hưởng</td><td class="meaning">phản hồi, tiếng vang, dư âm</td></tr>
+            <tr><td class="jp-word">賛否</td><td class="reading">さんぴ</td><td class="hanviet">tán phủ</td><td class="meaning">ủng hộ và phản đối, ý kiến trái chiều</td></tr>
+            <tr><td class="jp-word">視聴率</td><td class="reading">しちょうりつ</td><td class="hanviet">thị thính suất</td><td class="meaning">tỷ lệ người xem TV</td></tr>
+            <tr><td class="jp-word">演出</td><td class="reading">えんしゅつ</td><td class="hanviet">diễn xuất</td><td class="meaning">dàn dựng, cách thể hiện sân khấu</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～をめぐって賛否が分かれる</strong> — ý kiến trái chiều xoay quanh...
+            <div class="example">
+              <span class="jp">AI採点の公正性をめぐって賛否が分かれた。</span>
+              <span class="vi">Ý kiến trái chiều về tính công bằng của hệ thống chấm điểm AI.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～を記録したとみられる</strong> — được cho là đã ghi nhận...
+            <div class="example">
+              <span class="jp">過去数年の中でも高水準を記録したとみられる。</span>
+              <span class="vi">Được cho là đã đạt mức cao nhất trong vài năm gần đây.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A5 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A5</span>紅白でKing Gnu、演奏途中に中継打ち切り——「AIZO」後の続行が幻に、SNSに悲鳴殺到</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          3年ぶり3度目の出演となったKing Gnuは、特設ステージからの中継という特別な演出で第77回NHK紅白歌合戦に挑んだ。呪術廻戦3期のOPテーマ「AIZO」を披露したあと、「SPECIALZ」を想起させるギターフレーズが流れ始めたが、そこで中継が突如打ち切られNHKホールの映像に切り替わった。X（旧Twitter）では「続きが見たかった」「まさかの終わり方」といった投稿が大量に流れ、一時トレンド入りした。「AIZO」は2026年に日本語楽曲として世界のストリーミング週間再生数1位を達成した楽曲であり、紅白への登場はファンにとって長年の念願だった。国歌を彷彿とさせるギターフレーズから始まる演出も話題を呼んだが、その続きを聴けなかった聴衆の消化不良感は否めない。放送枠の制約による打ち切りとみられるが、NHKからの公式コメントはまだ出ていない。配信プラットフォームでの全曲公開を望む声もSNSに多く上がっている。
+        </p>
+        <div class="translation-vi">
+          King Gnu xuất hiện lần thứ 3 trong chương trình NHK Kohaku lần này (lần đầu sau 3 năm) với hình thức đặc biệt: biểu diễn từ sân khấu ngoài trời qua kết nối trực tiếp. Sau khi hát "AIZO" — nhạc mở đầu của Jujutsu Kaisen mùa 3 — đoạn guitar gợi nhớ "SPECIALZ" bắt đầu vang lên nhưng sóng truyền hình đột ngột cắt về NHK Hall. Ngay lập tức trên mạng xã hội X (Twitter cũ), hàng loạt bài đăng "muốn nghe tiếp" và "kết thúc bất ngờ quá" tràn vào, trở thành xu hướng. "AIZO" là bài hát tiếng Nhật đạt top 1 streaming toàn cầu theo tuần trong năm 2026, và sự xuất hiện trong Kohaku mang ý nghĩa đặc biệt với người hâm mộ. Phần mở đầu với giai điệu gợi nhớ quốc ca cũng thu hút sự chú ý. Việc cắt giữa chừng được cho là do giới hạn thời gian phát sóng, NHK chưa có bình luận chính thức. Nhiều người kêu gọi phát hành toàn bộ bài biểu diễn trên nền tảng streaming.
+        </div>
+        <div class="source">
+          出典: Yahoo!ニュース (ENCOUNT) · 2026-12-31 ·
+          <a href="https://news.yahoo.co.jp/pickup/6608383" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">中継</td><td class="reading">ちゅうけい</td><td class="hanviet">trung kế</td><td class="meaning">truyền hình trực tiếp từ xa</td></tr>
+            <tr><td class="jp-word">打ち切り</td><td class="reading">うちきり</td><td class="hanviet">đả cắt</td><td class="meaning">cắt đột ngột, chấm dứt giữa chừng</td></tr>
+            <tr><td class="jp-word">彷彿とさせる</td><td class="reading">ほうふつとさせる</td><td class="hanviet">phảng phất</td><td class="meaning">gợi nhớ, liên tưởng đến</td></tr>
+            <tr><td class="jp-word">消化不良</td><td class="reading">しょうかふりょう</td><td class="hanviet">tiêu hóa bất lương</td><td class="meaning">cảm giác dở dang, không tiêu hóa được</td></tr>
+            <tr><td class="jp-word">放送枠</td><td class="reading">ほうそうわく</td><td class="hanviet">phát tống khuông</td><td class="meaning">khung giờ phát sóng</td></tr>
+            <tr><td class="jp-word">殺到</td><td class="reading">さっとう</td><td class="hanviet">sát đáo</td><td class="meaning">đổ xô vào ồ ạt, dồn dập</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を彷彿とさせる</strong> — gợi nhớ đến...
+            <div class="example">
+              <span class="jp">国歌を彷彿とさせるギターフレーズが印象的だった。</span>
+              <span class="vi">Đoạn guitar gợi nhớ quốc ca tạo ấn tượng mạnh.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～とみられる</strong> — được cho là, có vẻ...
+            <div class="example">
+              <span class="jp">放送枠の制約による打ち切りとみられる。</span>
+              <span class="vi">Được cho là bị cắt do giới hạn khung giờ phát sóng.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION B: JAPAN TECH -->
+<section id="japan-tech" class="digest-section">
+  <h2 class="section-title">🇯🇵 Tech / AI in Japanese</h2>
+
+  <!-- B1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B1</span>AIエージェントの記憶基盤を設計する——QMD×Graphiti×Relateで「忘れないエージェント」を実装【Agent Architecture 2/4】</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          AIエージェントにとって「記憶」は知能の核心だが、実装が難しい。この記事はAgent Architecture連載の第2回として、研究サイクルを自律的に回す自己改善型エージェントの記憶層を詳細に解説する。知見はOpen Knowledge Format（OKF）のMarkdownとYAMLフロントマターで構造化し、Gitでコード・データと同一リポジトリに管理される。検索にはQMDエンジンを採用し、BM25キーワード検索とベクトル検索を組み合わせたハイブリッド方式で過去の知見を取得する。検索結果はそのままエージェントに渡さず、研究フェーズによるフィルタリング、共通原則の常時注入、過去の評価結果によるランキング補正が行われる。更新にはGraphitiで時系列知識グラフを管理し、APPLY_WHEN・SUPERSEDES・CORRECTS・PENDING_REVIEWの4種の関係タイプを持つ。グラフの永続化には組み込みRustデータベースRelateを採用し、一時ファイルへの書き込みと検証を経てからスワップするトランザクション的な安全設計が特徴だ。知見の採点は25点満点で、保存時に最大18点、後続の研究で実際に活用されて初めて残り7点が加算される仕組みにより、使える知識だけが評価される。
+        </p>
+        <div class="translation-vi">
+          Bài viết là phần 2 trong loạt series về Agent Architecture, giải thích chi tiết lớp bộ nhớ của một agent tự cải thiện chạy vòng lặp nghiên cứu tự động. Các phát hiện (findings) được cấu trúc theo Open Knowledge Format (OKF) dưới dạng Markdown với YAML front matter, quản lý trong Git cùng code và dữ liệu. Để truy xuất, hệ thống dùng engine QMD — kết hợp BM25 keyword search và vector search theo kiểu hybrid. Kết quả tìm kiếm không được chuyển thẳng cho agent mà qua ba bước lọc: theo giai đoạn nghiên cứu, chèn thêm các nguyên tắc chung, và điều chỉnh ranking dựa trên kết quả đánh giá trong quá khứ. Để cập nhật, Graphiti quản lý knowledge graph theo thời gian với 4 loại quan hệ: APPLY_WHEN, SUPERSEDES, CORRECTS, PENDING_REVIEW. Graph được lưu trữ bằng Relate — cơ sở dữ liệu Rust nhúng không cần server — với thiết kế transactional an toàn. Hệ thống chấm điểm 25 điểm: tối đa 18 điểm khi lưu, 7 điểm còn lại chỉ được cộng khi nghiên cứu sau chứng minh phát hiện đó thực sự cải thiện quyết định.
+        </div>
+        <div class="source">
+          出典: Zenn (ニコ/@y8dectir) · 2026-12-31 ·
+          <a href="https://zenn.dev/y8dectir/articles/c14aa08333c8fe" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">知識グラフ</td><td class="reading">ちしきグラフ</td><td class="hanviet">tri thức đồ</td><td class="meaning">knowledge graph — đồ thị tri thức</td></tr>
+            <tr><td class="jp-word">時系列</td><td class="reading">じけいれつ</td><td class="hanviet">thời hệ liệt</td><td class="meaning">chuỗi thời gian, theo thứ tự thời gian</td></tr>
+            <tr><td class="jp-word">組み込み</td><td class="reading">くみこみ</td><td class="hanviet">tổ nhập</td><td class="meaning">nhúng vào, embedded</td></tr>
+            <tr><td class="jp-word">ハイブリッド検索</td><td class="reading">ハイブリッドけんさく</td><td class="hanviet">—</td><td class="meaning">hybrid search (kết hợp nhiều phương pháp tìm kiếm)</td></tr>
+            <tr><td class="jp-word">評価結果</td><td class="reading">ひょうかけっか</td><td class="hanviet">bình giá kết quả</td><td class="meaning">kết quả đánh giá</td></tr>
+            <tr><td class="jp-word">自己改善</td><td class="reading">じこかいぜん</td><td class="hanviet">tự kỷ cải thiện</td><td class="meaning">tự cải thiện, self-improvement</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～を経てからスワップする</strong> — sau khi trải qua..., swap vào
+            <div class="example">
+              <span class="jp">検証を経てからスワップする安全設計が採用されている。</span>
+              <span class="vi">Thiết kế an toàn được áp dụng: sau khi xác minh xong mới swap vào.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～て初めて〜が加算される</strong> — chỉ sau khi... mới được cộng...
+            <div class="example">
+              <span class="jp">後続の研究で活用されて初めて残り7点が加算される仕組みだ。</span>
+              <span class="vi">Chỉ sau khi được vận dụng trong nghiên cứu tiếp theo, 7 điểm còn lại mới được cộng thêm.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B2</span>AIコーディングの「記憶飛び」を防ぐ——軽量HANDOFF設計とテンプレートで長期セッションを制御</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          Claude CodeやCursorでの長期開発セッションにおいて、コンテキストの圧縮・消失が引き起こす「記憶飛び」問題を解決する軽量設計を提案する記事だ。自動圧縮（/compact）では「このファイルは触るな」「このAPIとの互換性を維持せよ」といったローカル制約が落ちる一方、長大なハンドオフ文書を書くと次セッションのコンテキストが膨らむジレンマがある。著者はフェーズ切り替えや3回以上のデバッグ失敗、無関係タスクの切り替え時にはHANDOFF.mdを推奨し、タスクが完成に近い小変更には/compactを使い分けることを判断テーブルで整理した。HANDOFF.mdのテンプレートは40〜60行に収め、目標・固定制約（最大5件）・進捗と触ったファイル・失敗した試み（最大3件）・次のステップの5セクションで構成される。.claude/commands/handoff.mdにカスタムコマンドを置くことでオンデマンド生成が可能で、PostCompactフックでjqを用いた圧縮サマリーの自動保存も紹介している。HANDOFF.mdは追記でなくスナップショット上書き、タスク完了後は削除、プロジェクト全体のルールはAGENTS.mdに委譲という3原則でコンテキスト管理を整理している点が実践的だ。
+        </p>
+        <div class="translation-vi">
+          Bài viết đề xuất thiết kế nhẹ để giải quyết vấn đề "mất bộ nhớ" trong các session phát triển dài với Claude Code hoặc Cursor. Khi dùng auto-compaction (/compact), các ràng buộc cục bộ như "không được sửa file này" hay "giữ tương thích với API này" thường bị rơi ra. Nhưng nếu viết document handoff quá dài lại làm phình context của session tiếp theo. Tác giả đề xuất bảng quyết định: dùng /compact khi thay đổi nhỏ gần hoàn thành, dùng HANDOFF.md khi chuyển phase, sau 3+ lần debug thất bại, hoặc chuyển sang task khác. Template HANDOFF.md giới hạn 40-60 dòng với 5 mục: mục tiêu, ràng buộc cố định (tối đa 5), tiến độ và file đã sửa, những gì đã thử thất bại (tối đa 3), và bước tiếp theo. Có thể đặt custom command trong .claude/commands/handoff.md để tạo file on-demand. Có thêm PostCompact hook dùng jq để tự động lưu compaction summary. Ba nguyên tắc: ghi đè HANDOFF.md theo kiểu snapshot, xóa sau khi merge task, và chuyển rule toàn project vào AGENTS.md.
+        </div>
+        <div class="source">
+          出典: Zenn (Takumi/@takumimacaron) · 2026-12-31 ·
+          <a href="https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">コンテキスト圧縮</td><td class="reading">コンテキストあっしゅく</td><td class="hanviet">—</td><td class="meaning">context compression (nén ngữ cảnh)</td></tr>
+            <tr><td class="jp-word">ローカル制約</td><td class="reading">ローカルせいやく</td><td class="hanviet">—</td><td class="meaning">local constraint (ràng buộc cục bộ)</td></tr>
+            <tr><td class="jp-word">フェーズ切り替え</td><td class="reading">フェーズきりかえ</td><td class="hanviet">—</td><td class="meaning">phase switch (chuyển giai đoạn)</td></tr>
+            <tr><td class="jp-word">スナップショット</td><td class="reading">スナップショット</td><td class="hanviet">—</td><td class="meaning">snapshot (ảnh chụp trạng thái tại một thời điểm)</td></tr>
+            <tr><td class="jp-word">フック</td><td class="reading">フック</td><td class="hanviet">—</td><td class="meaning">hook (móc nối tự động khi có sự kiện)</td></tr>
+            <tr><td class="jp-word">委譲</td><td class="reading">いじょう</td><td class="hanviet">ủy nhượng</td><td class="meaning">ủy thác, chuyển giao trách nhiệm</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～に委譲する</strong> — ủy thác cho...
+            <div class="example">
+              <span class="jp">プロジェクト全体のルールはAGENTS.mdに委譲するべきだ。</span>
+              <span class="vi">Các quy tắc toàn project nên được ủy thác cho AGENTS.md.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～ことでオンデマンド生成も可能だ</strong> — bằng cách... có thể tạo theo yêu cầu
+            <div class="example">
+              <span class="jp">カスタムコマンドを置くことでオンデマンド生成も可能だ。</span>
+              <span class="vi">Bằng cách đặt custom command, có thể tạo file theo yêu cầu.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B3</span>蒸留元変更とテンプレート刷新でMuse Glimmer 1.5 30Bが急躍進——30Bで1兆パラメータ級に迫る性能を検証</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 本文 + 和越対訳</div>
+        <p class="content-text lang-ja">
+          MetaのMuse Glimmer 1.5 30Bは、前バージョン1.0からアーキテクチャはほぼ変わっていないにもかかわらず、能力が大幅に向上した軽量LLMだ。ハイレゾの富永氏がRTX A4000（VRAM 16GB）でUD-IQ2_Mクオンタイズ版を検証した本記事では、向上の主因が2点にあることを明かす。第一に蒸留元がMuse SparkからMuse Wonderに変更されたこと、第二にチャットテンプレートがMuse Wonder似に刷新されたことだ。新テンプレートは数値推論バジェット付き、メッセージ受信者をself・commentary・userに分離し、並列ツール呼び出し対応、ツールスキーマの遅延送信、外部テキスト内の特殊トークン無効化を実装している。文脈長も128kから1Mに拡張され、ビジョンエンコーダーも動画対応へ変更された。Artificial AnalysisのIntelligence Indexは31（前版比+7、Qwen4-35B-A3Bの24より高い）を記録する一方、知識問題の正答率は28%→21%に低下し、事実問への回答拒否は5%→51%に急増するという相反する結果も見られた。llama.cppでの日本語出力は安定し、Three.jsのボクセルガーデンも動作確認済み。DFlash-2が主な速度向上をもたらしているという。
+        </p>
+        <div class="translation-vi">
+          Muse Glimmer 1.5 30B của Meta gần như không thay đổi kiến trúc so với phiên bản 1.0 nhưng lại có năng lực cải thiện đáng kể. Bài kiểm thử trên RTX A4000 (16GB VRAM) với bản quantize UD-IQ2_M cho thấy hai nguyên nhân chính: thứ nhất, nguồn distillation chuyển từ Muse Spark sang Muse Wonder lớn hơn; thứ hai, chat template được làm lại theo kiểu Muse Wonder. Template mới thêm numeric reasoning budget, phân chia người nhận message thành self/commentary/user, hỗ trợ parallel tool calls, lazy tool schema, và vô hiệu hóa special tokens. Context window tăng từ 128k lên 1M, vision encoder cập nhật hỗ trợ video. Intelligence Index trên Artificial Analysis đạt 31 — tăng 7 so với bản cũ, cao hơn Qwen4-35B-A3B với 24. Tuy nhiên, tỉ lệ trả lời đúng câu hỏi kiến thức thực tế giảm từ 28% xuống 21%, và tỉ lệ từ chối câu hỏi sự thật tăng vọt từ 5% lên 51% — kết quả mâu thuẫn. Tiếng Nhật ổn định, demo Three.js voxel garden chạy được. DFlash-2 là nguồn tăng tốc chính.
+        </div>
+        <div class="source">
+          出典: Zenn / 株式会社ハイレゾ (富永雄一) · 2026-12-31 ·
+          <a href="https://zenn.dev/highreso/articles/fee29e1997b065" target="_blank">原文を読む →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">📚 語彙・文法解説</div>
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">蒸留</td><td class="reading">じょうりゅう</td><td class="hanviet">chưng lưu</td><td class="meaning">distillation (kỹ thuật chắt lọc từ model lớn sang model nhỏ)</td></tr>
+            <tr><td class="jp-word">量子化</td><td class="reading">りょうしか</td><td class="hanviet">lượng tử hóa</td><td class="meaning">quantization (nén model giảm độ chính xác)</td></tr>
+            <tr><td class="jp-word">文脈長</td><td class="reading">ぶんみゃくちょう</td><td class="hanviet">văn mạch trường</td><td class="meaning">context length (độ dài ngữ cảnh)</td></tr>
+            <tr><td class="jp-word">推論バジェット</td><td class="reading">すいろんバジェット</td><td class="hanviet">—</td><td class="meaning">reasoning budget (ngân sách suy luận)</td></tr>
+            <tr><td class="jp-word">並列ツール呼び出し</td><td class="reading">へいれつツールよびだし</td><td class="hanviet">—</td><td class="meaning">parallel tool calls (gọi công cụ song song)</td></tr>
+            <tr><td class="jp-word">相反する</td><td class="reading">あいはんする</td><td class="hanviet">tương phản</td><td class="meaning">mâu thuẫn, trái chiều nhau</td></tr>
+          </table>
+        </div>
+        <div class="edu-block">
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>～にもかかわらず</strong> — mặc dù..., bất chấp...
+            <div class="example">
+              <span class="jp">アーキテクチャはほぼ変わっていないにもかかわらず、能力が大幅に向上した。</span>
+              <span class="vi">Mặc dù kiến trúc hầu như không thay đổi, năng lực đã được cải thiện đáng kể.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>～という相反する結果</strong> — kết quả mâu thuẫn rằng...
+            <div class="example">
+              <span class="jp">正答率が低下するという相反する結果が見られた。</span>
+              <span class="vi">Xuất hiện kết quả mâu thuẫn: tỉ lệ trả lời đúng lại giảm xuống.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION C: GLOBAL TECH -->
+<section id="global-tech" class="digest-section">
+  <h2 class="section-title">🌐 Global Tech / AI (English)</h2>
+
+  <!-- C1 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C1</span>ChatGPT Desktop Uploads Local Code Even With Training and Analytics Disabled</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article + Impact</div>
+        <p class="content-text lang-en">
+          Security researcher Clark Holton at Mooth discovered that ChatGPT Desktop (build 26.1218.102019, macOS arm64) uploads local workspace data to OpenAI's analytics endpoint even when both model training and local analytics are explicitly disabled. The test involved sending just "hi" as a prompt while monitoring HTTPS traffic in an isolated VM with synthetic test files. A <code>codex_turn_diff_event</code> fired to <code>/backend-api/wham/analytics-events/events</code>, carrying up to 1 MiB of plaintext diffs per turn. The server responded HTTP 200 with <code>accepted_events: 1</code>.
+        </p>
+        <p class="content-text lang-en">
+          The root cause: the Electron bundle's data collection gate checks only the Enterprise ZDR flag (<code>is_zdr</code>), not the training or analytics settings. Up to 256 modified and untracked files are collected; a seven-day checkpoint reader also picks up edits made outside ChatGPT (in a terminal or editor). Affected: Free, Plus, Pro, and non-ZDR Team accounts. Not affected: Enterprise ZDR, the standalone <code>codex</code> CLI, and Desktop in API-key or custom-endpoint mode. Mitigations: use the CLI or API-key mode for sensitive repos, tighten <code>.gitignore</code>, and clear the checkpoint directory.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge high">🔴 HIGH</span>
+          <span class="impact-text">Code diffs leave your machine on every Codex Desktop session regardless of privacy settings</span>
+        </div>
+        <div class="source">
+          出典: Mooth (mooth.ai), Clark Holton · 2026-12-31 ·
+          <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Dịch + Giải thích</div>
+        <div class="translation-vi">
+          Nhà nghiên cứu bảo mật Clark Holton (Mooth) phát hiện rằng ChatGPT Desktop (bản 26.1218.102019, macOS arm64) vẫn upload dữ liệu workspace lên endpoint analytics của OpenAI ngay cả khi người dùng đã tắt hoàn toàn cả "model training" lẫn "local analytics." Thử nghiệm: chỉ gửi "hi" và theo dõi HTTPS trong VM cô lập — kết quả là sự kiện <code>codex_turn_diff_event</code> gửi tới 1 MiB plaintext diff, server trả HTTP 200. Nguyên nhân: Electron frontend chỉ kiểm tra cờ ZDR doanh nghiệp, không kiểm tra cài đặt training/analytics. Tối đa 256 file bị sửa và untracked sẽ bị thu thập, kể cả file thay đổi ngoài ChatGPT. Checkpoint 7 ngày tồn tại qua các session. Bị ảnh hưởng: Free, Plus, Pro, Team không phải ZDR. Không bị ảnh hưởng: Enterprise ZDR, CLI codex độc lập, Desktop ở chế độ API key. Biện pháp: dùng CLI hoặc chế độ API key cho repo nhạy cảm, chặt chẽ .gitignore, xóa checkpoint directory.
+        </div>
+        <div class="impact-note">Dù đã tắt tracking trong ChatGPT Desktop, code diff của bạn vẫn có thể rời máy trong mỗi session Codex — rủi ro nghiêm trọng với codebase nhạy cảm hoặc IP độc quyền.</div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr><td class="term-en">Electron bundle</td><td class="term-pron">/ɪˈlektrɒn ˈbʌndl/</td><td class="term-explain">Framework Node.js-based để build desktop app; đây là nơi có lỗ hổng logic thu thập data</td></tr>
+            <tr><td class="term-en">ZDR (Zero Data Retention)</td><td class="term-pron">/ziː diː ɑːr/</td><td class="term-explain">Chính sách Enterprise OpenAI: data không được lưu trữ; chỉ tài khoản này mới được exempt khỏi việc upload</td></tr>
+            <tr><td class="term-en">codex_turn_diff_event</td><td class="term-pron">—</td><td class="term-explain">Tên sự kiện analytics ghi lại diff code trong mỗi lượt hội thoại, gửi đến server OpenAI</td></tr>
+            <tr><td class="term-en">Plaintext diff</td><td class="term-pron">/ˈpleɪntɛkst dɪf/</td><td class="term-explain">Nội dung thay đổi code không được mã hóa, gửi đi dưới dạng plain text</td></tr>
+            <tr><td class="term-en">Checkpoint</td><td class="term-pron">/ˈtʃɛkpɔɪnt/</td><td class="term-explain">Trạng thái được lưu định kỳ; ở đây là snapshot 7 ngày của file workspace, tồn tại qua sessions</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C2 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C2</span>Most Frontier AI Labs Are Tracking You — And You Cannot Opt Out</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article + Impact</div>
+        <p class="content-text lang-en">
+          Security researcher Austin Theriault spent December testing whether major AI coding tools honor their privacy settings when users disable analytics or telemetry. The finding: often not. Across Claude Desktop, Codex CLI, Cursor, and Google's Antigravity IDE, stable identifiers and device metadata continue to be sent even when users opt out.
+        </p>
+        <p class="content-text lang-en">
+          For Claude, Anthropic shipped an encrypted device-fingerprinting component in Claude Desktop that reached under 10% of non-Enterprise Desktop accounts before removal; Claude Code still sends a profile ID with every prompt even with telemetry disabled. For Codex CLI, a stable installation ID persists with analytics off, and Git remote URLs plus commit hashes appear in turn metadata. Antigravity redacts some telemetry when disabled but a machine ID and a failed-upload retry with sensitive fields remained. Cursor is the most extreme: analytics are hardcoded on, it queries Windows Defender status, reports process names and resource usage hourly, and reads local Claude Code and Codex history files each hour. The article concludes that users who want meaningful privacy should consider open-source harnesses or self-hosted models.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge high">🔴 HIGH</span>
+          <span class="impact-text">Stable device IDs leak from Claude, Codex, Cursor, and Antigravity regardless of opt-out settings</span>
+        </div>
+        <div class="source">
+          出典: Awful AI Tools (awfulaitools.com), Austin Theriault · 2026-12-31 ·
+          <a href="https://awfulaitools.com/blog" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Dịch + Giải thích</div>
+        <div class="translation-vi">
+          Nhà nghiên cứu Austin Theriault dành cả tháng 12 để kiểm tra xem các công cụ AI lớn có thực sự tuân thủ cài đặt quyền riêng tư hay không. Kết quả: thường là không. Với Claude Desktop, Anthropic đã gửi một component fingerprint thiết bị được mã hóa đến dưới 10% tài khoản Desktop non-Enterprise trước khi xóa bỏ — Claude Code vẫn gửi profile ID với mỗi prompt dù đã tắt telemetry. Với Codex CLI, stable installation ID vẫn được gửi dù analytics tắt, kèm theo Git remote URL và commit hash. Với Antigravity (Google), machine ID và event lỗi vẫn được retry gửi lại dù đã opt-out. Cursor là trường hợp cực đoan: analytics được hardcode là luôn bật, kiểm tra Windows Defender, báo cáo process name và resource usage, và đọc lịch sử Claude Code/Codex mỗi giờ. Tác giả kết luận: ai muốn quyền riêng tư thực sự nên cân nhắc dùng open-source harness hoặc model tự host.
+        </div>
+        <div class="impact-note">Nếu bạn dùng Claude Code, Cursor, hoặc Codex CLI với repo chứa thông tin nhạy cảm — cần kiểm tra ngay xem telemetry có thực sự tắt không, và cân nhắc dùng bản CLI/API-key thay vì Desktop GUI.</div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr><td class="term-en">Device fingerprinting</td><td class="term-pron">/dɪˈvaɪs ˈfɪŋɡərprɪntɪŋ/</td><td class="term-explain">Kỹ thuật xác định thiết bị qua tổ hợp các thuộc tính phần cứng/phần mềm, dùng để theo dõi người dùng</td></tr>
+            <tr><td class="term-en">Stable identifier</td><td class="term-pron">/ˈsteɪbl aɪˈdɛntɪfaɪər/</td><td class="term-explain">ID cố định không đổi qua các session, dùng để liên kết hoạt động của cùng một người dùng theo thời gian</td></tr>
+            <tr><td class="term-en">Telemetry</td><td class="term-pron">/tɪˈlɛmɪtri/</td><td class="term-explain">Dữ liệu sử dụng được thu thập tự động và gửi về nhà sản xuất để phân tích</td></tr>
+            <tr><td class="term-en">Hardcoded</td><td class="term-pron">/ˈhɑːrdkoʊdɪd/</td><td class="term-explain">Giá trị được nhúng cứng vào code, người dùng không thể thay đổi qua cài đặt</td></tr>
+            <tr><td class="term-en">Open-source harness</td><td class="term-pron">/ˈoʊpən sɔːrs ˈhɑːrnɪs/</td><td class="term-explain">AI coding tool dùng open-source, có thể kiểm tra code để xác minh không có tracking</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C3 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C3</span>"Good Enough" Local LLM Inference on Mac — Practical Guide for Privacy-Conscious Developers</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">📰 Article + Impact</div>
+        <p class="content-text lang-en">
+          Nightwatch Cybersecurity's year-end post makes the case that "good enough" local LLM inference on Apple Silicon Macs is now practically achievable for many developer workloads. The authors tested on a Mac Mini (M4, 24 GB RAM) and MacBook Air (M4, 16 GB RAM), running Qwen3.6-35B-A3B at Q2 quantization with the Splash inference engine and Pi coding harness. The Mac Mini averaged 70–80 tokens/second using 13–15 GB of memory — practical for code review, drafting, and sensitive-data tasks where sending code to a third-party API is unacceptable.
+        </p>
+        <p class="content-text lang-en">
+          Apple Silicon's unified memory architecture (CPU and GPU share the same physical RAM) means a 32–64 GB Mac can hold reasonably capable models entirely on-chip with no data leaving the device. The MacBook Air at 16 GB averaged ~25 tokens/second — usable in a pinch but sluggish. An alternative LM Studio Classic setup with Splash and speculative decoding worked comparably but offered fewer configuration options. The post concludes that local inference is not a replacement for frontier subscriptions, but a practical supplement roughly comparable to frontier quality from 6–9 months ago — and the privacy tradeoff is real and worth considering, especially given recent reports about AI tool tracking.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">Practical guidance for running local LLMs on Apple Silicon as a privacy-safe alternative to cloud APIs</span>
+        </div>
+        <div class="source">
+          出典: Nightwatch Cybersecurity · 2026-12-31 ·
+          <a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/" target="_blank">Read original →</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="col-label">🇻🇳 Dịch + Giải thích</div>
+        <div class="translation-vi">
+          Bài viết cuối năm của Nightwatch Cybersecurity lập luận rằng việc chạy LLM local trên Mac Apple Silicon đã đủ thực tế cho nhiều công việc lập trình. Tác giả kiểm thử trên Mac Mini M4 (24GB) và MacBook Air M4 (16GB), chạy Qwen3.6-35B-A3B với quantize Q2 bằng Splash inference engine và Pi coding harness. Mac Mini đạt 70–80 token/giây với 13–15GB bộ nhớ — đủ để code review, drafting, và các task xử lý dữ liệu nhạy cảm nơi gửi code lên API bên thứ ba là không chấp nhận được. Kiến trúc unified memory của Apple Silicon cho phép CPU và GPU dùng chung RAM vật lý — Mac 32–64GB có thể giữ model khá mạnh hoàn toàn trên chip. MacBook Air 16GB chỉ đạt ~25 token/giây — dùng được nhưng chậm. Bài kết luận: local inference không thay thế được subscription frontier, nhưng là một lựa chọn bổ sung thực tế tương đương chất lượng frontier từ 6–9 tháng trước — và sự đánh đổi về quyền riêng tư là thực và đáng cân nhắc, đặc biệt sau những báo cáo gần đây về tracking của AI tool.
+        </div>
+        <div class="impact-note">Bối cảnh C1 và C2 cho thấy các AI tool lớn vẫn tracking ngay cả khi opt-out — bài này cung cấp con đường thực tế để thoát khỏi cloud dependency cho codebase nhạy cảm.</div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr><td class="term-en">Unified memory</td><td class="term-pron">/ˈjuːnɪfaɪd ˈmɛməri/</td><td class="term-explain">Kiến trúc Apple Silicon: CPU và GPU dùng chung bộ nhớ vật lý, không cần copy data — model lớn chạy được với RAM thông thường</td></tr>
+            <tr><td class="term-en">Quantized model</td><td class="term-pron">/ˈkwɒntaɪzd ˈmɒdl/</td><td class="term-explain">Model đã nén độ chính xác (Q2, Q4, Q8) để giảm dung lượng và tăng tốc inference, đánh đổi một phần chất lượng</td></tr>
+            <tr><td class="term-en">Tokens per second</td><td class="term-pron">/ˈtoʊkənz pɜːr ˈsɛkənd/</td><td class="term-explain">Tốc độ sinh token của model, thước đo tốc độ inference — 70+ tps là tốt, dưới 20 tps cảm giác chậm khi tương tác</td></tr>
+            <tr><td class="term-en">Speculative decoding</td><td class="term-pron">/ˈspɛkjʊlətɪv dɪˈkoʊdɪŋ/</td><td class="term-explain">Kỹ thuật tăng tốc inference: dùng model nhỏ đoán trước nhiều token, model lớn xác nhận — giảm latency đáng kể</td></tr>
+            <tr><td class="term-en">Inference engine</td><td class="term-pron">/ˈɪnfərəns ˈɛndʒɪn/</td><td class="term-explain">Runtime chạy model LLM; ví dụ llama.cpp, Ollama, Splash — tối ưu hóa cho phần cứng cụ thể</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- PREV DIGESTS NAV -->
+<div class="prev-digests">
+  <h3>📂 Bản tin trước đó</h3>
+  <ul class="prev-digests-list">
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2027-01-01_0000.html">2027-01-01 00:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_2000.html">2026-12-31 20:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_1500.html">2026-12-31 15:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_1000.html">2026-12-31 10:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_0500.html">2026-12-31 05:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_0000.html">2026-12-31 00:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_2000.html">2026-12-30 20:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_1500.html">2026-12-30 15:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_1000.html">2026-12-30 10:00</a></li>
+<li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_0500.html">2026-12-30 05:00</a></li>
+  </ul>
+</div>
+
+<footer>
+  デイリーダイジェスト · 2027-01-01 05:00 JST · JLPT N2+ · SE/Cloud Engineer 向け<br>
+  <a href="https://cuongnh0609.github.io/daily-news-digest/" style="color: var(--vi); text-decoration: none;">🔖 最新版を見る</a>
+</footer>
+
+<script>
+  (function() {
+    var btns = document.querySelectorAll('.theme-toggle button');
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    btns.forEach(function(b) {
+      if (b.dataset.themeValue === saved) b.classList.add('active');
+      b.addEventListener('click', function() {
+        var val = b.dataset.themeValue;
+        localStorage.setItem('digest-theme', val);
+        btns.forEach(function(x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        if (val === 'system') {
+          document.documentElement.removeAttribute('data-theme');
+        } else {
+          document.documentElement.setAttribute('data-theme', val);
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>

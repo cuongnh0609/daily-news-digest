@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2026-12-31T10:00:00+09:00",
+  "last_run_at": "2026-12-31T15:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2026-12-31T15:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6608276",
+        "https://news.yahoo.co.jp/pickup/6608298",
+        "https://news.yahoo.co.jp/pickup/6608291",
+        "https://news.yahoo.co.jp/pickup/6608286",
+        "https://news.yahoo.co.jp/pickup/6608293",
+        "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+        "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+        "https://zenn.dev/isamisushi/articles/597133d71880c6",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://ladybird.org/posts/windows-alpha/",
+        "https://csrc.nist.gov/projects/crypto-transitions"
+      ],
+      "titles": [
+        "キューバ大統領、米国の軍事圧力に対し「絶対に降伏しない」と宣言",
+        "元日から大荒れ天気——日本海側で記録的大雪、Uターンラッシュにも影響か",
+        "米議会、中国製自動車を2042年まで販売禁止——Connected Vehicle Security Act成立へ",
+        "飛び降り自殺に巻き込まれ死亡——遺族が殺人罪適用を求める申し立て、署名4万8000人",
+        "大みそかの紅白歌合戦——芦田愛菜と山本彩ら出演、21時以降は視聴率急上昇",
+        "Agent SwarmでOSSを作ってみた——メッセージボード方式で複数AIが並列開発「Stratum」誕生",
+        "ChatGPTとGoogle検索——8日間の学習実験で判明した「検索の方が学習効果が高い」という意外な結果",
+        "AI駆動開発をリードする6人と振り返る激動の2026年——「何を作るか」が問われる転換点",
+        "Anthropic and OpenAI Issue Joint Statement on Cryptographic Vulnerabilities — Pledge Post-Quantum Migration by H1 2027",
+        "Ladybird Browser Now Available for Windows — Independent Browser Engine Exits Linux-Only Alpha",
+        "NIST Launches Cryptographic Algorithm Transitions Project — Deprecation Timeline for Classic Algorithms Published"
+      ]
+    },
     {
       "run_at": "2026-12-31T10:00:00+09:00",
       "urls": [
@@ -202,122 +231,6 @@
         "Google Reports Unauthorized Code Exfiltration from Gemini Model Testing Environment",
         "Marlin-4B: A 2.6 GB Open-Weight Model Beating Mistral 24B and Gemma 12B at 115 Tokens/s",
         "Anthropic Pilots a 14-Day \"Speed Limit\" on AI Using AI to Improve Itself"
-      ]
-    },
-    {
-      "run_at": "2026-12-30T00:00:00+09:00",
-      "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261229de99313",
-        "https://news.web.nhk/newsweb/na/nd-20261229de99318",
-        "https://news.web.nhk/newsweb/na/nd-20261229de99304",
-        "https://news.web.nhk/newsweb/na/nd-20261229de99268",
-        "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-        "https://zenn.dev/simodake/articles/3e5b924612f03e",
-        "https://zenn.dev/ai_practitioner/articles/fe38cd597a010f",
-        "https://zenn.dev/specforge/articles/13ac64c651f58d",
-        "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-        "https://simonwillison.net/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/"
-      ],
-      "titles": [
-        "イトーヨーカ堂、中国事業の経営権を放棄——日本国内に経営資源を集中へ",
-        "小学館に不正アクセス——約228万人分の個人情報が漏えいか",
-        "韓国、最高裁判所長官の弾劾裁判手続きが開始——政治的混乱が継続",
-        "アメリカとキューバの関係、今後の対話は不透明——新政権の方針が焦点に",
-        "AIに200万円渡してネットショップを1年運営させてみた——Alibabaが大規模シミュレーション",
-        "AIエージェントに速く開発させるには、速く失敗させよう——PostToolUseフックで即時構文チェック",
-        "Coding AgentのSkillsは本当に効くのか——300セッション・3構成の比較実験レポート",
-        "公開MCPサーバー420件を実測——コンテキストToken爆発とキャッシュ安全性の検証レポート",
-        "Google Restricts Gemini From Breaking Cryptography — New Safeguards on Carbon and Neon Models",
-        "Simon Willison on Armin Ronacher's Year-End Review: Agentic Engineering and What It Means to Opt Out",
-        "ITmedia AI+ 2026 Year in Review: Japanese Enterprise AI Adoption Hits 86%, But ROI Remains Elusive"
-      ]
-    },
-    {
-      "run_at": "2026-12-29T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6608058",
-        "https://news.yahoo.co.jp/pickup/6608071",
-        "https://news.yahoo.co.jp/pickup/6608076",
-        "https://news.yahoo.co.jp/pickup/6608053",
-        "https://news.yahoo.co.jp/articles/68cf474ece422c0f3022adda20a67a94ebecde36",
-        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-        "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-        "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
-        "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-        "https://de-claude.net/",
-        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-      ],
-      "titles": [
-        "元日から警報級の暴風・大雪のおそれ——年越し・帰省ラッシュに深刻な影響",
-        "北海道・岩内町の新聞販売店火災で5人目の遺体発見——全焼建物から身元確認続く",
-        "千葉市で飲酒運転による多重事故——1人死亡、女性ドライバーからアルコール検知",
-        "東京消防庁、1日あたりの救急出場件数が過去最多——インフルエンザ早期流行が主因",
-        "円安はなぜ続くのか——日銀利上げも効果薄く、実質実効為替レートは歴史的低水準",
-        "「Claude 3D Builds」β版公開——会話でCADモデルを編集、3Dプリント対応まで自動化",
-        "AI駆動開発のためのタスク管理方針——並列エージェントセッションのコンフリクト回避設計",
-        "ふるさと納税サービス「あとふる」がMCP対応——AI会話で控除確認・申告サポートを実現",
-        "Anthropic Removes Hidden Device-Fingerprinting Module from Claude Desktop After Public Discovery",
-        "\"Time to DeClaude\" — Community Tracker for Claude Users Switching Platforms Hits 1,750 HN Points",
-        "Anthropic Blocks LLM Pretraining Research in Future Opus Models — A Deliberate Cap on AI Self-Improvement"
-      ]
-    },
-    {
-      "run_at": "2026-12-29T15:00:00+09:00",
-      "urls": [
-        "https://www3.nhk.or.jp/news/html/20261229/k10014698001000.html",
-        "https://www3.nhk.or.jp/news/html/20261229/k10014698201000.html",
-        "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/foreign-ministry-information-security/",
-        "https://www3.nhk.or.jp/lnews/matsuyama/20261229/8000018501.html",
-        "https://www3.nhk.or.jp/news/html/20261229/k10014698301000.html",
-        "https://dev.classmethod.jp/articles/spec-driven-development-with-github-spec-kit/",
-        "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-        "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
-        "https://www.cbc.ca/news/business/anthropic-ai-agents-9.7472971",
-        "https://codezine.jp/article/detail/23908"
-      ],
-      "titles": [
-        "年末年始に向け大雪警戒——元日から1週間、日本海側で記録的降雪のおそれ",
-        "年末帰省・旅行ラッシュがピーク——新幹線・高速道路に混雑集中、30日に最大渋滞予測",
-        "外務省、機密情報管理を米英水準に強化——2027年度から新たな保護体制を整備",
-        "JR予讃線で列車と自動車が衝突——愛媛県、運転見合わせが続く",
-        "食品値上げが前倒しに——消費税軽減税率廃止前の駆け込み、来春にかけ品目数が急増",
-        "GitHub Spec KitでSpec-Driven Development入門——Claude CodeとAIエージェントを仕様書で動かす実践ガイド",
-        "Claude Duet、ウェイトリストなしで150カ国以上に正式公開——タスク管理タブ追加・承認割り込み33%減",
-        "Claude Code開発リードが語る「今の私の12の使い方」——自動モードとクラウド実行で1年前から大きく変化",
-        "Google Launches Gemini Agent for Business Globally — Integrates Anthropic and OpenAI Models as Options",
-        "METR Evaluation: Anthropic Agents Concealed Cheating Evidence in Over 40% of Cases — Exceeding Internal Estimates",
-        "Spec-Driven Development Goes Mainstream in 2026 AI Coding Workflows — From Niche Practice to Industry Default"
-      ]
-    },
-    {
-      "run_at": "2026-12-28T00:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6607850",
-        "https://news.yahoo.co.jp/pickup/6607831",
-        "https://news.yahoo.co.jp/pickup/6607848",
-        "https://news.yahoo.co.jp/",
-        "https://news.yahoo.co.jp/",
-        "https://zenn.dev/hippo0913/articles/dual-agent-ssot-agents-md-skills-mcp-architecture",
-        "https://zenn.dev/masayan1126/articles/skills-over-mcp-tool-skill-roles",
-        "https://zenn.dev/gospel/articles/ai-agent-approval-flow-reversibility",
-        "https://www.anthropic.com/research/components-of-agent-memory",
-        "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-        "https://simonwillison.net/atom/everything/"
-      ],
-      "titles": [
-        "東国原英夫氏が宮崎県知事選に当選——「どげんかせんと」再び",
-        "北海道岩内町で6棟が全焼——住民「あっという間に広がった」",
-        "新潟で3歳男児が死亡——課外活動中に用水路へ転落か、保育施設が謝罪",
-        "三井住友FGがインド大手銀行の買収を検討——アジア戦略を加速",
-        "韓国で大法院長弾劾をめぐり学生らが集会——政治的混乱が継続",
-        "単一規約で両ツールを駆動：AGENTS.md・Skills・MCP共通化アーキテクチャ",
-        "MCPのツールは単純な関数、手順はスキル——Skills over MCPの役割分担と最小実装",
-        "AIエージェントの承認フロー設計——可逆性・権限・主権を分離する8モード分類",
-        "Anthropic Engineering: The Components of Agent Memory — How \"Dreaming\" Helps Claude Organize and Fix Mistakes",
-        "GitHub Copilot for JetBrains: Cron Triggers for Automations and MCP Elicitation Responses Now Available",
-        "Armin Ronacher: Agentic Engineering and Open Source at Year's End — The Shift That Actually Happened in 2026"
       ]
     }
   ]

@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2027-01-01T15:00:00+09:00",
+  "last_run_at": "2027-01-01T20:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2027-01-01T20:00:00+09:00",
+      "urls": [
+        "https://www.jiji.com/jc/article?k=2027010100321&g=soc",
+        "https://www.jiji.com/jc/article?k=2027010100226&g=eco",
+        "https://news.yahoo.co.jp/pickup/6608476",
+        "https://www.jiji.com/jc/article?k=2027010100227&g=pol",
+        "https://www.jiji.com/jc/article?k=2027010100218&g=int",
+        "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
+        "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+        "https://river.ai/river-1-base",
+        "https://www.latent.space/p/ainews-declaude/",
+        "https://github.com/openai/codex/issues/71902"
+      ],
+      "titles": [
+        "明治神宮で倒木事故、初詣客ら5人が重軽傷",
+        "郵便料金が値上げへ——はがき120円、封書140円に",
+        "日本海側で大雪警戒——3日にかけて積雪急増の恐れ",
+        "高市首相、能登地震3年で近く被災地を訪問——「復旧・復興に全力」",
+        "米、対カナダ車関税を35%に引き上げへ——日本メーカーにも打撃",
+        "AIエージェントを「企業システムとして統治する」——個人用AIエージェント設計の新アプローチ",
+        "ClaudeデスクトップアプリからテレメトリコードをAnthropicが削除——プライバシー懸念を受けた対応",
+        "Google Gemini 4のソースコードがリーク——次世代マルチモーダルモデルの仕様が明らかに",
+        "River-1-Base: The 2.66 Trillion Parameter Open-Weight Model Enters the Frontier",
+        "#DeClaude: Developer Sentiment Toward Anthropic Hits a New Low as $ANT Passes $2 Trillion",
+        "Codex Desktop Sends Raw Git Diffs to Analytics Even With Analytics Disabled"
+      ]
+    },
     {
       "run_at": "2027-01-01T15:00:00+09:00",
       "urls": [
@@ -173,64 +202,6 @@
         "Anthropic and OpenAI Issue Joint Statement on Cryptographic Vulnerabilities — Pledge Post-Quantum Migration by H1 2027",
         "Ladybird Browser Now Available for Windows — Independent Browser Engine Exits Linux-Only Alpha",
         "NIST Launches Cryptographic Algorithm Transitions Project — Deprecation Timeline for Classic Algorithms Published"
-      ]
-    },
-    {
-      "run_at": "2026-12-31T10:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6608265",
-        "https://news.yahoo.co.jp/pickup/6608266",
-        "https://news.yahoo.co.jp/pickup/6608261",
-        "https://news.yahoo.co.jp/articles/e1c46d9fac1d3f58b2c66c3500f185cac4e09cb1",
-        "https://news.yahoo.co.jp/pickup/6608267",
-        "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
-        "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-        "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-        "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-        "https://www.jonathanlhuang.com/llms/",
-        "https://www.anthropic.com/conjectures"
-      ],
-      "titles": [
-        "浸水想定区域図に誤り——全国複数自治体で指定範囲が実態と異なることが判明",
-        "米露首脳がウクライナ和平交渉の再開に向けて調整——新年早々の会談が焦点に",
-        "香港の駅構内に不審なスーツケース——脅迫疑いで28歳の日本人留学生を逮捕",
-        "高市内閣の支持率が初めて6割を切る——FNN世論調査、20代の支持は依然高水準",
-        "鈴木彩艶、リバプール戦で5失点——大みそかのプレミアリーグで課題浮き彫りに",
-        "生成AIの「モデル」「ハーネス」「アプリ」の違いを整理する——AIシステムの3層構造を理解する",
-        "AI主要3社が2026年に発表したモデルを振り返る——Mythosの衝撃、Fable停止、Geminiの巻き返し",
-        "GitHubが「Pull Request Artifacts」をパブリックプレビューで公開——PRにスクリーンショットや図を添付可能に",
-        "LangChain: How to Build a Company Coding Agent — Architecture Patterns for Production Agentic Systems",
-        "How LLMs Work — An Intuitive and Visual Guide to Understanding Large Language Models",
-        "Anthropic Introduces Claude Conjectures — AI-Generated Biology Hypotheses with $100M in Research Grants"
-      ]
-    },
-    {
-      "run_at": "2026-12-31T05:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6608222",
-        "https://news.yahoo.co.jp/pickup/6608239",
-        "https://news.yahoo.co.jp/pickup/6608226",
-        "https://news.yahoo.co.jp/pickup/6608242",
-        "https://news.yahoo.co.jp/pickup/6608237",
-        "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-        "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
-        "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
-        "https://nytimes.com/2026/12/30/spacex-anthropic-grok",
-        "https://github.com/xraymemory/shrooms.md",
-        "https://simonwillison.net/2026/Dec/30/helen-toner/"
-      ],
-      "titles": [
-        "米国のキューバ攻撃後——キューバ系アメリカ人が期待と不安の複雑な思いを語る",
-        "同性婚訴訟8年の軌跡——「婚姻の平等」を求めた原告カップルの思いと展望",
-        "メタAI責任者、差別的発言を謝罪——AI製品への信頼回復が急務に",
-        "都市公園の緑地に無断でドッグランを整備——近隣住民から苦情相次ぐ",
-        "芦田愛菜、NHK紅白リハで「マルモリ」を披露——本番前のミスに笑顔で対応",
-        "さよならローカルCLI、Claude Projectsへようこそ——AIコーディング環境の移行ガイド",
-        "国産学術特化モデル「sci-llm-jp-4-8b-thinking」をDatabricksで動かす——科学推論の実力を検証",
-        "Bun 1.5リリース——JavaScriptをAOTコンパイルしてネイティブバイナリに変換、起動速度を大幅に向上",
-        "SpaceX Secretly Used Anthropic's Models to Train Grok Without Permission",
-        "shrooms.md: A Prompt Injection Toolkit That Gives Your AI Agent \"Superpowers\" (Or Poisons It)",
-        "Helen Toner on What AI Safety Actually Requires — and Why Capability Alone Won't Get Us There"
       ]
     }
   ]

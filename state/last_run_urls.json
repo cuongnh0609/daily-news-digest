@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2027-01-01T20:00:00+09:00",
+  "last_run_at": "2027-01-02T00:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2027-01-02T00:00:00+09:00",
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+        "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+        "https://news.web.nhk/newsweb/na/nd-20270101de00041",
+        "https://news.yahoo.co.jp/pickup/6608496",
+        "https://news.web.nhk/newsweb/na/nd-20270101de99947",
+        "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+        "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+        "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+        "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "https://simonwillison.net/2026/Dec/31/unkernel/"
+      ],
+      "titles": [
+        "北日本から西日本の日本海側、大雪・猛吹雪で立往生や交通混乱が続く",
+        "渋谷センター街で元日深夜に強盗事件——2人組が逃走、警視庁が行方を追う",
+        "東北・上越新幹線など、1月2日も運転遅れや取りやめの可能性——大雪の影響続く",
+        "韓国の2026年輸出額が初めて日本を超える見通し——半導体好調と円安が要因",
+        "能登半島地震から3年——各地で遺族らが献花、復興への誓いを新たに",
+        "今年の生成AIのテーマは「局所と大域」である——モデルの自律性と制御の新たな緊張",
+        "AI前提の開発が辛すぎるので工夫した2026年——仕様ファースト設計で「破綻」を防ぐ",
+        "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか——改ざん耐性ログの設計",
+        "Anthropic Donates Agent Skills Standard to Agentic AI Foundation — Now Governs 70+ Platforms",
+        "Arm Joins Anthropic's Model Hardware Standard — Extends Agent Connectivity to Robots and Industrial Devices",
+        "unkernel: The Linux Kernel Compiled to WebAssembly — Running Syscalls in the Browser"
+      ]
+    },
     {
       "run_at": "2027-01-01T20:00:00+09:00",
       "urls": [
@@ -173,35 +202,6 @@
         "Anthropic Expands Safeguards on AI Research — Blocks Claude From Helping Build Next-Gen LLMs",
         "HashiCorp HCP Terraform Fully Restored After Internal CI Breach — Signing Keys Intact, No Backdoored Releases",
         "Claude Sift Beacon Evidence — Chat Titles and Account IDs Sent to Third-Party Fraud Tracker via Anthropic CDN"
-      ]
-    },
-    {
-      "run_at": "2026-12-31T15:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp/pickup/6608276",
-        "https://news.yahoo.co.jp/pickup/6608298",
-        "https://news.yahoo.co.jp/pickup/6608291",
-        "https://news.yahoo.co.jp/pickup/6608286",
-        "https://news.yahoo.co.jp/pickup/6608293",
-        "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
-        "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
-        "https://zenn.dev/isamisushi/articles/597133d71880c6",
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://ladybird.org/posts/windows-alpha/",
-        "https://csrc.nist.gov/projects/crypto-transitions"
-      ],
-      "titles": [
-        "キューバ大統領、米国の軍事圧力に対し「絶対に降伏しない」と宣言",
-        "元日から大荒れ天気——日本海側で記録的大雪、Uターンラッシュにも影響か",
-        "米議会、中国製自動車を2042年まで販売禁止——Connected Vehicle Security Act成立へ",
-        "飛び降り自殺に巻き込まれ死亡——遺族が殺人罪適用を求める申し立て、署名4万8000人",
-        "大みそかの紅白歌合戦——芦田愛菜と山本彩ら出演、21時以降は視聴率急上昇",
-        "Agent SwarmでOSSを作ってみた——メッセージボード方式で複数AIが並列開発「Stratum」誕生",
-        "ChatGPTとGoogle検索——8日間の学習実験で判明した「検索の方が学習効果が高い」という意外な結果",
-        "AI駆動開発をリードする6人と振り返る激動の2026年——「何を作るか」が問われる転換点",
-        "Anthropic and OpenAI Issue Joint Statement on Cryptographic Vulnerabilities — Pledge Post-Quantum Migration by H1 2027",
-        "Ladybird Browser Now Available for Windows — Independent Browser Engine Exits Linux-Only Alpha",
-        "NIST Launches Cryptographic Algorithm Transitions Project — Deprecation Timeline for Classic Algorithms Published"
       ]
     }
   ]

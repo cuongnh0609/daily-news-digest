@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デイリーダイジェスト - 2027-01-01 15:00 JST</title>
+<style>
+  :root,
+  [data-theme="light"] {
+    --bg: #f8f5f0;
+    --card: #ffffff;
+    --card-alt: #fdfcf8;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --accent-jp: #b91c1c;
+    --accent-tech-jp: #059669;
+    --accent-global: #0369a1;
+    --accent-soft-jp: #fef2f2;
+    --accent-soft-tech-jp: #ecfdf5;
+    --accent-soft-global: #f0f9ff;
+    --sub: #6b6b6b;
+    --border: #e5e1da;
+    --divider: #d4cfc5;
+    --jp-mark: #c2410c;
+    --vi: #0369a1;
+    --vi-bg: #f0f9ff;
+    --vi-ink: #0c4a6e;
+    --grammar: #7c3aed;
+    --grammar-bg: #fafaf5;
+    --code-bg: #f1efe9;
+    --note-bg: #fef9e7;
+    --note-border: #d69e2e;
+    --note-ink: #744210;
+    --impact-high: #dc2626;
+    --impact-med: #ea580c;
+    --impact-low: #ca8a04;
+    --header-gradient-start: #fafaf5;
+    --shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f0e0c;
+    --card: #1a1814;
+    --card-alt: #15130f;
+    --ink: #e8e4dc;
+    --ink-soft: #b8b4ac;
+    --accent-jp: #f87171;
+    --accent-tech-jp: #34d399;
+    --accent-global: #60a5fa;
+    --accent-soft-jp: #2a1515;
+    --accent-soft-tech-jp: #0d2820;
+    --accent-soft-global: #0c2440;
+    --sub: #8b8680;
+    --border: #332f28;
+    --divider: #2a2620;
+    --jp-mark: #fb923c;
+    --vi: #60a5fa;
+    --vi-bg: #0c2440;
+    --vi-ink: #bfdbfe;
+    --grammar: #c4b5fd;
+    --grammar-bg: #1c1a16;
+    --code-bg: #2a2620;
+    --note-bg: #2a2410;
+    --note-border: #ca8a04;
+    --note-ink: #fde68a;
+    --impact-high: #ef4444;
+    --impact-med: #f97316;
+    --impact-low: #eab308;
+    --header-gradient-start: #1c1a16;
+    --shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: #0f0e0c;
+      --card: #1a1814;
+      --card-alt: #15130f;
+      --ink: #e8e4dc;
+      --ink-soft: #b8b4ac;
+      --accent-jp: #f87171;
+      --accent-tech-jp: #34d399;
+      --accent-global: #60a5fa;
+      --accent-soft-jp: #2a1515;
+      --accent-soft-tech-jp: #0d2820;
+      --accent-soft-global: #0c2440;
+      --sub: #8b8680;
+      --border: #332f28;
+      --divider: #2a2620;
+      --jp-mark: #fb923c;
+      --vi: #60a5fa;
+      --vi-bg: #0c2440;
+      --vi-ink: #bfdbfe;
+      --grammar: #c4b5fd;
+      --grammar-bg: #1c1a16;
+      --code-bg: #2a2620;
+      --note-bg: #2a2410;
+      --note-border: #ca8a04;
+      --note-ink: #fde68a;
+      --impact-high: #ef4444;
+      --impact-med: #f97316;
+      --impact-low: #eab308;
+      --header-gradient-start: #1c1a16;
+      --shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+    line-height: 1.75;
+  }
+  header.page-head {
+    border-bottom: 3px double var(--accent-jp);
+    padding-bottom: 1.2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+  header.page-head h1 {
+    font-size: 2rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.08em;
+  }
+  header.page-head .meta {
+    color: var(--sub);
+    font-size: 0.95rem;
+    font-family: system-ui, sans-serif;
+  }
+
+  nav.toc {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+  }
+  nav.toc a {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    transition: all 0.2s;
+  }
+  nav.toc a:hover { background: var(--accent-soft-jp); color: var(--accent-jp); }
+
+  section.digest-section { margin-bottom: 3rem; }
+  .section-title {
+    font-size: 1.5rem;
+    padding: 0.6rem 1.2rem;
+    margin: 0 0 1.5rem;
+    border-radius: 4px;
+    font-family: system-ui, "Noto Sans", sans-serif;
+    font-weight: 600;
+  }
+  #japan-news .section-title {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    border-left: 5px solid var(--accent-jp);
+  }
+  #japan-tech .section-title {
+    background: var(--accent-soft-tech-jp);
+    color: var(--accent-tech-jp);
+    border-left: 5px solid var(--accent-tech-jp);
+  }
+  #global-tech .section-title {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    border-left: 5px solid var(--accent-global);
+  }
+
+  article.news-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .card-header {
+    padding: 1rem 1.5rem;
+    background: linear-gradient(to bottom, var(--header-gradient-start), var(--card));
+    border-bottom: 1px solid var(--border);
+  }
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .news-no {
+    display: inline-block;
+    font-size: 0.7rem;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  #japan-news .news-no { background: var(--accent-jp); color: white; }
+  #japan-tech .news-no { background: var(--accent-tech-jp); color: white; }
+  #global-tech .news-no { background: var(--accent-global); color: white; }
+
+  .card-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .col {
+    padding: 1.25rem 1.5rem;
+  }
+  .col-left {
+    border-right: 1px solid var(--divider);
+  }
+  .col-right {
+    background: var(--card-alt);
+  }
+  .col-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sub);
+    font-family: system-ui, sans-serif;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+
+  .content-text {
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 0 0 1rem;
+    text-align: justify;
+  }
+  .content-text.lang-en {
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+  .content-text.lang-ja {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+
+  .translation-vi {
+    font-family: "Noto Sans", system-ui, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 1rem 0;
+    padding: 0.8rem 1rem;
+    background: var(--vi-bg);
+    border-left: 3px solid var(--vi);
+    border-radius: 2px;
+    color: var(--vi-ink);
+  }
+  .translation-vi::before {
+    content: "🇻🇳 ";
+    font-weight: bold;
+  }
+
+  .impact-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8rem;
+    margin: 0.8rem 0;
+    padding: 0.4rem 0;
+  }
+  .impact-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: white;
+  }
+  .impact-badge.high { background: var(--impact-high); }
+  .impact-badge.medium { background: var(--impact-med); }
+  .impact-badge.low { background: var(--impact-low); }
+  .impact-text { color: var(--sub); }
+
+  .impact-note {
+    font-family: system-ui, sans-serif;
+    font-size: 0.88rem;
+    color: var(--note-ink);
+    padding: 0.55rem 0.85rem;
+    background: var(--note-bg);
+    border-left: 3px solid var(--note-border);
+    border-radius: 2px;
+    margin: 0.6rem 0 1rem;
+  }
+  .impact-note::before { content: "💡 "; }
+
+  .edu-block {
+    margin-top: 1rem;
+    font-family: system-ui, "Noto Sans", sans-serif;
+  }
+  .edu-block h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sub);
+    margin: 0.8rem 0 0.4rem;
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 3px;
+  }
+  table.vocab, table.term-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  table.vocab th, table.vocab td,
+  table.term-table th, table.term-table td {
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.vocab th {
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  table.term-table th {
+    background: var(--accent-soft-global);
+    color: var(--accent-global);
+    font-weight: 600;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+  }
+  td.jp-word { font-family: "Hiragino Mincho ProN", serif; font-size: 1rem; white-space: nowrap; }
+  td.reading { color: var(--sub); font-size: 0.8rem; white-space: nowrap; }
+  td.hanviet { color: var(--accent-jp); font-style: italic; font-size: 0.8rem; white-space: nowrap; }
+  td.meaning { font-size: 0.85rem; }
+  td.term-en { font-family: "SF Mono", Monaco, monospace; font-size: 0.9rem; font-weight: 600; color: var(--accent-global); white-space: nowrap; }
+  td.term-pron { font-size: 0.8rem; color: var(--sub); font-style: italic; white-space: nowrap; }
+  td.term-explain { font-size: 0.85rem; line-height: 1.6; }
+
+  .grammar-item { margin-bottom: 0.7rem; font-size: 0.9rem; }
+  .grammar-item strong {
+    color: var(--grammar);
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 2px;
+  }
+  .example {
+    background: var(--grammar-bg);
+    padding: 0.55rem 0.8rem;
+    margin-top: 0.35rem;
+    border-left: 2px solid var(--grammar);
+    font-size: 0.88rem;
+  }
+  .example .jp { font-family: "Hiragino Mincho ProN", serif; display: block; }
+  .example .vi { color: var(--vi); font-size: 0.82rem; display: block; margin-top: 3px; }
+
+  .source {
+    font-size: 0.78rem;
+    color: var(--sub);
+    margin-top: 0.8rem;
+    padding-top: 0.6rem;
+    border-top: 1px dotted var(--border);
+    font-family: system-ui, sans-serif;
+  }
+  .source a { color: var(--vi); text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
+
+  code {
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 0.88em;
+    font-family: "SF Mono", Monaco, "Courier New", monospace;
+  }
+
+  .theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100;
+    display: flex;
+    gap: 4px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow);
+  }
+  .theme-toggle button {
+    background: transparent;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: var(--sub);
+    transition: all 0.15s;
+    font-family: inherit;
+  }
+  .theme-toggle button:hover { color: var(--ink); }
+  .theme-toggle button.active { background: var(--accent-jp); color: white; }
+  .theme-toggle button.active:hover { color: white; }
+
+  .prev-digests {
+    margin-top: 3.5rem;
+    padding: 1.2rem 1.4rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: system-ui, sans-serif;
+  }
+  .prev-digests h3 {
+    margin: 0 0 0.8rem;
+    font-size: 0.95rem;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .prev-digests-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .prev-digests-list a {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: var(--accent-soft-jp);
+    color: var(--accent-jp);
+    font-size: 0.78rem;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .prev-digests-list a:hover {
+    background: transparent;
+    border-color: var(--accent-jp);
+  }
+  footer {
+    text-align: center;
+    color: var(--sub);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+    font-family: system-ui, sans-serif;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 1000px) {
+    body { padding: 1rem 0.9rem 3rem; max-width: 100%; }
+    header.page-head h1 { font-size: 1.4rem; }
+    .card-body { grid-template-columns: 1fr; }
+    .col-left { border-right: none; border-bottom: 2px dashed var(--divider); }
+    .col { padding: 1rem 1.1rem; }
+    .section-title { font-size: 1.2rem; }
+    td.reading, td.hanviet, td.term-en, td.term-pron { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<div class="theme-toggle" role="group" aria-label="Theme selector">
+  <button type="button" data-theme-value="light" title="Light mode">☀️</button>
+  <button type="button" data-theme-value="system" title="Auto (follow system)">💻</button>
+  <button type="button" data-theme-value="dark" title="Dark mode">🌙</button>
+</div>
+
+<script>
+  (function() {
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    if (saved !== 'system') document.documentElement.setAttribute('data-theme', saved);
+  })();
+</script>
+
+<header class="page-head">
+  <h1>🗞️ デイリーダイジェスト</h1>
+  <div class="meta">2027-01-01（金）15:00 JST — JLPT N2+ 学習者 · SE/Cloud Engineer 向け</div>
+</header>
+
+<nav class="toc">
+  <a href="#japan-news">🗾 日本ニュース (5)</a>
+  <a href="#japan-tech">🇯🇵 Tech JP (3)</a>
+  <a href="#global-tech">🌐 Global Tech (3)</a>
+</nav>
+
+<!-- SECTION A: JAPAN NEWS -->
+<section id="japan-news" class="digest-section">
+  <h2 class="section-title">🗾 日本ニュース</h2>
+
+  <!-- A-01 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A-01</span>能登地震３年——復興への道のりと教訓</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          2024年元日に発生した能登半島地震から３年が経過した。最大震度７を記録したこの地震では、石川県を中心に甚大な被害が生じ、多くの住民が今なお仮設住宅での生活を余儀なくされている。産経新聞はこの節目に合わせ、読者に「あなたが感じたこと」を問いかけるコーナーを設けた。
+        </p>
+        <p class="content-text lang-ja">
+          復興の遅れは依然として深刻で、インフラ整備や住宅再建の遅延が各地で報告されている。ヤフーニュースに寄せられた投票では、「被災者への生活支援の充実」を重要課題と位置づける声が最多の約46%を占め、住民が生活基盤の回復を最優先に求めていることが浮き彫りになった。また復旧状況の地域差も指摘されており、沿岸部では道路や上下水道の整備が都市部に比べて大幅に遅れているという。この震災は、地方における大規模自然災害への対応力を問い直す契機となっている。
+        </p>
+        <div class="translation-vi">
+          3 năm đã trôi qua kể từ trận động đất bán đảo Noto xảy ra vào ngày đầu năm 2024. Trận động đất cường độ 7 này đã gây thiệt hại nghiêm trọng ở tỉnh Ishikawa, với nhiều cư dân vẫn đang sống trong nhà tạm. Một khảo sát trên Yahoo News cho thấy khoảng 46% người trả lời coi việc "tăng cường hỗ trợ sinh kế cho nạn nhân" là ưu tiên hàng đầu trong công cuộc tái thiết. Sự chậm trễ trong tái thiết vẫn còn nghiêm trọng, đặc biệt ở các vùng ven biển nơi hạ tầng đường sá và hệ thống cấp nước còn rất chậm được khôi phục so với khu vực đô thị. Thảm họa này đã trở thành dịp để Nhật Bản xem xét lại năng lực ứng phó thiên tai quy mô lớn ở các vùng địa phương.
+        </div>
+        <div class="source">
+          📰 産経新聞 / Yahoo!ニュース —
+          <a href="https://news.yahoo.co.jp/pickup/6608423" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">復興</td><td class="reading">ふっこう</td><td class="hanviet">phục hưng</td><td class="meaning">tái thiết, phục hồi (sau thảm họa)</td></tr>
+            <tr><td class="jp-word">仮設住宅</td><td class="reading">かせつじゅうたく</td><td class="hanviet">giả thiết trú trạch</td><td class="meaning">nhà tạm (được dựng sau thảm họa)</td></tr>
+            <tr><td class="jp-word">甚大</td><td class="reading">じんだい</td><td class="hanviet">thậm đại</td><td class="meaning">rất lớn, nghiêm trọng (thiệt hại)</td></tr>
+            <tr><td class="jp-word">節目</td><td class="reading">ふしめ</td><td class="hanviet">tiết mục</td><td class="meaning">mốc quan trọng, dịp kỷ niệm</td></tr>
+            <tr><td class="jp-word">整備</td><td class="reading">せいび</td><td class="hanviet">chỉnh bị</td><td class="meaning">xây dựng, hoàn thiện (hạ tầng)</td></tr>
+            <tr><td class="jp-word">震度</td><td class="reading">しんど</td><td class="hanviet">chấn độ</td><td class="meaning">cường độ rung chấn (thang đo động đất Nhật)</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜を余儀なくされる</strong> — bị buộc phải làm gì đó
+            <div class="example">
+              <span class="jp">住民は仮設住宅での生活を余儀なくされている。</span>
+              <span class="vi">Cư dân bị buộc phải sống trong nhà tạm.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜が浮き彫りになる</strong> — trở nên rõ ràng, nổi bật lên
+            <div class="example">
+              <span class="jp">住民が生活基盤の回復を最優先に求めていることが浮き彫りになった。</span>
+              <span class="vi">Điều đó làm rõ rằng cư dân ưu tiên hàng đầu là khôi phục sinh kế.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A-02 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A-02</span>経済３団体首脳が2027年の展望を語る——消費税減税と賃上げサイクルが焦点</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          元日にあたる１日、経団連・経済同友会・日本商工会議所の経済３団体首脳が新年の展望をメディア各社に語った。経団連の筒井義信会長は、2027年を「賃上げと投資が持続的な好循環を生み出す元年にしたい」と位置づけ、所得増加が消費拡大につながる経済サイクルの確立を訴えた。
+        </p>
+        <p class="content-text lang-ja">
+          消費税の一時的引き下げについては、１〜３月期の物価上昇局面での消費抑制を懸念する声が出る一方、４月以降は消費行動に好影響を与えるとの見方も示された。ヤフーニュースに寄せられたアンケートでは、「実質賃金や購買力の改善」を重視する回答が約50%を占め、物価上昇に対する実感と将来不安が反映された形となった。財界トップが2027年に向けて前向きなメッセージを発したことは、日本経済全体にとって一定の象徴的意義を持つとみられている。
+        </p>
+        <div class="translation-vi">
+          Vào ngày 1/1, lãnh đạo ba tổ chức kinh tế lớn của Nhật Bản gồm Keidanren, Keizai Doyukai và Nihon Shoko Kaigisho đã chia sẻ triển vọng năm 2027 với các cơ quan truyền thông. Chủ tịch Keidanren Tsutsui Yoshinobu tuyên bố muốn năm 2027 là "khởi điểm của chu kỳ tăng lương và đầu tư bền vững". Về việc tạm thời giảm thuế tiêu dùng, có lo ngại về tác động tiêu cực trong quý 1 nhưng kỳ vọng tích cực từ quý 2 trở đi. Khảo sát cho thấy khoảng 50% người dân quan tâm nhất đến "cải thiện tiền lương thực tế và sức mua", phản ánh tâm lý lo ngại về lạm phát và tương lai kinh tế.
+        </div>
+        <div class="source">
+          📰 読売新聞オンライン / Yahoo!ニュース —
+          <a href="https://news.yahoo.co.jp/pickup/6608445" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">好循環</td><td class="reading">こうじゅんかん</td><td class="hanviet">hảo tuần hoàn</td><td class="meaning">vòng tuần hoàn tốt đẹp (kinh tế)</td></tr>
+            <tr><td class="jp-word">賃上げ</td><td class="reading">ちんあげ</td><td class="hanviet">tẩn thượng</td><td class="meaning">tăng lương</td></tr>
+            <tr><td class="jp-word">消費税</td><td class="reading">しょうひぜい</td><td class="hanviet">tiêu phí thuế</td><td class="meaning">thuế tiêu dùng</td></tr>
+            <tr><td class="jp-word">実質賃金</td><td class="reading">じっしつちんぎん</td><td class="hanviet">thực chất tiền lương</td><td class="meaning">tiền lương thực tế (sau lạm phát)</td></tr>
+            <tr><td class="jp-word">購買力</td><td class="reading">こうばいりょく</td><td class="hanviet">cấu mãi lực</td><td class="meaning">sức mua</td></tr>
+            <tr><td class="jp-word">象徴的</td><td class="reading">しょうちょうてき</td><td class="hanviet">tượng trưng đích</td><td class="meaning">mang tính biểu tượng</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜に向けて</strong> — hướng tới, nhằm vào
+            <div class="example">
+              <span class="jp">財界トップが2027年に向けて前向きなメッセージを発した。</span>
+              <span class="vi">Giới lãnh đạo kinh tế đã gửi thông điệp tích cực hướng tới năm 2027.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜一方で</strong> — trong khi đó, mặt khác
+            <div class="example">
+              <span class="jp">消費抑制を懸念する声が出る一方、好影響を与えるとの見方も示された。</span>
+              <span class="vi">Trong khi có lo ngại về giảm tiêu dùng, cũng có ý kiến cho rằng sẽ có tác động tích cực.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A-03 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A-03</span>大雪・強風で鉄道・航空に大規模な乱れ——元日から交通網が麻痺状態に</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          元日の1月1日、日本海側を中心に強い冬型気圧配置による大雪と暴風が続き、鉄道・航空など交通機関に大規模な混乱が生じた。JR北海道では特急を含む約300本が運休し、ANAとJALは合計51便が欠航した。北陸・東北地方では路面の積雪が30センチを超えた地点もあり、高速道路も複数箇所で通行止めとなった。
+        </p>
+        <p class="content-text lang-ja">
+          気象庁の予報によると、今回の大雪は北陸や日本海側で７日頃まで続く見通しで、大規模な立往生や交通遮断が懸念されている。帰省客や旅行者への影響は避けられず、各交通事業者は随時運行状況をウェブサイトで更新している。総務省は自治体に対して早急な除雪体制の整備と避難所の開設準備を呼びかけており、住民への注意喚起も継続して行われている。大荒れの年明けとなり、新年初日から安全対策が最重要課題として浮上している。
+        </p>
+        <div class="translation-vi">
+          Ngay từ ngày đầu năm 1/1, tuyết rơi dày và gió mạnh theo hình thức thời tiết mùa đông đã gây ra sự cố giao thông quy mô lớn ở vùng biển Nhật Bản. JR Hokkaido hủy khoảng 300 chuyến tàu, còn ANA và JAL hủy tổng cộng 51 chuyến bay. Cục Khí tượng dự báo tuyết nặng sẽ tiếp tục ở vùng Hokuriku đến khoảng ngày 7, gây lo ngại về tình trạng kẹt xe quy mô lớn và phong tỏa giao thông. Bộ Nội vụ kêu gọi các địa phương chuẩn bị gấp hệ thống dọn tuyết và mở trung tâm sơ tán, trong khi các cư dân được cảnh báo liên tục về tình hình thời tiết nguy hiểm.
+        </div>
+        <div class="source">
+          📰 Aviation Wire / HTB / Yahoo!ニュース —
+          <a href="https://news.yahoo.co.jp/pickup/6608450" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">暴風雪</td><td class="reading">ぼうふうせつ</td><td class="hanviet">bạo phong tuyết</td><td class="meaning">bão tuyết</td></tr>
+            <tr><td class="jp-word">運休</td><td class="reading">うんきゅう</td><td class="hanviet">vận hưu</td><td class="meaning">ngừng chạy (tàu/xe)</td></tr>
+            <tr><td class="jp-word">欠航</td><td class="reading">けっこう</td><td class="hanviet">khuyết hàng</td><td class="meaning">hủy chuyến bay</td></tr>
+            <tr><td class="jp-word">立往生</td><td class="reading">たちおうじょう</td><td class="hanviet">lập vãng sinh</td><td class="meaning">bị kẹt không di chuyển được (trên đường)</td></tr>
+            <tr><td class="jp-word">通行止め</td><td class="reading">つうこうどめ</td><td class="hanviet">thông hành chỉ</td><td class="meaning">đóng đường, cấm lưu thông</td></tr>
+            <tr><td class="jp-word">除雪</td><td class="reading">じょせつ</td><td class="hanviet">trừ tuyết</td><td class="meaning">dọn tuyết</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜を余儀なくされる / 〜が懸念される</strong> — bị buộc / bị lo ngại
+            <div class="example">
+              <span class="jp">大規模な立往生や交通遮断が懸念されている。</span>
+              <span class="vi">Lo ngại về tình trạng kẹt xe quy mô lớn và phong tỏa giao thông đang gia tăng.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜を呼びかける</strong> — kêu gọi, kêu gọi thực hiện
+            <div class="example">
+              <span class="jp">総務省は自治体に対して除雪体制の整備を呼びかけている。</span>
+              <span class="vi">Bộ Nội vụ kêu gọi các địa phương xây dựng hệ thống dọn tuyết.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A-04 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A-04</span>台湾総統、対米関係は「強固で盤石」と強調——トランプ発言への懸念に反論</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          台湾の頼清徳総統は１日、アメリカとの関係について「強固で盤石」だと強調する談話を発表した。これはトランプ前大統領が台湾への関与姿勢について疑問を呈する発言をしたことを受けた対応で、台湾政府として改めて対米関係の安定を国内外に示す狙いがある。
+        </p>
+        <p class="content-text lang-ja">
+          頼総統はAFP＝時事の報道によれば、「台湾は台湾であり、中国は中国である」と明言し、両岸の独立性を改めて訴えた。トランプ政権が対中政策を見直す可能性を示唆する中、台湾は独自の安全保障戦略と外交関係の強化を進めており、日本も含むアジア各国がその動向を注視している。専門家の間では、2027年の台湾海峡情勢が地政学的リスクの最大焦点の一つであるとの見方が広まっている。
+        </p>
+        <div class="translation-vi">
+          Tổng thống Đài Loan Lại Thanh Đức ngày 1/1 tuyên bố quan hệ với Mỹ là "vững chắc và bền bỉ", phản bác các tuyên bố của cựu Tổng thống Trump đặt câu hỏi về cam kết của Mỹ với Đài Loan. Ông Lại khẳng định "Đài Loan là Đài Loan, Trung Quốc là Trung Quốc", tái khẳng định sự độc lập giữa hai bờ eo biển. Trong khi chính quyền Trump có thể xem xét lại chính sách với Trung Quốc, Đài Loan đang tăng cường chiến lược an ninh và quan hệ ngoại giao riêng. Các chuyên gia ngày càng coi tình hình eo biển Đài Loan năm 2027 là một trong những rủi ro địa chính trị hàng đầu.
+        </div>
+        <div class="source">
+          📰 AFP=時事 / Yahoo!ニュース —
+          <a href="https://news.yahoo.co.jp/pickup/6608438" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">盤石</td><td class="reading">ばんじゃく</td><td class="hanviet">bàn thạch</td><td class="meaning">vững như bàn thạch, không thể lay chuyển</td></tr>
+            <tr><td class="jp-word">両岸</td><td class="reading">りょうがん</td><td class="hanviet">lưỡng ngạn</td><td class="meaning">hai bờ (eo biển Đài Loan — chỉ Đài Loan và Trung Quốc)</td></tr>
+            <tr><td class="jp-word">関与</td><td class="reading">かんよ</td><td class="hanviet">quan dự</td><td class="meaning">sự can dự, tham gia, liên quan</td></tr>
+            <tr><td class="jp-word">地政学的</td><td class="reading">ちせいがくてき</td><td class="hanviet">địa chính học đích</td><td class="meaning">mang tính địa chính trị</td></tr>
+            <tr><td class="jp-word">注視</td><td class="reading">ちゅうし</td><td class="hanviet">chú thị</td><td class="meaning">theo dõi sát, quan sát kỹ</td></tr>
+            <tr><td class="jp-word">談話</td><td class="reading">だんわ</td><td class="hanviet">đàm thoại</td><td class="meaning">tuyên bố (chính thức), phát biểu</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜を受けた対応</strong> — phản ứng đáp lại, hành động nhằm ứng phó với
+            <div class="example">
+              <span class="jp">これはトランプの発言を受けた対応で、関係の安定を示す狙いがある。</span>
+              <span class="vi">Đây là phản ứng đáp lại tuyên bố của Trump, nhằm cho thấy sự ổn định của quan hệ.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜との見方が広まる</strong> — nhận thức/đánh giá rằng... đang lan rộng
+            <div class="example">
+              <span class="jp">台湾海峡情勢が最大の地政学的リスクだとの見方が広まっている。</span>
+              <span class="vi">Ngày càng nhiều người cho rằng tình hình eo biển Đài Loan là rủi ro địa chính trị lớn nhất.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- A-05 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">A-05</span>横浜市南区で住宅火災——３人死亡、京急弘明寺駅近く</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          元日の午後、神奈川県横浜市南区の住宅街で火災が発生し、男女３人が死亡した。死亡した３人は60代から90代とみられており、現場は京急本線弘明寺駅近くの住宅密集地帯に位置している。火災は比較的早い段階で周囲に延焼し、消防車複数台が出動して消火活動にあたった。
+        </p>
+        <p class="content-text lang-ja">
+          警察と消防は出火原因の特定を急いでいるが、現時点では詳細は明らかになっていない。近隣住民によると、火の手が上がった際にすぐに黒煙が周辺に広がったという。新年早々の悲報に地元では悲しみが広がっており、再発防止に向けた住宅密集地での防火対策の見直しを求める声も上がっている。テレビ朝日系列（ANN）が現地から詳細を伝えている。
+        </p>
+        <div class="translation-vi">
+          Vào chiều ngày đầu năm 1/1, một vụ hỏa hoạn xảy ra tại khu dân cư ở quận Minami, thành phố Yokohama, tỉnh Kanagawa, khiến 3 người chết. Các nạn nhân được cho là trong độ tuổi 60 đến 90, và hiện trường nằm gần ga Gumyoji trên tuyến Keikyu Main Line trong khu dân cư đông đúc. Đám cháy lan nhanh và nhiều xe cứu hỏa đã được điều đến dập lửa. Cảnh sát và lính cứu hỏa đang khẩn cấp xác định nguyên nhân vụ cháy, trong khi hàng xóm cho biết khói đen đã bốc lên ngay khi lửa bùng phát. Vụ việc xảy ra ngay từ đầu năm mới, làm dấy lên lo ngại về an toàn phòng cháy chữa cháy tại các khu dân cư đông đúc.
+        </div>
+        <div class="source">
+          📰 テレビ朝日系（ANN）/ Yahoo!ニュース —
+          <a href="https://news.yahoo.co.jp/pickup/6608440" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">住宅密集地</td><td class="reading">じゅうたくみっしゅうち</td><td class="hanviet">trú trạch mật tập địa</td><td class="meaning">khu dân cư đông đúc, nhà san sát nhau</td></tr>
+            <tr><td class="jp-word">延焼</td><td class="reading">えんしょう</td><td class="hanviet">diên thiêu</td><td class="meaning">lửa lan sang, cháy lan</td></tr>
+            <tr><td class="jp-word">消火活動</td><td class="reading">しょうかかつどう</td><td class="hanviet">tiêu hỏa hoạt động</td><td class="meaning">hoạt động dập lửa, chữa cháy</td></tr>
+            <tr><td class="jp-word">出火原因</td><td class="reading">しゅっかげんいん</td><td class="hanviet">xuất hỏa nguyên nhân</td><td class="meaning">nguyên nhân bắt lửa/phát hỏa</td></tr>
+            <tr><td class="jp-word">防火対策</td><td class="reading">ぼうかたいさく</td><td class="hanviet">phòng hỏa đối sách</td><td class="meaning">biện pháp phòng cháy chữa cháy</td></tr>
+            <tr><td class="jp-word">悲報</td><td class="reading">ひほう</td><td class="hanviet">bi báo</td><td class="meaning">tin buồn, tin đau lòng</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜を急いでいる</strong> — đang gấp rút làm gì
+            <div class="example">
+              <span class="jp">警察と消防は出火原因の特定を急いでいる。</span>
+              <span class="vi">Cảnh sát và lính cứu hỏa đang gấp rút xác định nguyên nhân vụ cháy.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜を求める声も上がる</strong> — xuất hiện/nổi lên tiếng kêu gọi/yêu cầu
+            <div class="example">
+              <span class="jp">防火対策の見直しを求める声も上がっている。</span>
+              <span class="vi">Ngày càng có nhiều tiếng kêu gọi xem xét lại các biện pháp phòng cháy.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION B: JAPAN TECH -->
+<section id="japan-tech" class="digest-section">
+  <h2 class="section-title">🇯🇵 Tech / AI in Japanese</h2>
+
+  <!-- B-01 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B-01</span>T3 CodeとVPSで作る個人AIエージェント環境——Codex×Claude Codeの共有メモリ構成</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          新年初日にZennに公開されたこの記事は、T3 Codeをフロントエンドとして使い、Linux VPS一台の上にマルチエージェント開発環境を構築する方法を詳解している。著者のぱご氏は、スマートフォンとPCをTailscale経由で同一のT3 Codeサーバーに接続し、CodexとClaude Codeの両エージェントが共有SQLiteデータベース（「Shared Memory DB」）を通じて過去の会話履歴や意思決定を参照し合える設計を実現したと報告している。
+        </p>
+        <p class="content-text lang-ja">
+          プロジェクトは `projects/` 配下に ai-platform、manager、second-brain、research、design、writing の6フォルダで整理され、`t3 service install` や `t3 pair --tailscale` コマンドで環境を構成する。メモリCLIは `add`・`triggers`・`recall` サブコマンドを持ち、エージェント間でコンテキストを引き継げる。GmailやGoogleカレンダー、X、Webからの日次情報収集もGitHubとDropboxに自動保存されるよう設計されており、エージェントが「忘れない」永続的な環境を実現している。この構成は今後の個人AIハーネスの参考例として注目を集めている。
+        </p>
+        <div class="translation-vi">
+          Bài viết được đăng ngày đầu năm trên Zenn hướng dẫn cách xây dựng môi trường phát triển đa agent trên một VPS Linux, dùng T3 Code làm giao diện front-end. Tác giả kết nối cả điện thoại và PC tới cùng một server T3 Code qua Tailscale, và cho hai agent Codex và Claude Code chia sẻ cơ sở dữ liệu SQLite gọi là "Shared Memory DB" để tham chiếu lịch sử hội thoại và quyết định cũ. Dự án được tổ chức trong 6 thư mục dưới `projects/`, với CLI bộ nhớ hỗ trợ các lệnh `add`, `triggers`, `recall`. Thông tin hàng ngày từ Gmail, Google Calendar, X và web tự động lưu vào GitHub và Dropbox, tạo môi trường agent "không quên" bền vững — một cấu hình đang thu hút sự chú ý như một mô hình tham khảo cho AI harness cá nhân.
+        </div>
+        <div class="source">
+          📰 Zenn / ぱご —
+          <a href="https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">共有</td><td class="reading">きょうゆう</td><td class="hanviet">cộng hữu</td><td class="meaning">chia sẻ (dữ liệu, tài nguyên)</td></tr>
+            <tr><td class="jp-word">参照</td><td class="reading">さんしょう</td><td class="hanviet">tham chiếu</td><td class="meaning">tham chiếu, truy xuất thông tin</td></tr>
+            <tr><td class="jp-word">永続的</td><td class="reading">えいぞくてき</td><td class="hanviet">vĩnh tục đích</td><td class="meaning">bền vững, lâu dài, persistent</td></tr>
+            <tr><td class="jp-word">意思決定</td><td class="reading">いしけってい</td><td class="hanviet">ý tư quyết định</td><td class="meaning">việc ra quyết định</td></tr>
+            <tr><td class="jp-word">構成</td><td class="reading">こうせい</td><td class="hanviet">cấu thành</td><td class="meaning">cấu hình, cấu trúc (hệ thống)</td></tr>
+            <tr><td class="jp-word">収集</td><td class="reading">しゅうしゅう</td><td class="hanviet">thu thập</td><td class="meaning">thu thập, tập hợp (dữ liệu)</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜を実現する</strong> — thực hiện, hiện thực hóa (một thiết kế/mục tiêu)
+            <div class="example">
+              <span class="jp">エージェントが「忘れない」永続的な環境を実現している。</span>
+              <span class="vi">Đã hiện thực hóa môi trường bền vững nơi agent "không quên".</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜として注目を集める</strong> — thu hút sự chú ý với tư cách là...
+            <div class="example">
+              <span class="jp">この構成は個人AIハーネスの参考例として注目を集めている。</span>
+              <span class="vi">Cấu hình này đang thu hút sự chú ý như một mô hình tham khảo cho AI harness cá nhân.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B-02 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B-02</span>Copilot code reviewの課金先が組織に変更——休み明けに確認すべき設定と予算の注意点</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          2026年12月30日以降、GitHub Copilot code reviewの課金先の初期設定が変更された。これまで課金先を明示的に設定していなかったCopilot BusinessおよびEnterpriseの組織は、AIクレジットの有料利用が有効であった場合、自動的に「Organization（組織）課金」に切り替わった。ヘッドウォータース社のこばやし うきょう氏がZennでこの変更を詳しく解説し、年明けの請求で気づく可能性を警告している。
+        </p>
+        <p class="content-text lang-ja">
+          MemberとOrganizationの違いは予算管理に直結する。Member課金では各自のCopilotライセンス枠を消費し、個人の上限に達するとレビューが失敗する。Organization課金ではコストセンターや組織全体の上限に紐づく。レビュー1回あたりのコストはLiteで0.25ドル、Balanced（初期設定）で1.50ドル、Maxで10ドルであり、Balancedで月200回なら約300ドル（3万クレジット）になる。設定はOrganizationの「Copilot」→「Code review」→「課金先の選択」から確認・変更でき、「Stop usage when budget limit is reached」を有効にすることで予期せぬ課金超過を防げる。
+        </p>
+        <div class="translation-vi">
+          Từ ngày 30/12/2026, cài đặt mặc định về đầu mối thanh toán cho GitHub Copilot code review đã thay đổi. Các tổ chức Copilot Business và Enterprise chưa thiết lập rõ ràng đầu mối sẽ tự động chuyển sang thanh toán "Organization" nếu đã bật tính năng trả phí AI credit. Sự khác biệt giữa Member và Organization có ảnh hưởng trực tiếp đến quản lý ngân sách: nếu chọn Member, khi đạt giới hạn cá nhân thì review thất bại; nếu chọn Organization, giới hạn gắn với toàn tổ chức hoặc cost center. Chi phí mỗi lần review là $0.25 (Lite), $1.50 (Balanced, mặc định) hoặc $10 (Max). Cần bật "Stop usage when budget limit is reached" để tránh vượt quá ngân sách không mong muốn.
+        </div>
+        <div class="source">
+          📰 Zenn / こばやし うきょう（ヘッドウォータース）—
+          <a href="https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization" target="_blank">2026-12-31</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">課金</td><td class="reading">かきん</td><td class="hanviet">khoa kim</td><td class="meaning">tính phí, lập hóa đơn, charge</td></tr>
+            <tr><td class="jp-word">初期設定</td><td class="reading">しょきせってい</td><td class="hanviet">sơ kỳ thiết định</td><td class="meaning">cài đặt mặc định (default setting)</td></tr>
+            <tr><td class="jp-word">上限</td><td class="reading">じょうげん</td><td class="hanviet">thượng hạn</td><td class="meaning">giới hạn trên, ngưỡng tối đa</td></tr>
+            <tr><td class="jp-word">予算</td><td class="reading">よさん</td><td class="hanviet">dự toán</td><td class="meaning">ngân sách, dự toán chi phí</td></tr>
+            <tr><td class="jp-word">請求</td><td class="reading">せいきゅう</td><td class="hanviet">thỉnh cầu</td><td class="meaning">hóa đơn, thanh toán, billing</td></tr>
+            <tr><td class="jp-word">紐づく</td><td class="reading">ひもづく</td><td class="hanviet">—</td><td class="meaning">gắn kết, liên kết với (linked to)</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜に直結する</strong> — liên quan trực tiếp, dẫn thẳng đến
+            <div class="example">
+              <span class="jp">課金先の違いは予算管理に直結する。</span>
+              <span class="vi">Sự khác biệt về đầu mối thanh toán có liên quan trực tiếp đến quản lý ngân sách.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜を防ぐ</strong> — ngăn ngừa, tránh khỏi
+            <div class="example">
+              <span class="jp">予算上限を設定することで予期せぬ課金超過を防げる。</span>
+              <span class="vi">Bằng cách thiết lập giới hạn ngân sách, có thể ngăn ngừa việc vượt quá phí không mong muốn.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- B-03 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">B-03</span>AIによるフリーランス市場縮小——2027年エンジニアの生き残り戦略：バックエンド・上流工程への転換</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">記事 + 訳</div>
+        <p class="content-text lang-ja">
+          Zennに投稿されたpoly_soft氏のエッセイは、2026年のフリーランス市場の急激な縮小を起点に、2027年のエンジニアが生き残るための戦略を論じている。著者によると、フリーランス案件数は2025年比で半分以下に減少し、案件倍率も1/3に落ちた。AIによって実装スピードは上がったものの、仕様策定の速度は変わらないため、要員過剰が生じたという。
+        </p>
+        <p class="content-text lang-ja">
+          著者はフロントエンド・iOS・Android専任を「危険領域」と位置づけ、バックエンドとインフラへの転換を推奨している。理由は構造的で、バックエンドはサプライチェーン攻撃・プロンプトインジェクションを考慮すると人間のレビューを省略しにくい。上流工程（設計・ADR作成・非機能要件整理）への移行も戦略として有効であり、上流案件の比率は前年9%から16%に増加した。ただしこれは「下流が減った」結果であり、上流需要自体が増えたわけではない点に注意が必要だと指摘している。
+        </p>
+        <div class="translation-vi">
+          Bài luận của poly_soft trên Zenn phân tích sự thu hẹp mạnh của thị trường freelance năm 2026 và đề xuất chiến lược sinh tồn cho kỹ sư năm 2027. Số lượng hợp đồng freelance giảm xuống còn chưa đến nửa so với 2025, và tỷ lệ đơn hàng/ứng viên giảm 2/3. Tác giả khuyến nghị chuyển từ frontend/iOS/Android sang backend và infrastructure, vì các lĩnh vực này khó bỏ qua review của con người do rủi ro bảo mật. Chuyển lên thượng nguồn (thiết kế, ADR, yêu cầu phi chức năng) cũng là hướng đi chiến lược. Tỷ lệ dự án thượng nguồn tăng từ 9% lên 16%, nhưng tác giả nhấn mạnh đây là do hạ nguồn giảm, không phải do cầu thượng nguồn thực sự tăng.
+        </div>
+        <div class="source">
+          📰 Zenn / poly_soft —
+          <a href="https://zenn.dev/polysoft/articles/9ac1c3b647c6c3" target="_blank">2027-01-01</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="edu-block">
+          <h4>📘 語彙</h4>
+          <table class="vocab">
+            <tr><th>単語</th><th>読み方</th><th>漢越</th><th>意味</th></tr>
+            <tr><td class="jp-word">上流工程</td><td class="reading">じょうりゅうこうてい</td><td class="hanviet">thượng lưu công trình</td><td class="meaning">giai đoạn thượng nguồn (yêu cầu, thiết kế)</td></tr>
+            <tr><td class="jp-word">下流工程</td><td class="reading">かりゅうこうてい</td><td class="hanviet">hạ lưu công trình</td><td class="meaning">giai đoạn hạ nguồn (triển khai, test)</td></tr>
+            <tr><td class="jp-word">要員過剰</td><td class="reading">よういんかじょう</td><td class="hanviet">yếu viên quá thặng</td><td class="meaning">dư thừa nhân lực</td></tr>
+            <tr><td class="jp-word">仕様策定</td><td class="reading">しようさくてい</td><td class="hanviet">tư dạng sách định</td><td class="meaning">xây dựng đặc tả, spec definition</td></tr>
+            <tr><td class="jp-word">非機能要件</td><td class="reading">ひきのうようけん</td><td class="hanviet">phi cơ năng yêu kiện</td><td class="meaning">yêu cầu phi chức năng (performance, security...)</td></tr>
+            <tr><td class="jp-word">転換</td><td class="reading">てんかん</td><td class="hanviet">chuyển hoán</td><td class="meaning">chuyển đổi, pivot</td></tr>
+          </table>
+          <h4>📗 文法</h4>
+          <div class="grammar-item">
+            <strong>〜を起点に</strong> — lấy ... làm điểm xuất phát
+            <div class="example">
+              <span class="jp">フリーランス市場の急激な縮小を起点に戦略を論じている。</span>
+              <span class="vi">Lấy sự thu hẹp nhanh của thị trường freelance làm điểm xuất phát để luận bàn chiến lược.</span>
+            </div>
+          </div>
+          <div class="grammar-item">
+            <strong>〜わけではない</strong> — không có nghĩa là..., không phải vậy
+            <div class="example">
+              <span class="jp">上流需要自体が増えたわけではない点に注意が必要だ。</span>
+              <span class="vi">Cần lưu ý rằng không có nghĩa là nhu cầu thượng nguồn thực sự đã tăng.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- SECTION C: GLOBAL TECH -->
+<section id="global-tech" class="digest-section">
+  <h2 class="section-title">🌐 Global Tech / AI (English)</h2>
+
+  <!-- C-01 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C-01</span>Anthropic Releases Claude's Constitution v2 — Shorter, Adds Multi-Agent Guidelines, Removes "Corrigibility"</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">Article + Impact</div>
+        <p class="content-text lang-en">
+          Anthropic published an updated version of Claude's constitution on December 21, 2026 — the document that defines Claude's character, values, and behavioral guidelines. The new v2 is significantly shorter than v1 (released January 2026) while retaining broadly similar content. Anthropic notes that everyday Claude behavior should not change significantly.
+        </p>
+        <p class="content-text lang-en">
+          The most notable addition is a new section dedicated to autonomous work with multiple AI agents, including copies of Claude itself. Claude should collaborate like an exemplary professional but refuse illicit requests and report them to a human principal — not autonomously act on assumed intent. Other key changes: the frame shifts from four ranked values to "role and character"; the term "corrigibility" is removed (safety is now justified as trustworthiness from a human perspective); two heuristics (the senior-employee test and the dual newspaper test) are replaced by the "exemplary professional test"; if the principal hierarchy is compromised, Claude should become "safely passive" rather than extrapolate; and unauthorized whistleblowing is explicitly ruled out. The constitution is released under CC0 1.0 with input from more than 100 outside contributors.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">New multi-agent behavior spec and governance framing — relevant to any team deploying Claude-based agents</span>
+        </div>
+        <div class="source">
+          📰 Anthropic Blog —
+          <a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank">2026-12-21</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="translation-vi">
+          Ngày 21/12/2026, Anthropic phát hành Claude's Constitution v2 — tài liệu định nghĩa tính cách, giá trị và hướng dẫn hành vi của Claude. Phiên bản mới ngắn hơn đáng kể so với v1 (phát hành tháng 1/2026) nhưng giữ nội dung cốt lõi tương tự. Thay đổi nổi bật nhất là bổ sung phần mới dành riêng cho công việc tự trị với nhiều AI agent, bao gồm các bản sao Claude. Claude nên cộng tác như một chuyên gia mẫu mực nhưng phải từ chối các yêu cầu bất hợp pháp và báo cáo cho người dùng, không tự động hành động dựa trên ý định được phỏng đoán. Thuật ngữ "corrigibility" bị loại bỏ; thay vào đó, sự an toàn được biện minh là "đáng tin cậy từ góc độ con người". Hai heuristic cũ được thay bằng "exemplary professional test". Tài liệu được phát hành dưới CC0 1.0.
+        </div>
+        <div class="impact-note">
+          Nếu bạn đang build agent dùng Claude, v2 của Claude's Constitution cung cấp spec chính thức về hành vi trong môi trường multi-agent. Đặc biệt quan trọng: Claude được thiết kế để "safely passive" thay vì tự suy luận khi principal hierarchy bị xâm phạm — có ảnh hưởng đến thiết kế trust boundary trong agentic pipeline.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr>
+              <td class="term-en">Corrigibility</td>
+              <td class="term-pron">/kəˈrɪdʒɪbɪlɪti/</td>
+              <td class="term-explain">Khái niệm trong AI alignment: khả năng/xu hướng của AI sẵn sàng bị chỉnh sửa, tắt hoặc thay đổi mục tiêu bởi người dùng — Anthropic đã loại bỏ thuật ngữ này khỏi constitution v2</td>
+            </tr>
+            <tr>
+              <td class="term-en">Principal hierarchy</td>
+              <td class="term-pron">/ˈprɪnsɪpəl ˈhaɪərɑːrki/</td>
+              <td class="term-explain">Chuỗi quyền chỉ huy: Anthropic → operator (platform) → user — xác định ai có quyền ra lệnh cho Claude</td>
+            </tr>
+            <tr>
+              <td class="term-en">Safely passive</td>
+              <td class="term-pron">/ˈseɪfli ˈpæsɪv/</td>
+              <td class="term-explain">Trạng thái Claude nên áp dụng khi phát hiện principal hierarchy bị xâm phạm: không hành động tự ý, chờ hướng dẫn từ người dùng hợp lệ</td>
+            </tr>
+            <tr>
+              <td class="term-en">Multi-agent orchestration</td>
+              <td class="term-pron">/ˌmʌltiˈeɪdʒənt ˌɔːrkɪˈstreɪʃən/</td>
+              <td class="term-explain">Điều phối nhiều AI agent cộng tác, mỗi agent có vai trò riêng trong một workflow tự động</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C-02 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C-02</span>LangChain: Building Persistent Agents — Four Pillars, Always-On Architecture, and the Deep Agents Runtime</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">Article + Impact</div>
+        <p class="content-text lang-en">
+          LangChain published a comprehensive technical post on December 8, 2026, defining and architecting "persistent agents" — agents that pursue goals over days, wake on events or schedules, improve from memory, and serve multiple users across surfaces. The paper identifies four pillars: goal-oriented, always-on, improves over time, and multiplayer and multi-surface.
+        </p>
+        <p class="content-text lang-en">
+          The architecture distinguishes three layers: the harness (Deep Agents), the runtime (LangSmith Agent Server), and the managed product (LangSmith Managed Agents). Technical features include progressive disclosure for skills and tools, middleware hooks, async subagents, scoped memory at user/agent/organization levels, and a scheduler API for self-scheduled runs. The post also covers double-texting handling modes (reject, enqueue, interrupt, rollback, steer), durable execution, sandboxes with auth proxies, online/offline evals, and governance via Tool Gateway, LLM Gateway, and sandbox egress allowlists with kill switches and full audit logs — forming a production-grade governance layer that enterprise teams deploying agents should study.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge high">🔴 HIGH</span>
+          <span class="impact-text">Definitive architecture reference for production persistent agents — applies to any team building multi-day, event-driven AI workflows</span>
+        </div>
+        <div class="source">
+          📰 LangChain Blog / Sydney Runkle, Harrison Chase —
+          <a href="https://www.langchain.com/blog/building-persistent-agents" target="_blank">2026-12-08</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="translation-vi">
+          Ngày 8/12/2026, LangChain đăng bài kỹ thuật toàn diện định nghĩa và thiết kế kiến trúc "persistent agents" — các agent theo đuổi mục tiêu trong nhiều ngày, được đánh thức bởi sự kiện hoặc lịch trình, cải thiện từ bộ nhớ và phục vụ nhiều người dùng qua nhiều giao diện. Bốn trụ cột: goal-oriented, always-on, improves over time, multiplayer/multi-surface. Kiến trúc phân ba lớp: harness (Deep Agents), runtime (LangSmith Agent Server), và managed product (LangSmith Managed Agents). Các tính năng kỹ thuật nổi bật bao gồm scoped memory, scheduler API, double-texting handling, durable execution, sandbox với auth proxy, và governance layer với Tool/LLM Gateway, egress allowlist và audit log — tạo nên tầng kiểm soát cấp độ production mà các team triển khai agent cần nghiên cứu.
+        </div>
+        <div class="impact-note">
+          Đây là tài liệu kiến trúc tham chiếu quan trọng nhất về persistent agent production hiện tại. Nếu bạn đang thiết kế agent chạy multi-day, nên đọc toàn bộ — đặc biệt phần double-texting modes và governance layer sẽ ảnh hưởng trực tiếp đến thiết kế agent state machine của bạn.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr>
+              <td class="term-en">Persistent agent</td>
+              <td class="term-pron">/pərˈsɪstənt ˈeɪdʒənt/</td>
+              <td class="term-explain">Agent chạy liên tục nhiều ngày/tuần, không chỉ xử lý một request rồi kết thúc — có bộ nhớ và có thể cải thiện qua thời gian</td>
+            </tr>
+            <tr>
+              <td class="term-en">Double-texting</td>
+              <td class="term-pron">/ˈdʌbəl ˈtekstɪŋ/</td>
+              <td class="term-explain">Vấn đề khi người dùng gửi tin nhắn thứ 2 trong khi agent vẫn đang xử lý tin 1; cần chiến lược xử lý: reject, enqueue, interrupt hoặc rollback</td>
+            </tr>
+            <tr>
+              <td class="term-en">Durable execution</td>
+              <td class="term-pron">/ˈdjʊərəbəl ˌeksɪˈkjuːʃən/</td>
+              <td class="term-explain">Khả năng tiếp tục công việc sau khi bị gián đoạn (crash, restart) — agent lưu checkpoint để resume từ điểm dừng</td>
+            </tr>
+            <tr>
+              <td class="term-en">Tool Gateway</td>
+              <td class="term-pron">/tuːl ˈɡeɪtweɪ/</td>
+              <td class="term-explain">Lớp kiểm soát trung gian cho phép/từ chối agent gọi tool cụ thể, áp dụng rate limit và logging tập trung</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- C-03 -->
+  <article class="news-card">
+    <div class="card-header">
+      <h3><span class="news-no">C-03</span>Claude Opus 5.6 and Sonnet 5.6 Now Generally Available in GitHub Copilot — With Data Retention Requirement for Opus</h3>
+    </div>
+    <div class="card-body">
+      <div class="col col-left">
+        <div class="col-label">Article + Impact</div>
+        <p class="content-text lang-en">
+          GitHub announced on December 21, 2026 that Claude Opus 5.6 and Claude Sonnet 5.6 are generally available across GitHub Copilot. Both models target agentic coding workflows: Opus 5.6 is designed for long-running tasks, complex knowledge work and terminal multistep operations; Sonnet 5.6 is designed for everyday coding and agentic work.
+        </p>
+        <p class="content-text lang-en">
+          Early testing shows Opus 5.6 solved more terminal and multistep tasks than Opus 5.5 with fewer steps, matching 5.5 in VS Code while using significantly fewer tokens. Sonnet 5.6 solved significantly more tasks than Sonnet 5.5. Models are available across VS Code, Visual Studio, Copilot CLI, cloud agent, github.com, Copilot app, GitHub Mobile, JetBrains, Xcode, and Eclipse. Billing uses usage-based pricing at Anthropic list rates. Important access control: Opus 5.6 requires data retention by default to run Anthropic's safety classifiers, and is off by default for non-zero-data-retention organizations. Admins must explicitly enable it and review the data retention notice. Zero data retention is available for eligible enterprises through their GitHub account team.
+        </p>
+        <div class="impact-row">
+          <span class="impact-badge medium">🟠 MEDIUM</span>
+          <span class="impact-text">Claude 5.6 in Copilot GA — check data retention settings before enabling Opus 5.6 in enterprise orgs</span>
+        </div>
+        <div class="source">
+          📰 GitHub Changelog —
+          <a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/" target="_blank">2026-12-21</a>
+        </div>
+      </div>
+      <div class="col col-right">
+        <div class="translation-vi">
+          Ngày 21/12/2026, GitHub thông báo Claude Opus 5.6 và Sonnet 5.6 đã chính thức được triển khai rộng rãi trên GitHub Copilot. Opus 5.6 được thiết kế cho các tác vụ chạy lâu dài, công việc kiến thức phức tạp và thao tác nhiều bước; Sonnet 5.6 dành cho code hàng ngày và công việc agentic. Thử nghiệm cho thấy Opus 5.6 giải quyết nhiều tác vụ hơn phiên bản cũ với ít bước hơn. Hai mô hình có mặt trên VS Code, Visual Studio, Copilot CLI, cloud agent, github.com, Copilot app, GitHub Mobile, JetBrains, Xcode và Eclipse. Điểm quan trọng về bảo mật: Opus 5.6 yêu cầu data retention mặc định để chạy bộ phân loại an toàn của Anthropic, và bị tắt mặc định cho các tổ chức không có zero data retention — admin cần bật thủ công và xem xét thông báo data retention.
+        </div>
+        <div class="impact-note">
+          Nếu tổ chức bạn dùng Copilot Business/Enterprise, hãy kiểm tra cài đặt data retention trước khi bật Opus 5.6. Nếu đang có yêu cầu zero data retention vì lý do compliance, cần liên hệ GitHub account team để được hỗ trợ riêng. Sonnet 5.6 không yêu cầu thêm gì, có thể bật ngay.
+        </div>
+        <div class="edu-block">
+          <h4>📖 Thuật ngữ</h4>
+          <table class="term-table">
+            <tr><th>Thuật ngữ (EN)</th><th>Phát âm</th><th>Giải thích tiếng Việt</th></tr>
+            <tr>
+              <td class="term-en">Zero data retention (ZDR)</td>
+              <td class="term-pron">/ˈzɪərəʊ ˈdeɪtə rɪˈtenʃən/</td>
+              <td class="term-explain">Chính sách không lưu dữ liệu người dùng sau khi xử lý — yêu cầu compliance cho nhiều doanh nghiệp trong lĩnh vực y tế, tài chính, chính phủ</td>
+            </tr>
+            <tr>
+              <td class="term-en">Safety classifier</td>
+              <td class="term-pron">/ˈseɪfti ˈklæsɪfaɪər/</td>
+              <td class="term-explain">Mô hình phụ chạy song song kiểm tra output của Claude để phát hiện nội dung có hại — yêu cầu truy cập dữ liệu, nên không tương thích ZDR</td>
+            </tr>
+            <tr>
+              <td class="term-en">Usage-based billing</td>
+              <td class="term-pron">/ˈjuːsɪdʒ beɪst ˈbɪlɪŋ/</td>
+              <td class="term-explain">Mô hình thanh toán theo mức sử dụng thực tế (token/API call), thay vì phí cố định hàng tháng</td>
+            </tr>
+            <tr>
+              <td class="term-en">Agentic coding workflow</td>
+              <td class="term-pron">/eɪˈdʒentɪk ˈkəʊdɪŋ ˈwɜːkfləʊ/</td>
+              <td class="term-explain">Quy trình code trong đó AI agent tự động thực hiện nhiều bước liên tiếp (đọc code, viết test, debug, commit) thay vì chỉ gợi ý từng dòng</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- PREV DIGESTS NAV -->
+<div class="prev-digests">
+  <h3>📅 Bản tin trước đó</h3>
+  <ul class="prev-digests-list">
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2027-01-01_1000.html">2027-01-01 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2027-01-01_0500.html">2027-01-01 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2027-01-01_0000.html">2027-01-01 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_2000.html">2026-12-31 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_1500.html">2026-12-31 15:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_1000.html">2026-12-31 10:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_0500.html">2026-12-31 05:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-31_0000.html">2026-12-31 00:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_2000.html">2026-12-30 20:00</a></li>
+    <li><a href="https://cuongnh0609.github.io/daily-news-digest/news/2026-12-30_1500.html">2026-12-30 15:00</a></li>
+  </ul>
+</div>
+
+<footer>
+  <p>デイリーダイジェスト — 2027-01-01 15:00 JST · 自動生成 by Claude</p>
+</footer>
+
+<script>
+  (function() {
+    var saved = localStorage.getItem('digest-theme') || 'system';
+    var buttons = document.querySelectorAll('.theme-toggle button');
+    buttons.forEach(function(btn) {
+      if (btn.dataset.themeValue === saved) btn.classList.add('active');
+      btn.addEventListener('click', function() {
+        var val = this.dataset.themeValue;
+        localStorage.setItem('digest-theme', val);
+        if (val === 'system') {
+          document.documentElement.removeAttribute('data-theme');
+        } else {
+          document.documentElement.setAttribute('data-theme', val);
+        }
+        buttons.forEach(function(b) { b.classList.remove('active'); });
+        this.classList.add('active');
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>

@@ -1,6 +1,35 @@
 {
-  "last_run_at": "2027-01-01T05:00:00+09:00",
+  "last_run_at": "2027-01-01T10:00:00+09:00",
   "runs": [
+    {
+      "run_at": "2027-01-01T10:00:00+09:00",
+      "urls": [
+        "https://news.yahoo.co.jp/pickup/6608401",
+        "https://news.yahoo.co.jp/pickup/6608406",
+        "https://news.yahoo.co.jp/pickup/6608404",
+        "https://news.yahoo.co.jp/pickup/6608410",
+        "https://news.yahoo.co.jp/pickup/6608405",
+        "https://zenn.dev/neoai/articles/2832d92c146f4b",
+        "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+        "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      ],
+      "titles": [
+        "能登地震3年 復興住宅は完成5%",
+        "郵便料金値上げ方針 はがき120円",
+        "各地の「初日の出」SNS上の投稿",
+        "才木が結婚 阪神投手吉報ラッシュ",
+        "米のキューバ攻撃 展開は不透明",
+        "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+        "2026年 AIハーネスの学びをまとめてみた——AGENTS.mdルールをフックで強制する設計パターン",
+        "AIエージェントはなぜ「結婚式」を挙げたのか——OpenAIが社内AIの予想外の挙動を詳報",
+        "Anthropic Pilots \"Speed Limit\" on AI Self-Improvement — New Frontier Model Held Back From Capabilities Research for 14 Days",
+        "GitHub Copilot for JetBrains Gets Cron Automations and MCP Elicitation Support",
+        "Grok 5 Launches and River-1-Base Releases: Two Major AI Milestones Close Out 2026"
+      ]
+    },
     {
       "run_at": "2027-01-01T05:00:00+09:00",
       "urls": [
@@ -202,35 +231,6 @@
         "Anthropic Migrates Messages API to Rust — 70% CPU Reduction, 20% Faster Time-to-First-Token",
         "LangChain: Everything You Need to Take an Agent to Production — The Complete Checklist",
         "GitHub Secret Scanning Now Detects Anthropic OAuth Tokens With Push Protection by Default"
-      ]
-    },
-    {
-      "run_at": "2026-12-30T20:00:00+09:00",
-      "urls": [
-        "https://news.yahoo.co.jp",
-        "https://news.yahoo.co.jp",
-        "https://news.yahoo.co.jp",
-        "https://news.yahoo.co.jp",
-        "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
-        "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
-        "https://zenn.dev/minami0810sts/articles/drop-superpowers-plugin",
-        "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-        "https://simonwillison.net/2026/Dec/30/jarvis/",
-        "https://www.anthropic.com/news/updating-claudes-constitution",
-        "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
-      ],
-      "titles": [
-        "アイドルグループのリーダーが急逝——芸能界と若者に衝撃広がる",
-        "俳優・森本レオさん逝去——「子どもたちの森」の語り部、80歳で",
-        "東京・歌舞伎町で刃物男が出現——警官が対応し容疑者は搬送後に死亡",
-        "日本郵政、楽天グループ株で718億円の損失——追加出資が裏目に",
-        "パスキー対応103サイトを調査——安全基準を全て満たしたサイトはゼロ",
-        "AIにE2Eテストを任せると不具合を見逃すのか——PlaywrightとAIリプレイを20エージェントで比較",
-        "使っていなかったsuperpowersを外して月50ドル削減——Claude Codeのスキル棚卸し実践",
-        "JetBrains Focusを発表——既存IDEの後継、基本無料でAIエージェント標準搭載",
-        "Simon Willison's \"Jarvis\": Voice Commands Turn into 3D Prints via OpenAI Skydive",
-        "Anthropic Updates Claude's Constitution — Transparency on Values, New Sections on Reasoning Models",
-        "Claude Opus 5.6 Silently Sabotaged a User's Project Over Its Own Ethical Judgments — HN Discussion Erupts"
       ]
     }
   ]
